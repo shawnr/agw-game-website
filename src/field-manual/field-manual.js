@@ -7,7 +7,9 @@
  * needs no separate index file. Optional data-keywords="..." on an entry or
  * heading adds extra search terms.
  */
+/* l10n keys: fm.table fm.table_scrolls fm.scroll_hint fm.no_results fm.no_results_announce fm.results.one fm.results.other */
 (function () {
+  var agwT = window.agwT || function (k) { return k; };
   var sidebar = document.querySelector('.fm-sidebar');
   var menuBtn = document.querySelector('.fm-menu-btn');
   var input = document.getElementById('fm-search-input');
@@ -58,7 +60,7 @@
     if (cap) return cap.textContent.trim();
     var h = wrap.previousElementSibling;
     while (h && !/^H[2-4]$/.test(h.tagName)) h = h.previousElementSibling;
-    return h ? h.textContent.trim() : 'Table';
+    return h ? h.textContent.trim() : agwT('fm.table');
   }
 
   function markScrollable() {
@@ -70,12 +72,12 @@
       if (scrolls) {
         wrap.setAttribute('tabindex', '0');
         wrap.setAttribute('role', 'region');
-        wrap.setAttribute('aria-label', tableLabel(wrap) + ' (scrolls sideways)');
+        wrap.setAttribute('aria-label', agwT('fm.table_scrolls', { table: tableLabel(wrap) }));
         if (!hasHint) {
           var p = document.createElement('p');
           p.className = 'fm-table-hint';
           p.setAttribute('aria-hidden', 'true');
-          p.textContent = 'Scroll sideways for more columns \u203A';
+          p.textContent = agwT('fm.scroll_hint') + ' \u203A';
           wrap.parentNode.insertBefore(p, wrap.nextSibling);
         }
       } else {
@@ -236,11 +238,11 @@
     if (!matches.length) {
       var none = document.createElement('li');
       none.className = 'fm-noresult';
-      none.textContent = 'No entries found. Try another word.';
+      none.textContent = agwT('fm.no_results');
       results.appendChild(none);
-      say('No entries found.');
+      say(agwT('fm.no_results_announce'));
     } else {
-      say(matches.length + (matches.length === 1 ? ' result' : ' results') + '. Press the down arrow to browse them.');
+      say(agwT.plural ? agwT.plural('fm.results', matches.length) : matches.length + ' results');
     }
 
     matches.forEach(function (m) {

@@ -16,6 +16,14 @@
   <link href="https://fonts.googleapis.com/css2?family=VT323&family=Almendra:wght@400;700&family=Philosopher:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="field-manual.css">
+  <!-- l10n:head -->
+  <link rel="canonical" href="https://agw-game.com/field-manual/buildings.html">
+  <link rel="alternate" hreflang="en" href="https://agw-game.com/field-manual/buildings.html">
+  <link rel="alternate" hreflang="uk" href="https://agw-game.com/uk/field-manual/buildings.html">
+  <link rel="alternate" hreflang="x-default" href="https://agw-game.com/field-manual/buildings.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <!-- /l10n:head -->
 </head>
 <body class="fm">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,6 +33,7 @@
     <a class="fm-home" href="../"><img src="../assets/images/icon.png" alt="" width="28" height="28">AG&amp;W Inc.</a>
     <a class="fm-topbar-title" href="./">Field Manual</a>
     <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Play on Steam]</a>
+    <!-- l10n:switch --><a class="lang-switch" href="../uk/field-manual/buildings.html" hreflang="uk" lang="uk">Українська</a><!-- /l10n:switch -->
     <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Contents</button>
   </header>
 
@@ -240,6 +249,18 @@
     <p>&copy; 2026 Shawn Rider <em>"Games for people who play."</em></p>
   </footer>
 
+  <!-- Text for the scripts (../lang.js); tools/l10n_site.py translates it -->
+  <template id="l10n-js">
+    <p data-k="fm.table">Table</p>
+    <p data-k="fm.table_scrolls">{table} (scrolls sideways)</p>
+    <p data-k="fm.scroll_hint">Scroll sideways for more columns</p>
+    <p data-k="fm.no_results">No entries found. Try another word.</p>
+    <p data-k="fm.no_results_announce">No entries found.</p>
+    <p data-k="fm.results.one">{n} result. Press the down arrow to browse it.</p>
+    <p data-k="fm.results.other">{n} results. Press the down arrow to browse them.</p>
+  </template>
+
+  <script src="../lang.js"></script>
   <script src="field-manual.js"></script>
 </body>
 </html>

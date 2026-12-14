@@ -2,9 +2,13 @@
    WynnAmp v2.7.3 Web Edition — VoidSoft
    A faithful web recreation of the in-game music player
    ============================================================ */
+/* l10n keys: wa.skin_title wa.skin_label wa.skin_announce wa.skin.amber wa.skin.arcana wa.skin.nature wa.skin.hydro wa.viz_title wa.viz_announce wa.viz.bars wa.viz.oscilloscope wa.viz.scatter wa.play_track wa.now_playing wa.idle_marquee wa.paused_announce wa.stopped_announce wa.status.playing wa.status.paused wa.status.stopped wa.seek_value */
 
 (function () {
   'use strict';
+  const agwT = window.agwT || function (k) { return k; };
+  // Music paths are relative to this script, so pages in /uk/ find them too
+  const BASE = (document.currentScript && document.currentScript.src) || document.baseURI;
 
   /* ---------- track data ---------- */
   const TRACKS = [
@@ -184,6 +188,8 @@
     timeData = new Uint8Array(analyser.frequencyBinCount);
   }
 
+  function skinName(s) { return agwT('wa.skin.' + s.name.toLowerCase()); }
+
   /* ---------- apply skin to CSS ---------- */
   function applySkin() {
     const s = skin();
@@ -201,8 +207,8 @@
     root.style.setProperty('--wa-badge', s.badge);
     if (skinBadge) {
       skinBadge.textContent = 'ChantCast';
-      skinBadge.title = s.name + ' skin. Click to change.';
-      skinBadge.setAttribute('aria-label', 'Player skin: ' + s.name + '. Change skin');
+      skinBadge.title = agwT('wa.skin_title', { skin: skinName(s) });
+      skinBadge.setAttribute('aria-label', agwT('wa.skin_label', { skin: skinName(s) }));
     }
   }
 
@@ -415,7 +421,7 @@
 
   /* ---------- viz click to cycle ---------- */
   vizCanvas.style.cursor = 'pointer';
-  vizCanvas.title = 'Click to change visualization';
+  vizCanvas.title = agwT('wa.viz_title');
   function cycleViz() {
     vizModeIdx = (vizModeIdx + 1) % VIZ_MODES.length;
     // reset state for clean transition
@@ -423,7 +429,7 @@
     peakDecay.fill(0);
     particles = [];
     if (!isPlaying) drawViz();
-    announce('Visualization: ' + VIZ_MODES[vizModeIdx]);
+    announce(agwT('wa.viz_announce', { mode: agwT('wa.viz.' + VIZ_MODES[vizModeIdx]) }));
   }
   vizCanvas.addEventListener('click', cycleViz);
   vizCanvas.addEventListener('keydown', function (e) {
@@ -438,7 +444,7 @@
       applySkin();
       renderPlaylist();
       if (!isPlaying) drawViz();
-      announce('Player skin: ' + skin().name);
+      announce(agwT('wa.skin_announce', { skin: skinName(skin()) }));
     });
   }
 
@@ -451,7 +457,7 @@
       btn.type = 'button';
       btn.className = 'wa-track' + (i === currentIdx ? ' wa-active' : '');
       if (i === currentIdx) btn.setAttribute('aria-current', 'true');
-      btn.setAttribute('aria-label', `Play ${t.title} by ${t.artist}`);
+      btn.setAttribute('aria-label', agwT('wa.play_track', { title: t.title, artist: t.artist }));
       btn.innerHTML = `<span class="wa-track-num">${i + 1}.</span> ` +
         `<span class="wa-track-artist">${t.artist}</span> — ` +
         `<span class="wa-track-title">${t.title}</span>`;
@@ -471,7 +477,7 @@
   }
 
   function setIdleMarquee() {
-    setMarquee('WynnAmp v2.7.3 — ChantCast Edition. Select a track to begin...', true);
+    setMarquee(agwT('wa.idle_marquee'), true);
   }
 
   /* ---------- time formatting ---------- */
@@ -489,13 +495,13 @@
     currentIdx = idx;
     const track = TRACKS[idx];
 
-    audio.src = track.src;
+    audio.src = new URL(track.src, BASE).href;
     audio.load();
 
     setMarquee(`${track.artist} — ${track.title}`);
     renderPlaylist();
-    statusMode.textContent = 'PLAYING';
-    announce(`Now playing: ${track.title} by ${track.artist}`);
+    statusMode.textContent = agwT('wa.status.playing');
+    announce(agwT('wa.now_playing', { title: track.title, artist: track.artist }));
 
     try { initAudioContext(); } catch(e) { /* ok */ }
     if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
@@ -520,16 +526,16 @@
       if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
       audio.play().then(() => {
         isPlaying = true;
-        statusMode.textContent = 'PLAYING';
+        statusMode.textContent = agwT('wa.status.playing');
         updateButtons();
         drawViz();
       });
     } else {
       audio.pause();
       isPlaying = false;
-      statusMode.textContent = 'PAUSED';
+      statusMode.textContent = agwT('wa.status.paused');
       updateButtons();
-      announce('Paused');
+      announce(agwT('wa.paused_announce'));
     }
   }
 
@@ -537,9 +543,9 @@
     audio.pause();
     audio.currentTime = 0;
     isPlaying = false;
-    statusMode.textContent = 'STOPPED';
+    statusMode.textContent = agwT('wa.status.stopped');
     updateButtons();
-    announce('Stopped');
+    announce(agwT('wa.stopped_announce'));
     if (vizRAF) cancelAnimationFrame(vizRAF);
     drawViz(); // draw idle state
   }
@@ -571,7 +577,7 @@
     timeEl.textContent = fmt(audio.currentTime);
     durationEl.textContent = fmt(audio.duration);
     seekBar.setAttribute('aria-valuenow', Math.round(pct));
-    seekBar.setAttribute('aria-valuetext', fmt(audio.currentTime) + ' of ' + fmt(audio.duration));
+    seekBar.setAttribute('aria-valuetext', agwT('wa.seek_value', { time: fmt(audio.currentTime), total: fmt(audio.duration) }));
   }
 
   // Keyboard: arrows step 5 seconds, Page Up/Down 30, Home/End jump

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Play — AG&amp;W Field Manual</title>
+  <meta name="description" content="How to play Arcana, Gas &amp; Waterworks Inc.: operations, building conduits, capacity and distance, money, customer satisfaction, and winning.">
+  <meta property="og:title" content="How to Play — AG&amp;W Field Manual">
+  <meta property="og:description" content="How to play Arcana, Gas &amp; Waterworks Inc.: operations, building conduits, capacity and distance, money, customer satisfaction, and winning.">
+  <meta property="og:image" content="https://agw-game.com/assets/images/capsule-header.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agw-game.com/uk/field-manual/how-to-play.html">
+  <link rel="icon" type="image/png" href="../../assets/images/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Almendra:wght@400;700&family=Philosopher:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../field-manual/field-manual.css">
+  <!-- l10n:head -->
+  <link rel="canonical" href="https://agw-game.com/uk/field-manual/how-to-play.html">
+  <link rel="alternate" hreflang="en" href="https://agw-game.com/field-manual/how-to-play.html">
+  <link rel="alternate" hreflang="uk" href="https://agw-game.com/uk/field-manual/how-to-play.html">
+  <link rel="alternate" hreflang="x-default" href="https://agw-game.com/field-manual/how-to-play.html">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:locale:alternate" content="en_US">
+  <!-- /l10n:head -->
+</head>
+<body class="fm">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="fm-topbar">
+    <a class="fm-home" href="../"><img src="../../assets/images/icon.png" alt="" width="28" height="28">AG&amp;W Inc.</a>
+    <a class="fm-topbar-title" href="./">Field Manual</a>
+    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Play on Steam]</a>
+    <!-- l10n:switch --><a class="lang-switch" href="../../field-manual/how-to-play.html" hreflang="en" lang="en">English</a><!-- /l10n:switch -->
+    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Contents</button>
+  </header>
+
+  <div class="fm-layout">
+    <aside class="fm-sidebar" id="fm-sidebar">
+      <div class="fm-search" role="search">
+        <label for="fm-search-input">Search the manual</label>
+        <input id="fm-search-input" type="search" placeholder="relay, upkeep, eruption…" autocomplete="off" spellcheck="false">
+        <ul class="fm-results" id="fm-search-results" aria-label="Search results" hidden></ul>
+        <p class="sr-only" id="fm-search-status" aria-live="polite"></p>
+      </div>
+      <nav class="fm-nav" aria-label="Field Manual">
+        <p class="fm-nav-heading">Contents</p>
+        <ol>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="how-to-play.html" aria-current="page">How to Play</a></li>
+          <li><a href="mana.html">Energy Types</a></li>
+          <li><a href="buildings.html">Sources &amp; Customers</a></li>
+          <li><a href="components.html">Components &amp; Conduits</a></li>
+          <li><a href="interactions.html">Interactions</a></li>
+          <li><a href="controls.html">Controls</a></li>
+          <li><a href="tips.html">Tips &amp; Troubleshooting</a></li>
+        </ol>
+      </nav>
+    </aside>
+
+    <main class="fm-content" id="main" tabindex="-1">
+      <p class="fm-crumb">Field Manual</p>
+      <h1>How to Play</h1>
+      <p class="fm-lede">You work for AG&amp;W Inc., the realm's mana utility. Each operation drops you onto a hex map with mana sources on one side and customers who need that mana on the other. Connect them, stay on budget, and keep everyone happy long enough for Dispatch to call it a success.</p>
+
+      <h2 id="operations">Operations</h2>
+      <p>The campaign is made of <strong>19 operations</strong> across six career tiers, from Probationary Line Technician to Chief of Reclamation. Each one is a hand-built region with its own map, starting budget, credit limit and goal. You start each operation from your desk in the AG&amp;W terminal, and each one opens with a briefing memo from Dispatch that tells you what's expected.</p>
+      <p>Early operations teach one idea at a time. New components unlock as you go: Relay Stations and Splitters, then Transformers and Batteries, then Filters and conduit upgrades. The <a href="components.html#unlocks">unlock table</a> lists when each one arrives. An operation that introduces a component is built so that you need it to win.</p>
+      <p id="hints">The campaign also shows <strong>field hints</strong>: short popups that explain a mechanic the first time it matters, and nudges when you seem stuck. From The Resistance Begins on, the stuck nudges arrive as notifications only, and Freelance, Contract of the Day and Form 27-B jobs show none. Turn them off in Settings with <strong>Field Hints</strong>.</p>
+      <p>You can replay any completed operation from the Archives to improve your best day. Replays don't change your career progress.</p>
+
+      <h2 id="the-map">The map</h2>
+      <p>Operations take place on a hex grid. Terrain is decoration; you can build across any of it. You'll find three kinds of buildings:</p>
+      <ul>
+        <li><strong>Sources</strong> produce mana. A standard source makes <span class="num">30</span> mana of one type per day.</li>
+        <li><strong>Customers</strong> need one or more mana types and pay for what they receive.</li>
+        <li><strong>Hybrids</strong> need some mana and produce another kind, but only while all of their own needs are met.</li>
+      </ul>
+      <p id="mana-unit">Every type of magical energy is measured in <strong>mana</strong>. Arcana, fire, water, earth and gas all use the same unit, so 15 mana of fire and 15 mana of water are the same amount. Production, needs and conduit capacity are all counted in mana per day.</p>
+      <!-- fig:map -->
+      <figure class="fm-figure" id="fig-map"><div class="fm-shot" style="max-width:1280px"><img src="../../assets/images/field-manual/fm-map.webp" width="1280" height="720" alt="Hex map of an operation with labelled sources, customers, hybrids, conduits, a splitter and transformer, and the goal bar, budget readout, speed button, Info tab and minimap." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 1280 720" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="145" y="133" width="47" height="47" rx="4"/><rect class="fm-co-box" x="145" y="133" width="47" height="47" rx="4"/><rect class="fm-co-halo" x="352" y="184" width="47" height="47" rx="4"/><rect class="fm-co-box" x="352" y="184" width="47" height="47" rx="4"/><rect class="fm-co-halo" x="559" y="236" width="43" height="43" rx="4"/><rect class="fm-co-box" x="559" y="236" width="43" height="43" rx="4"/><rect class="fm-co-halo" x="568" y="268" width="26" height="19" rx="4"/><rect class="fm-co-box" x="568" y="268" width="26" height="19" rx="4"/><rect class="fm-co-halo" x="649" y="289" width="40" height="40" rx="4"/><rect class="fm-co-box" x="649" y="289" width="40" height="40" rx="4"/><rect class="fm-co-halo" x="797" y="238" width="40" height="40" rx="4"/><rect class="fm-co-box" x="797" y="238" width="40" height="40" rx="4"/><rect class="fm-co-halo" x="764" y="388" width="47" height="47" rx="4"/><rect class="fm-co-box" x="764" y="388" width="47" height="47" rx="4"/><rect class="fm-co-halo" x="7" y="31" width="690" height="40" rx="4"/><rect class="fm-co-box" x="7" y="31" width="690" height="40" rx="4"/><rect class="fm-co-halo" x="996" y="0" width="100" height="24" rx="4"/><rect class="fm-co-box" x="996" y="0" width="100" height="24" rx="4"/><rect class="fm-co-halo" x="1101" y="0" width="76" height="24" rx="4"/><rect class="fm-co-box" x="1101" y="0" width="76" height="24" rx="4"/><rect class="fm-co-halo" x="1185" y="0" width="76" height="24" rx="4"/><rect class="fm-co-box" x="1185" y="0" width="76" height="24" rx="4"/><rect class="fm-co-halo" x="-3" y="315" width="48" height="86" rx="4"/><rect class="fm-co-box" x="-3" y="315" width="48" height="86" rx="4"/><rect class="fm-co-halo" x="580" y="641" width="119" height="54" rx="4"/><rect class="fm-co-box" x="580" y="641" width="119" height="54" rx="4"/><g class="fm-co-badge"><circle cx="125" cy="156" r="18"/><text x="125" y="156" font-size="27">1</text></g><g class="fm-co-badge"><circle cx="262" cy="196" r="18"/><text x="262" y="196" font-size="27">2</text></g><g class="fm-co-badge"><circle cx="376" cy="251" r="18"/><text x="376" y="251" font-size="27">3</text></g><g class="fm-co-badge"><circle cx="580" cy="216" r="18"/><text x="580" y="216" font-size="27">4</text></g><g class="fm-co-badge"><circle cx="548" cy="278" r="18"/><text x="548" y="278" font-size="27">5</text></g><g class="fm-co-badge"><circle cx="629" cy="309" r="18"/><text x="629" y="309" font-size="27">6</text></g><g class="fm-co-badge"><circle cx="857" cy="258" r="18"/><text x="857" y="258" font-size="27">7</text></g><g class="fm-co-badge"><circle cx="831" cy="412" r="18"/><text x="831" y="412" font-size="27">8</text></g><g class="fm-co-badge"><circle cx="717" cy="51" r="18"/><text x="717" y="51" font-size="27">9</text></g><g class="fm-co-badge"><circle cx="1046" cy="44" r="18"/><text x="1046" y="44" font-size="27">10</text></g><g class="fm-co-badge"><circle cx="1139" cy="44" r="18"/><text x="1139" y="44" font-size="27">11</text></g><g class="fm-co-badge"><circle cx="1223" cy="44" r="18"/><text x="1223" y="44" font-size="27">12</text></g><g class="fm-co-badge"><circle cx="65" cy="358" r="18"/><text x="65" y="358" font-size="27">13</text></g><g class="fm-co-badge"><circle cx="211" cy="614" r="18"/><text x="211" y="614" font-size="27">14</text></g><g class="fm-co-badge"><circle cx="560" cy="668" r="18"/><text x="560" y="668" font-size="27">15</text></g><g class="fm-co-badge"><circle cx="300" cy="701" r="18"/><text x="300" y="701" font-size="27">16</text></g></svg></div><figcaption><p>A typical operation. Sources on one side, customers on the other, and the conduits you build between them. <a class="fm-shot-full" href="../../assets/images/field-manual/fm-map.webp">View full size</a></p><ol class="fm-callouts" role="list"><li><span>Source (a <a href="buildings.html#ley-line-nexus">Ley Line Nexus</a>)</span></li><li><span>Conduit, with mana pulses</span></li><li><span>Customer (a Wizard Academy)</span></li><li><span>Mood ring (<a href="#satisfaction">satisfaction</a>)</span></li><li><span>Need dots: bright means that type is supplied</span></li><li><span><a href="components.html#transformer">Transformer</a></span></li><li><span><a href="components.html#splitter">Splitter</a></span></li><li><span><a href="buildings.html#hybrids">Hybrid</a> (a Dwarven Forge)</span></li><li><span>Goal and <a href="#winning">Contentment streak</a> bar</span></li><li><span>Budget and <a href="#debt">credit limit</a></span></li><li><span>Daily income</span></li><li><span>Day and speed</span></li><li><span>[Info] tab: press <kbd>N</kbd></span></li><li><span>Minimap: press <kbd>M</kbd></span></li><li><span>Speed control (<a href="#time">time</a>)</span></li><li><span>Taskbar: back to the terminal</span></li></ol></figcaption></figure>
+      <!-- /fig:map -->
+      <p>All sources are visible from the start, along with the first <span class="num">3</span> customers. Any remaining customers come online one at a time, every <span class="num">5</span> days, with an <code>[OPS.STATUS]</code> notice. You can't complete an operation while customers are still waiting to appear, so leave yourself some budget for the latecomers.</p>
+      <p>Hover over any building to see what it produces or needs and how much it's currently receiving. Press <kbd>N</kbd> (or click the <strong>[Info]</strong> tab on the left edge) to open the Info drawer. Its <strong>Customers</strong> and <strong>Resources</strong> tabs list every building on the map, and clicking a row pans the camera there. Full details for each building are on <a href="buildings.html">Sources &amp; Customers</a>.</p>
+
+      <h2 id="conduits">Building conduits</h2>
+      <p>Conduits are the ley lines that carry mana. To build one:</p>
+      <ol>
+        <li>Left-click a source (or a component that's already receiving mana).</li>
+        <li>Left-click the destination. The conduit finds its own route.</li>
+        <li>To steer it, click open ground while drawing to pin a waypoint. Right-click removes the last pin; with no pins left it cancels the line. <kbd>Esc</kbd> cancels outright.</li>
+      </ol>
+      <!-- fig:conduit-drawing -->
+      <figure class="fm-figure" id="fig-conduit-drawing"><div class="fm-shot" style="max-width:972px"><img src="../../assets/images/field-manual/fm-conduit-drawing.webp" width="972" height="341" alt="A conduit being drawn from a ley line nexus through a pinned waypoint to an academy, with a prediction panel showing arcana arriving just under the need of 14, marked short." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 972 341" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="197" y="159" width="54" height="54" rx="4"/><rect class="fm-co-box" x="197" y="159" width="54" height="54" rx="4"/><rect class="fm-co-halo" x="375" y="103" width="46" height="46" rx="4"/><rect class="fm-co-box" x="375" y="103" width="46" height="46" rx="4"/><rect class="fm-co-halo" x="7" y="5" width="492" height="52" rx="4"/><rect class="fm-co-box" x="7" y="5" width="492" height="52" rx="4"/><g class="fm-co-badge"><circle cx="181" cy="186" r="14"/><text x="181" y="186" font-size="21">1</text></g><g class="fm-co-badge"><circle cx="375" cy="103" r="14"/><text x="375" y="103" font-size="21">2</text></g><g class="fm-co-badge"><circle cx="520" cy="112" r="14"/><text x="520" y="112" font-size="21">3</text></g><g class="fm-co-badge"><circle cx="515" cy="31" r="14"/><text x="515" y="31" font-size="21">4</text></g><g class="fm-co-badge"><circle cx="637" cy="256" r="14"/><text x="637" y="256" font-size="21">5</text></g></svg></div><figcaption><p>Drawing a conduit. Click open ground to pin the route; the prediction shows what will arrive before you commit.</p><ol class="fm-callouts" role="list"><li><span>Start: the source you clicked</span></li><li><span>Pinned waypoint</span></li><li><span>Route preview</span></li><li><span>Cost, and the pin hint</span></li><li><span>Prediction: what will arrive, and whether it's short</span></li></ol></figcaption></figure>
+      <!-- /fig:conduit-drawing -->
+      <p>A basic conduit costs <strong><span class="num">10</span>gc per hex step</strong>. The rules of the road:</p>
+      <ul>
+        <li><strong>Two conduits per source.</strong> A source can feed at most two conduits. To serve more buildings, run a conduit to a <a href="components.html#splitter">Splitter</a>.</li>
+        <li><strong>Customers have no limit.</strong> Run several conduits into one customer to top it up, or to bring it several types.</li>
+        <li><strong>Two conduits per hex.</strong> At most two conduits can share an open-ground hex. The router goes around full hexes and around buildings and components that aren't part of the line.</li>
+        <li><strong>Every conduit needs a use.</strong> A conduit must end at a component, or at a customer that uses what it carries. Try to send a customer a type it doesn't need and Dispatch refuses: <code>[GRID.TYPE] … doesn't use … energy.</code></li>
+        <li><strong>No duplicates.</strong> You can't build a second identical conduit between the same two points.</li>
+      </ul>
+      <p>You can build while the game is paused, and <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Z</kbd> undoes your last action.</p>
+
+      <h3 id="refunds">Tearing down and refunds</h3>
+      <p>Right-click a conduit and choose <strong>Tear Down</strong>, or a component and choose <strong>Remove</strong>. Anything you built yourself refunds <strong>in full</strong>, including the upgrade cost of an upgraded conduit. Infrastructure that was already on the map when you arrived refunds nothing. In demolish mode (<strong>Demolish</strong> on the radial menu), the HUD shows what the conduit or component under the cursor refunds before you click.</p>
+      <blockquote class="fm-memo">
+        <p>If you make a mistake, tear it up. Full refund. We're not monsters.</p>
+        <cite>Orientation memo, your first day</cite>
+      </blockquote>
+
+      <h2 id="capacity">Capacity</h2>
+      <p>A basic conduit carries up to <strong><span class="num">15</span> mana per day</strong>. An <a href="components.html#upgraded-conduits">upgraded conduit</a> carries <span class="num">30</span> mana per day.</p>
+      <p>Every source, hybrid and component divides its output <strong>evenly</strong> across its outgoing conduits of that type, whatever the buildings downstream actually need. A 30-mana source with two conduits sends 15 mana down each. A 30-mana source with only <em>one</em> basic conduit sends 15, and the other 15 goes nowhere.</p>
+      <div class="fm-note tip">
+        <span class="fm-note-label">Tip</span>
+        <p>Because splits are even, a customer that needs 3 gets the same share as one that needs 10. Plan your branches so the big consumers get their own conduits.</p>
+      </div>
+      <p>When a conduit runs above 80% of its capacity, its pulses speed up and its glow brightens. That's a visual warning only; nothing is lost.</p>
+
+      <h2 id="distance">Distance and dissipation</h2>
+      <p>Mana dissipates over distance: every conduit loses <strong><span class="num">0.2</span> mana per hex</strong>, which is <span class="num">1</span> mana for every <span class="num">5</span> hexes. The loss is charged once per conduit, on its total flow.</p>
+      <blockquote class="fm-memo">
+        <p>Energy depletes by 1 for every 5 hexes it travels.</p>
+        <cite>Field prompt</cite>
+      </blockquote>
+      <!-- fig:dissipation -->
+      <figure class="fm-figure" id="fig-dissipation"><div class="fm-shot" style="max-width:437px"><img src="../../assets/images/field-manual/fm-tip-conduit-dissipation.webp" width="437" height="284" alt="Tooltip on an arcana conduit: delivering 13.8 of 15, dissipation minus 1.2." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 437 284" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="193" y="170" width="213" height="28" rx="4"/><rect class="fm-co-box" x="193" y="170" width="213" height="28" rx="4"/><rect class="fm-co-halo" x="193" y="195" width="177" height="28" rx="4"/><rect class="fm-co-box" x="193" y="195" width="177" height="28" rx="4"/><g class="fm-co-badge"><circle cx="419" cy="184" r="11"/><text x="419" y="184" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="383" cy="209" r="11"/><text x="383" y="209" font-size="16">2</text></g></svg></div><figcaption><p>A conduit's tooltip shows how much it delivers and how much it loses to distance.</p><ol class="fm-callouts" role="list"><li><span>Delivered against capacity</span></li><li><span>Lost to distance</span></li></ol></figcaption></figure>
+      <!-- /fig:dissipation -->
+      <p>So a full 15 mana sent down a 10-hex conduit arrives as 13 mana. If the customer at the end needs 15, it's short, and a short customer gets frustrated. Three ways out:</p>
+      <ul>
+        <li><strong>Send surplus.</strong> Feed more than the exact demand so there's room for the loss.</li>
+        <li><strong>Use a Relay Station.</strong> A conduit that ends at a <a href="components.html#relay-station">Relay Station</a> loses nothing, however long it is. Only the leg after the last relay pays dissipation.</li>
+        <li><strong>For fire, set up Enchanted Flames.</strong> An arcana conduit sharing or neighboring a hex with a fire conduit cuts the loss on every fire conduit on the map, to as little as 0.1 mana per hex. See <a href="interactions.html#enchanted-flames">Enchanted Flames</a>.</li>
+      </ul>
+
+      <h2 id="money">Money</h2>
+      <p id="gc-unit">AG&amp;W pays in <strong>Gold Crowns</strong>, written <strong>gc</strong> in this manual. Prices, budgets, upkeep and revenue are all in gc, so a 50gc Relay Station costs 50 Gold Crowns. Each operation sets its own starting budget.</p>
+      <h3 id="revenue">Revenue</h3>
+      <p>Customers pay continuously. A customer's daily revenue is:</p>
+      <p class="fm-note"><span class="fm-note-label">Formula</span>total demand in mana × <span class="num">2</span>gc × share of demand supplied × mood multiplier</p>
+      <p>A Farming Village that needs 5 mana of water and 3 of earth earns <span class="num">16</span>gc per day when fully supplied and Content. If it only gets half its mana, it pays half. Angry and Furious customers pay nothing at all. Some <a href="interactions.html">interactions</a> add revenue bonuses or passive income on top.</p>
+      <h3 id="costs">Costs</h3>
+      <ul>
+        <li><strong>Construction:</strong> conduits at 10gc per hex (25gc when upgraded), components at their listed price.</li>
+        <li><strong>Upkeep:</strong> every component charges a small amount per day. Conduits have no upkeep.</li>
+        <li><strong>Furious customers:</strong> each one costs you <span class="num">50</span>gc per day on top of paying nothing.</li>
+      </ul>
+      <h3 id="debt">Credit limit</h3>
+      <p>Your budget can go below zero. You can keep building on credit as long as each purchase leaves you above your credit limit, which the briefing shows as <code>Credit limit: -N GC</code>. If your balance ever reaches the limit, the operation fails immediately with an audit. The limit grows over the campaign, from <span class="num">100</span>gc in the first operations to <span class="num">800</span>gc at the end.</p>
+      <p>Budget warnings appear once you drop under 200gc.</p>
+
+      <h2 id="satisfaction">Customer satisfaction</h2>
+      <p>Every customer tracks <strong>frustration</strong> for each mana type it needs. Its mood, shown by the colored ring around it, is set by its worst type.</p>
+      <ul>
+        <li>While a type is under-supplied, frustration rises each day by the shortfall in mana times the customer's <strong>sensitivity</strong>. Sensitivity is measured in <strong id="feels-unit">feels</strong>: a customer with 1.5 feels that is 2 mana short gains 3 frustration a day. Touchy customers like the Wizard Academy (1.5 feels) sour quickly; a Farming Village (0.5 feels) is patient.</li>
+        <li>While a type is fully supplied, its frustration falls by <span class="num">3</span> per day.</li>
+      </ul>
+      <div class="fm-table-wrap">
+        <table class="fm-table">
+          <caption>Moods</caption>
+          <thead><tr><th>Mood</th><th>Frustration</th><th>Ring</th><th class="n">Revenue</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Content</th><td>0&ndash;20</td><td>green (blue in colorblind mode)</td><td class="n">100%</td></tr>
+            <tr><th scope="row">Annoyed</th><td>21&ndash;45</td><td>yellow</td><td class="n">90%</td></tr>
+            <tr><th scope="row">Frustrated</th><td>46&ndash;65</td><td>orange</td><td class="n">75%</td></tr>
+            <tr><th scope="row">Angry</th><td>66&ndash;85</td><td>red</td><td class="n">0%</td></tr>
+            <tr><th scope="row">Furious</th><td>86&ndash;100</td><td>pulsing bright red</td><td class="n">0% and −50gc/day</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- fig:moods -->
+      <figure class="fm-figure" id="fig-moods"><div class="fm-shot-row moods"><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-content.webp" width="220" height="180" alt="Customer with a green Content ring." loading="lazy" decoding="async"></div><p class="fm-shot-label">Content</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-annoyed.webp" width="220" height="180" alt="Customer with a yellow Annoyed ring." loading="lazy" decoding="async"></div><p class="fm-shot-label">Annoyed</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-frustrated.webp" width="220" height="180" alt="Customer with an orange Frustrated ring." loading="lazy" decoding="async"></div><p class="fm-shot-label">Frustrated</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-angry.webp" width="220" height="180" alt="Customer with a red Angry ring." loading="lazy" decoding="async"></div><p class="fm-shot-label">Angry</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-furious.webp" width="220" height="180" alt="Customer with a bright red Furious ring." loading="lazy" decoding="async"></div><p class="fm-shot-label">Furious</p></div></div><figcaption><p>Customer moods, from Content to Furious. Angry and Furious customers pay nothing.</p></figcaption></figure>
+      <!-- /fig:moods -->
+      <p>Hover over a customer to see each type's <code>got / need</code> and whether its mood is improving or declining. Recovery is slow: a Furious customer needs weeks of full supply to calm down, so it's far cheaper to fix shortages early.</p>
+      <!-- fig:customer-short -->
+      <figure class="fm-figure" id="fig-customer-short"><div class="fm-shot" style="max-width:400px"><img src="../../assets/images/field-manual/fm-tip-customer-short.webp" width="400" height="366" alt="Tooltip for a wizard academy: status annoyed, declining, arcana 13.8 of 14 marked short, fire and water OK, and three interaction tags." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 400 366" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="109" y="143" width="123" height="28" rx="4"/><rect class="fm-co-box" x="109" y="143" width="123" height="28" rx="4"/><rect class="fm-co-halo" x="109" y="168" width="204" height="28" rx="4"/><rect class="fm-co-box" x="109" y="168" width="204" height="28" rx="4"/><rect class="fm-co-halo" x="316" y="243" width="69" height="28" rx="4"/><rect class="fm-co-box" x="316" y="243" width="69" height="28" rx="4"/><g class="fm-co-badge"><circle cx="245" cy="157" r="11"/><text x="245" y="157" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="96" cy="182" r="11"/><text x="96" y="182" font-size="16">2</text></g><g class="fm-co-badge"><circle cx="326" cy="182" r="11"/><text x="326" y="182" font-size="16">3</text></g><g class="fm-co-badge"><circle cx="350" cy="284" r="11"/><text x="350" y="284" font-size="16">4</text></g></svg></div><figcaption><p>Hovering over a customer shows what each mana type receives against what it needs. The !! marks a type that's short.</p><ol class="fm-callouts" role="list"><li><span>Mood trend</span></li><li><span>Received against need, per type</span></li><li><span><code>!!</code>marks a type that's short</span></li><li><span>Revenue, scaled by mood</span></li></ol></figcaption></figure>
+      <!-- /fig:customer-short -->
+      <h3 id="complaints">Complaints</h3>
+      <p>The first time a customer reaches Frustrated, Angry or Furious, it files a <strong>complaint ticket</strong>. Complaints are a warning; the money effects come from the mood itself.</p>
+
+      <h2 id="time">Time</h2>
+      <p>The game runs in <strong>days</strong>, starting at Day 1. Operations start at the slowest speed, and you can change it with the speed button at the bottom of the screen or the keyboard:</p>
+      <div class="fm-table-wrap">
+        <table class="fm-table">
+          <thead><tr><th>Speed</th><th>Real time per game day</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1x</th><td>about 10 seconds</td></tr>
+            <tr><th scope="row">2x</th><td>about 5 seconds</td></tr>
+            <tr><th scope="row">3x</th><td>about 3.3 seconds</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><kbd>Space</kbd> pauses and resumes; <kbd>+</kbd> and <kbd>-</kbd> step the speed. While paused the world freezes, but you can still pan, inspect and build. The game does not pause itself when you switch to another window, so you can leave an operation running in the background. Going back to the terminal with <kbd>F1</kbd> does pause it.</p>
+      <p>The game autosaves every 5 days by default (adjustable in Settings).</p>
+
+      <h2 id="winning">Winning and losing</h2>
+      <p>The goal is shown at the top of the screen and in the briefing.</p>
+      <ul>
+        <li><strong>Connect all consumers.</strong> The first operations end as soon as every customer is receiving everything it needs.</li>
+        <li><strong>Keep everyone Content.</strong> Most operations ask for every customer to be fully supplied <em>and</em> Content at the same time for a number of consecutive days. A progress bar counts the streak. If anyone slips, the streak resets to zero.</li>
+        <li><strong>Special objectives.</strong> Some later operations add their own twist, such as a deadline, a minimum budget at the end, or a different target entirely. The briefing spells it out.</li>
+      </ul>
+      <p>An operation fails if your budget hits the credit limit, or if it has a deadline and time runs out. You can retry straight away or return to the terminal.</p>
+      <p>When you win, you're promoted and the day you finished on is recorded as your <strong>best day</strong> for that operation (lower is better). Each operation has its own leaderboard on Steam.</p>
+
+      <h2 id="after-the-campaign">After the campaign</h2>
+      <p>Finish the campaign and two more ways to play open up on your terminal:</p>
+      <ul>
+        <li><strong>Freelance Operations</strong> generates a fresh contract every time: a random map with 3 to 5 sources of at least three types, 4 to 10 customers and 3 to 5 mana types. Customers are dealt so the same kind rarely shows up twice. Every component and upgrade is available, and you work within the credit limit your career has earned. Keep every customer Content for the required streak, which is longer on maps with more customers. A finished job closes with <strong>Contract Complete</strong>; Freelance work doesn't change your title. It also brings customers you won't meet in the campaign. See <a href="buildings.html#freelance-customers">Freelance customers</a>.</li>
+        <li><strong>Custom Requisitions</strong> (Form 27-B) lets you design your own job. You pick the map size, 1 to 8 sources, 2 to 12 customers, the starting budget, which mana types appear, the goal and how long it must hold, your credit limit, and an optional deadline. The form checks your plan as you fill it in: a field turns red when the job can't be built, and Generate waits until it's fixed. A finished job closes with <strong>Requisition Complete</strong>.</li>
+      </ul>
+      <p>Two more things work with both:</p>
+      <ul>
+        <li><strong>Contract of the Day</strong> arrives earlier, once every component is unlocked (after The Filtering Problem). The Grimoire offers one contract a day, seeded by the date, so everyone plays the same map that day, with its own leaderboard.</li>
+        <li><strong>Contract codes.</strong> Every Freelance contract, Custom Requisition and daily contract has a 16-character code, shown in its briefing, the pause menu and the completion screen. Type or paste one into Form 27-B's Contract Code row to play the same map, or share it with a friend.</li>
+      </ul>
+      <p>Form 27-B offers three goals:</p>
+      <ul>
+        <li><strong>Satisfaction Threshold:</strong> keep every customer fully supplied and Content for the set number of days.</li>
+        <li><strong>Connect All Consumers:</strong> supply every customer with everything it needs.</li>
+        <li><strong>Overload a Citadel:</strong> the map always includes a <a href="buildings.html#dark-citadel">Dark Citadel</a>. Deliver at least 150% of its total need for the set number of days. It needs at least four sources and all four of the Citadel's mana types approved.</li>
+      </ul>
+      <nav class="fm-pager" aria-label="Previous and next page">
+        <a class="prev" href="index.html"><span>← Previous</span>Overview</a>
+        <a class="next" href="mana.html"><span>Next →</span>Energy Types</a>
+      </nav>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>Field Manual written for <em>Arcana, Gas &amp; Waterworks Inc.</em> version 1.1.0 · <a href="../">agw-game.com</a></p>
+    <p>© 2026 Shawn Rider <em>"Games for people who play."</em></p>
+  </footer>
+
+  <!-- Text for the scripts (../lang.js); tools/l10n_site.py translates it -->
+  <template id="l10n-js">
+    <p data-k="fm.table">Table</p>
+    <p data-k="fm.table_scrolls">{table} (scrolls sideways)</p>
+    <p data-k="fm.scroll_hint">Scroll sideways for more columns</p>
+    <p data-k="fm.no_results">No entries found. Try another word.</p>
+    <p data-k="fm.no_results_announce">No entries found.</p>
+    <p data-k="fm.results.one">{n} result. Press the down arrow to browse it.</p>
+    <p data-k="fm.results.other">{n} results. Press the down arrow to browse them.</p>
+  </template>
+
+  <script src="../../lang.js"></script>
+  <script src="../../field-manual/field-manual.js"></script>
+</body>
+</html>

@@ -1066,3 +1066,6 @@ kbd {
   letter-spacing: 0.02em;
   color: var(--text-dim);
 }
+
+/* Language link in the top bar (tools/l10n_site.py writes it) */
+.fm-topbar .lang-switch { font-size: 1.2rem; }

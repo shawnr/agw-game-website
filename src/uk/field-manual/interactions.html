@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactions — AG&amp;W Field Manual</title>
+  <meta name="description" content="All eight mana interactions in AG&amp;W Inc.: how stacked and adjacent conduits react, what each interaction does, and how eruptions work.">
+  <meta property="og:title" content="Interactions — AG&amp;W Field Manual">
+  <meta property="og:description" content="All eight mana interactions in AG&amp;W Inc.: how stacked and adjacent conduits react, what each interaction does, and how eruptions work.">
+  <meta property="og:image" content="https://agw-game.com/assets/images/capsule-header.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agw-game.com/uk/field-manual/interactions.html">
+  <link rel="icon" type="image/png" href="../../assets/images/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Almendra:wght@400;700&family=Philosopher:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../field-manual/field-manual.css">
+  <!-- l10n:head -->
+  <link rel="canonical" href="https://agw-game.com/uk/field-manual/interactions.html">
+  <link rel="alternate" hreflang="en" href="https://agw-game.com/field-manual/interactions.html">
+  <link rel="alternate" hreflang="uk" href="https://agw-game.com/uk/field-manual/interactions.html">
+  <link rel="alternate" hreflang="x-default" href="https://agw-game.com/field-manual/interactions.html">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:locale:alternate" content="en_US">
+  <!-- /l10n:head -->
+</head>
+<body class="fm">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="fm-topbar">
+    <a class="fm-home" href="../"><img src="../../assets/images/icon.png" alt="" width="28" height="28">AG&amp;W Inc.</a>
+    <a class="fm-topbar-title" href="./">Field Manual</a>
+    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Play on Steam]</a>
+    <!-- l10n:switch --><a class="lang-switch" href="../../field-manual/interactions.html" hreflang="en" lang="en">English</a><!-- /l10n:switch -->
+    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Contents</button>
+  </header>
+
+  <div class="fm-layout">
+    <aside class="fm-sidebar" id="fm-sidebar">
+      <div class="fm-search" role="search">
+        <label for="fm-search-input">Search the manual</label>
+        <input id="fm-search-input" type="search" placeholder="relay, upkeep, eruption…" autocomplete="off" spellcheck="false">
+        <ul class="fm-results" id="fm-search-results" aria-label="Search results" hidden></ul>
+        <p class="sr-only" id="fm-search-status" aria-live="polite"></p>
+      </div>
+      <nav class="fm-nav" aria-label="Field Manual">
+        <p class="fm-nav-heading">Contents</p>
+        <ol>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="how-to-play.html">How to Play</a></li>
+          <li><a href="mana.html">Energy Types</a></li>
+          <li><a href="buildings.html">Sources &amp; Customers</a></li>
+          <li><a href="components.html">Components &amp; Conduits</a></li>
+          <li><a href="interactions.html" aria-current="page">Interactions</a></li>
+          <li><a href="controls.html">Controls</a></li>
+          <li><a href="tips.html">Tips &amp; Troubleshooting</a></li>
+        </ol>
+      </nav>
+    </aside>
+
+    <main class="fm-content" id="main" tabindex="-1">
+      <p class="fm-crumb">Field Manual</p>
+      <h1>Interactions</h1>
+      <p class="fm-lede">Run two different mana types too close together and they react. Some reactions earn you money. Some cost you mana, or cost your customers' revenue. There are eight in all.</p>
+
+      <h2 id="how-interactions-work">How interactions work</h2>
+      <ul>
+        <li><strong>Stacked: full strength.</strong> Two conduits of different types on the <em>same hex</em> react at 100%.</li>
+        <li><strong>Adjacent: half strength.</strong> Different types on <em>neighboring</em> hexes react at 50%.</li>
+        <li><strong>Any farther apart:</strong> nothing happens.</li>
+      </ul>
+      <p>Interactions are checked once per game day. A few details worth knowing:</p>
+      <ul>
+        <li>What matters is the conduit's type and route, not how much is flowing. An idle conduit still reacts.</li>
+        <li><strong>A building's own hex never reacts.</strong> Conduits react only along the way, on a hex they share or side by side, so two lines arriving at the same building don't react there. Bring them in from different directions and they won't touch at all: up to three conduits can reach a building without touching. Components are different: a Relay, Splitter, Transformer, Battery or Filter hex does react.</li>
+        <li><a href="components.html#raw-mixed-conduits">Raw mixed and merged lines</a> carry two types, so they react with themselves on every hex they cross, with no second conduit needed.</li>
+        <li><a href="components.html#insulated-conduits">Insulated conduits</a> (anything leaving a Filter) never react, and are immune to eruptions.</li>
+        <li>Reactions of the same pair on neighboring hexes can share a <strong>zone</strong>, which uses the strongest reaction inside it. A long shared run is still many zones, and each hazard zone rolls for eruptions on its own.</li>
+      </ul>
+      <p>Click any reacting hex to open the inspector. It names the interaction, explains it, and shows whether it's at <code>100% (stacked conduits)</code> or <code>50% (adjacent conduits)</code>. Tooltips show the results, too: a fire conduit losing less to distance, a customer earning a bonus or paying less in the fog, a discounted Filter, and a conduit that lost mana to an eruption, listed separately from its distance loss.</p>
+      <!-- fig:inspector -->
+      <!-- /fig:inspector -->
+      <blockquote class="fm-memo">
+        <p>Two different energy types are reacting here. Conduits sharing a hex react at full strength; conduits in adjacent hexes react at half strength. Click a reacting hex any time to see what the interaction does.</p>
+        <cite>Field prompt</cite>
+      </blockquote>
+
+      <h2 id="chart">Interaction chart</h2>
+      <div class="fm-table-wrap">
+        <table class="fm-table fm-matrix">
+          <thead><tr><th><span class="sr-only">Mana type</span></th><th><span class="mana arcana">Arcana</span></th><th><span class="mana fire">Fire</span></th><th><span class="mana water">Water</span></th><th><span class="mana earth">Earth</span></th><th><span class="mana gas">Gas</span></th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span class="mana arcana">Arcana</span></th><td class="self">&middot;</td><td class="beneficial"><a href="#enchanted-flames">Enchanted Flames</a></td><td class="beneficial"><a href="#purification">Purification</a></td><td class="muted">none</td><td class="muted">none</td></tr>
+            <tr><th scope="row"><span class="mana fire">Fire</span></th><td class="beneficial"><a href="#enchanted-flames">Enchanted Flames</a></td><td class="self">&middot;</td><td class="hazard"><a href="#steam-clouds">Steam Clouds</a></td><td class="mixed"><a href="#magma-vents">Magma Vents</a></td><td class="hazard"><a href="#explosion-risk">Explosion Risk</a></td></tr>
+            <tr><th scope="row"><span class="mana water">Water</span></th><td class="beneficial"><a href="#purification">Purification</a></td><td class="hazard"><a href="#steam-clouds">Steam Clouds</a></td><td class="self">&middot;</td><td class="beneficial"><a href="#fertile-growth">Fertile Growth</a></td><td class="beneficial"><a href="#mineral-springs">Mineral Springs</a></td></tr>
+            <tr><th scope="row"><span class="mana earth">Earth</span></th><td class="muted">none</td><td class="mixed"><a href="#magma-vents">Magma Vents</a></td><td class="beneficial"><a href="#fertile-growth">Fertile Growth</a></td><td class="self">&middot;</td><td class="beneficial"><a href="#mineral-deposits">Mineral Deposits</a></td></tr>
+            <tr><th scope="row"><span class="mana gas">Gas</span></th><td class="muted">none</td><td class="hazard"><a href="#explosion-risk">Explosion Risk</a></td><td class="beneficial"><a href="#mineral-springs">Mineral Springs</a></td><td class="beneficial"><a href="#mineral-deposits">Mineral Deposits</a></td><td class="self">&middot;</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><span class="badge beneficial">Beneficial</span> helps you. <span class="badge mixed">Mixed</span> helps and hurts. <span class="badge hazard">Hazard</span> costs you mana or revenue.</p>
+
+      <h2 id="entries">The eight interactions</h2>
+      <div class="fm-entries">
+
+        <article class="fm-entry" id="fertile-growth" data-keywords="earth water farm farming village revenue bonus turnips">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#fertile-growth">Fertile Growth</a></h3><span class="badge beneficial">Beneficial</span></div>
+          <div class="fm-pair"><span class="mana earth">Earth</span><span class="plus">+</span><span class="mana water">Water</span></div>
+          <p class="fm-entry-sub">Earth and water mixing enriches the land. Farms within 3 hexes of where the lines meet earn more revenue: +25% when the conduits share a hex, +12.5% when they run side by side.</p>
+          <dl class="fm-stats"><div><dt>Stacked</dt><dd>+25%</dd></div><div><dt>Adjacent</dt><dd>+12.5%</dd></div><div><dt>Range</dt><dd>3 hexes</dd></div></dl>
+          <ul>
+            <li>Applies to <a href="buildings.html#farming-village">Farming Villages</a> within 3 hexes of the zone's center. Several zones don't add up; a village gets the best one.</li>
+            <li>A Farming Village needs earth and water anyway. Run its two supply lines together for a few hexes before they arrive and they set this up right beside it.</li>
+          </ul>
+          <p class="fm-lore">Farmers near the Greendale junction noticed their turnips growing to the size of wheelbarrows after a nearby earth conduit sprang a leak into the irrigation canal. The farmers don't care. They're rich.</p>
+        </article>
+
+        <article class="fm-entry" id="enchanted-flames" data-keywords="arcana fire dissipation distance loss travel farther purple fireballs">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#enchanted-flames">Enchanted Flames</a></h3><span class="badge beneficial">Beneficial</span></div>
+          <div class="fm-pair"><span class="mana arcana">Arcana</span><span class="plus">+</span><span class="mana fire">Fire</span></div>
+          <p class="fm-entry-sub">Enchanted Flames keep every fire conduit on the grid burning hot, so fire travels farther: fire loses 0.1 mana per hex instead of 0.2 when an arcana and a fire conduit share a hex, 0.15 per hex when they run side by side.</p>
+          <dl class="fm-stats"><div><dt>Stacked</dt><dd>0.1 mana/hex</dd></div><div><dt>Adjacent</dt><dd>0.15 mana/hex</dd></div><div><dt>Normal</dt><dd>0.2 mana/hex</dd></div></dl>
+          <ul>
+            <li>Cuts the distance loss of <strong>every fire conduit on the map</strong>, not only those near the zone. Several zones don't add up; the strongest counts.</li>
+            <li>It works after the conduit's capacity, so the saving reaches your customers: a full 15 mana of fire sent down a 10-hex conduit arrives as 14 instead of 13.</li>
+            <li>A fire conduit's tooltip shows the cut as <code>Interaction: -50% dissipation</code> (or -25% side by side), and the route preview while you draw accounts for it.</li>
+          </ul>
+          <p class="fm-lore">The first recorded instance occurred when a junior technician routed an arcana conduit past the Anvilgate district. The resulting purple-tinged fireballs were spectacular. The singed eyebrows of three blacksmiths were less so. AG&amp;W now considers it a 'feature.'</p>
+        </article>
+
+        <article class="fm-entry" id="mineral-deposits" data-keywords="earth gas passive income money crystals">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#mineral-deposits">Mineral Deposits</a></h3><span class="badge beneficial">Beneficial</span></div>
+          <div class="fm-pair"><span class="mana earth">Earth</span><span class="plus">+</span><span class="mana gas">Gas</span></div>
+          <p class="fm-entry-sub">Gas seeping through earth veins crystallizes valuable minerals. Each contiguous zone pays income however long it runs: 5 GC/day when the conduits share a hex, 2.5 GC/day when they run side by side.</p>
+          <dl class="fm-stats"><div><dt>Stacked</dt><dd>+5gc/day</dd></div><div><dt>Adjacent</dt><dd>+2.5gc/day</dd></div></dl>
+          <ul>
+            <li>See <a href="#passive-income">Passive income</a> for how zones are counted. In short: one payment per separate crossing, however long the crossing is.</li>
+          </ul>
+          <p class="fm-lore">The Deepdelve Mining Company discovered this effect by accident when a gas line ruptured underground. Instead of the expected explosion, they found the tunnel walls crusted with valuable crystals. They now send AG&amp;W a thank-you basket every quarter.</p>
+        </article>
+
+        <article class="fm-entry" id="purification" data-keywords="arcana water filter upkeep discount cheaper">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#purification">Purification</a></h3><span class="badge beneficial">Beneficial</span></div>
+          <div class="fm-pair"><span class="mana arcana">Arcana</span><span class="plus">+</span><span class="mana water">Water</span></div>
+          <p class="fm-entry-sub">Arcana-infused water cleans out every Filter on the grid: upkeep is halved when the conduits share a hex, and cut by a quarter when they run side by side.</p>
+          <dl class="fm-stats"><div><dt>Stacked</dt><dd>−50% upkeep</dd></div><div><dt>Adjacent</dt><dd>−25% upkeep</dd></div></dl>
+          <ul>
+            <li>Discounts the upkeep of every <a href="components.html#filter">Filter</a> you own, wherever it is. The strongest zone counts. Filter tooltips show the discount as <code>(Purification -N%)</code>.</li>
+            <li>A Wizard Academy needs both arcana and water. Run those two lines together on the way in to set this up.</li>
+          </ul>
+          <p class="fm-lore">Wizard Academy researchers discovered that arcana-charged water spontaneously purifies itself, which they called 'a breakthrough in thaumaturgical sanitation.' The Sanitation Department called it 'finally, something useful from the wizard nerds.' Relations between the departments remain frosty.</p>
+        </article>
+
+        <article class="fm-entry" id="explosion-risk" data-keywords="fire gas explode explosion eruption hazard loss danger">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#explosion-risk">Explosion Risk</a></h3><span class="badge hazard">Hazard</span></div>
+          <div class="fm-pair"><span class="mana fire">Fire</span><span class="plus">+</span><span class="mana gas">Gas</span></div>
+          <p class="fm-entry-sub">Fire near gas conduits is dangerously volatile. Each reacting hex has a 3% chance per day to erupt and drain the lines through it: 30% energy loss when the conduits share a hex, 15% when they run side by side. Upgraded conduits take half. Long shared runs erupt often.</p>
+          <dl class="fm-stats"><div><dt>Chance</dt><dd>3%/day</dd></div><div><dt>Stacked loss</dt><dd>30%</dd></div><div><dt>Adjacent loss</dt><dd>15%</dd></div><div><dt>Upgraded</dt><dd>half</dd></div></dl>
+          <ul>
+            <li>See <a href="#eruptions">Eruptions</a> below for exactly what gets hit.</li>
+            <li>A raw <a href="buildings.html#flare-pit">Flare Pit</a> line, or a merged fire + gas line, is a separate 3% roll on <em>every hex</em>. A 15-hex line erupts on roughly 37% of days.</li>
+            <li>Avoid it by keeping fire and gas at least two hexes apart, or by <a href="components.html#filter">filtering</a> one of them so it's insulated.</li>
+            <li>A <a href="buildings.html#goblin-bazaar">Goblin Bazaar</a> needs both fire and gas. Bring the two lines in from different directions so they never share or neighbor a hex on the way.</li>
+          </ul>
+          <p class="fm-lore">AG&amp;W Safety Regulation 7.4.1 states: 'Under no circumstances shall fire and gas conduits be routed alongside (and NEVER atop) one another.' AG&amp;W Safety Incident Report 7.4.1a through 7.4.1z document every time someone ignored this regulation. The filing cabinet is fireproof.</p>
+        </article>
+
+        <article class="fm-entry" id="steam-clouds" data-keywords="fire water steam fog revenue penalty meter readers">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#steam-clouds">Steam Clouds</a></h3><span class="badge hazard">Hazard</span></div>
+          <div class="fm-pair"><span class="mana fire">Fire</span><span class="plus">+</span><span class="mana water">Water</span></div>
+          <p class="fm-entry-sub">Fire and water make a fog that rolls down the line. AG&amp;W's meter readers can't find the customers' mana meters, so some are skipped: −20% revenue when the conduits share a hex, −10% when they run side by side.</p>
+          <dl class="fm-stats"><div><dt>Stacked</dt><dd>−20% revenue</dd></div><div><dt>Adjacent</dt><dd>−10% revenue</dd></div></dl>
+          <ul>
+            <li><strong>Every customer fed through the fog pays less.</strong> That's any customer at the end of either conduit in the zone, including customers further down the line through a Relay, Splitter, Battery or Transformer. It hits whatever type the customer receives, not just fire and water.</li>
+            <li>A customer in several fog zones takes the worst one; they don't add up. The penalty applies on top of any revenue bonus.</li>
+            <li><a href="components.html#insulated-conduits">Filtered conduits</a> are immune, as with every reaction.</li>
+            <li>The customer's tooltip shows it as <code>Interaction: -20% revenue (Steam Clouds)</code>. Wizard Academies need both fire and water, so bring those two lines in from different directions.</li>
+          </ul>
+          <p class="fm-lore">The steam is mostly harmless. Residents near affected junctions have complained about perpetual fog, damp laundry, and an inability to see their own front doors. The tourism board, however, markets the area as 'Mystical Mist Valley' and charges admission.</p>
+        </article>
+
+        <article class="fm-entry" id="magma-vents" data-keywords="earth fire magma dwarven forge revenue eruption mixed">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#magma-vents">Magma Vents</a></h3><span class="badge mixed">Mixed</span></div>
+          <div class="fm-pair"><span class="mana earth">Earth</span><span class="plus">+</span><span class="mana fire">Fire</span></div>
+          <p class="fm-entry-sub">Fire superheating earth creates volatile magma vents. Dwarven Forges within 3 hexes of where the lines meet earn more revenue, and each reacting hex has a 2% chance per day to erupt: +30% revenue and 15% eruption loss when the conduits share a hex, +15% and 7.5% when they run side by side. Upgraded conduits take half the loss.</p>
+          <dl class="fm-stats"><div><dt>Forge bonus</dt><dd>+30% / +15%</dd></div><div><dt>Chance</dt><dd>2%/day</dd></div><div><dt>Stacked loss</dt><dd>15%</dd></div><div><dt>Adjacent loss</dt><dd>7.5%</dd></div></dl>
+          <ul>
+            <li>The revenue bonus applies to <a href="buildings.html#dwarven-forge">Dwarven Forges</a> within 3 hexes of the zone's center (+30% stacked, +15% adjacent).</li>
+            <li>A Dwarven Forge needs fire and earth. Run those two lines together on the way in to earn the bonus, and accept that they can erupt; bring them in from different directions to avoid it.</li>
+            <li>A raw <a href="buildings.html#caldera">Caldera</a> line, or a merged fire + earth line, is Magma Vents along its whole length.</li>
+          </ul>
+          <p class="fm-lore">The first magma vent eruption was mistaken for a dragon attack. After the town guard spent three hours shooting arrows at a crack in the ground, AG&amp;W dispatched an engineer who explained the situation. The guard captain still insists it was 'a very flat dragon.'</p>
+        </article>
+
+        <article class="fm-entry" id="mineral-springs" data-keywords="gas water passive income money healing bathhouse">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#mineral-springs">Mineral Springs</a></h3><span class="badge beneficial">Beneficial</span></div>
+          <div class="fm-pair"><span class="mana gas">Gas</span><span class="plus">+</span><span class="mana water">Water</span></div>
+          <p class="fm-entry-sub">Gas bubbling up through water leaves mineral-laden springs. Each contiguous zone pays income however long it runs: 3 GC/day when the conduits share a hex, 1.5 GC/day when they run side by side.</p>
+          <dl class="fm-stats"><div><dt>Stacked</dt><dd>+3gc/day</dd></div><div><dt>Adjacent</dt><dd>+1.5gc/day</dd></div></dl>
+          <ul>
+            <li>Paid once per separate crossing. See <a href="#passive-income">Passive income</a>.</li>
+          </ul>
+          <p class="fm-lore">When a gas conduit leaked into the Clearwater Reservoir, locals braced for disaster. Instead, the water developed remarkable healing properties. The local bathhouse now charges fifty gold per soak, and AG&amp;W receives a modest licensing fee for what they officially classify as 'controlled infrastructure synergy.'</p>
+        </article>
+      </div>
+
+      <h2 id="eruptions">Eruptions</h2>
+      <p><a href="#explosion-risk">Explosion Risk</a> and <a href="#magma-vents">Magma Vents</a> can erupt. Here's exactly how:</p>
+      <ul>
+        <li>Each hazard zone rolls <strong>once per day</strong>. The chance (3% or 2%) is the same at full and half strength; only the size of the loss is halved for adjacent conduits.</li>
+        <li>When a zone erupts, <strong>every conduit passing through it</strong> loses that share of its flow, whatever type it carries. A water line that happens to cross a fire + gas zone gets hit too.</li>
+        <li>The loss lasts until the next day's check. Affected lines flash red, the screen shakes, and a <code>[HAZARD] Eruption!</code> notice tells you how many conduits lost energy and how much. A hit conduit's tooltip shows <code>Eruption: -N% this cycle</code>, separate from its distance loss.</li>
+        <li><a href="components.html#upgraded-conduits">Upgraded conduits</a> are hardened and take half the loss: 15% instead of 30% in an Explosion Risk zone, 7.5% instead of 15% in Magma Vents. <a href="components.html#insulated-conduits">Insulated conduits</a> take none.</li>
+        <li>A <a href="components.html#battery">Battery</a> downstream of a conduit that erupted covers the dip from its charge.</li>
+        <li>Every hex of a long line is its own zone with its own roll. The chance that <em>something</em> erupts on a given day climbs quickly with length: about 37% per day for a 15-hex raw fire + gas line.</li>
+      </ul>
+      <!-- fig:eruption -->
+      <!-- /fig:eruption -->
+      <!-- fig:eruption-tip -->
+      <figure class="fm-figure" id="fig-eruption-tip"><div class="fm-shot" style="max-width:421px"><img src="../../assets/images/field-manual/fm-eruption-tip.webp" width="421" height="252" alt="Fire conduit tooltip showing minus 30 percent from the eruption." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 421 252" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="96" y="131" width="177" height="28" rx="4"/><rect class="fm-co-box" x="96" y="131" width="177" height="28" rx="4"/><rect class="fm-co-halo" x="96" y="156" width="312" height="28" rx="4"/><rect class="fm-co-box" x="96" y="156" width="312" height="28" rx="4"/><rect class="fm-co-halo" x="96" y="206" width="150" height="28" rx="4"/><rect class="fm-co-box" x="96" y="206" width="150" height="28" rx="4"/><g class="fm-co-badge"><circle cx="83" cy="145" r="11"/><text x="83" y="145" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="83" cy="170" r="11"/><text x="83" y="170" font-size="16">2</text></g><g class="fm-co-badge"><circle cx="83" cy="220" r="11"/><text x="83" y="220" font-size="16">3</text></g></svg></div><figcaption><p>An eruption shows on the conduit's tooltip, separate from its distance loss.</p><ol class="fm-callouts" role="list"><li><span>Distance loss</span></li><li><span>Eruption loss, shown separately</span></li><li><span>The zone it's in</span></li></ol></figcaption></figure>
+      <!-- /fig:eruption-tip -->
+      <div class="fm-note warn"><span class="fm-note-label">Why it matters</span><p>A one-day 30% loss can drop a customer below its need, which costs revenue and breaks a Contentment streak. If an operation's goal is a long streak, a fire + gas crossing is a lottery ticket you don't want.</p></div>
+
+      <h2 id="passive-income">Passive income</h2>
+      <p><a href="#mineral-deposits">Mineral Deposits</a> and <a href="#mineral-springs">Mineral Springs</a> pay a flat daily amount per <strong>contiguous zone</strong>:</p>
+      <ul>
+        <li>Zones that touch each other count as one, paid once at the strongest strength among them. Two lines sharing a 20-hex stretch get paid once, the same as a single crossing. So does a 20-hex merged earth + gas trunk.</li>
+        <li>Separate crossings that don't touch are paid separately. To earn more, make more distinct crossings.</li>
+        <li>A <code>[TREASURY]</code> notice reminds you of your passive income every 5 days.</li>
+      </ul>
+
+      <h2 id="discovery">Unlocking entries in the in-game manual</h2>
+      <p>The in-game Field Manual (<kbd>C</kbd>) starts with every interaction <strong>[WARDED]</strong>. An entry unseals when:</p>
+      <ul>
+        <li>you start an operation where both of its mana types are present, or</li>
+        <li>the reaction happens on your grid for the first time, which also posts a <code>[FIELD.SCAN]</code> or <code>[HAZARD]</code> notice.</li>
+      </ul>
+      <p>Since all five types appear together by the fifth operation, the full set is usually unsealed by then. Unsealed entries stay unsealed.</p>
+      <nav class="fm-pager" aria-label="Previous and next page">
+        <a class="prev" href="components.html"><span>← Previous</span>Components &amp; Conduits</a>
+        <a class="next" href="controls.html"><span>Next →</span>Controls</a>
+      </nav>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>Field Manual written for <em>Arcana, Gas &amp; Waterworks Inc.</em> version 1.1.0 · <a href="../">agw-game.com</a></p>
+    <p>© 2026 Shawn Rider <em>"Games for people who play."</em></p>
+  </footer>
+
+  <!-- Text for the scripts (../lang.js); tools/l10n_site.py translates it -->
+  <template id="l10n-js">
+    <p data-k="fm.table">Table</p>
+    <p data-k="fm.table_scrolls">{table} (scrolls sideways)</p>
+    <p data-k="fm.scroll_hint">Scroll sideways for more columns</p>
+    <p data-k="fm.no_results">No entries found. Try another word.</p>
+    <p data-k="fm.no_results_announce">No entries found.</p>
+    <p data-k="fm.results.one">{n} result. Press the down arrow to browse it.</p>
+    <p data-k="fm.results.other">{n} results. Press the down arrow to browse them.</p>
+  </template>
+
+  <script src="../../lang.js"></script>
+  <script src="../../field-manual/field-manual.js"></script>
+</body>
+</html>

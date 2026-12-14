@@ -6,9 +6,12 @@
  * - Control bar (prev / pause / next / magnify) shows on hover or focus
  * - Magnify (or a click on the image) opens a modal lightbox
  */
+/* l10n keys: carousel.prev carousel.next carousel.pause carousel.play carousel.zoom carousel.announce */
 (function () {
   const carousel = document.getElementById('screenshot-carousel');
   if (!carousel) return;
+  const agwT = window.agwT || function (k) { return k; };
+  const attr = (k) => agwT(k).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
   const track = carousel.querySelector('.carousel-track');
   const images = Array.from(track.querySelectorAll('img'));
@@ -29,11 +32,11 @@
   const bar = document.createElement('div');
   bar.className = 'carousel-bar';
   bar.innerHTML =
-    '<button type="button" class="carousel-btn" data-action="prev" aria-label="Previous screenshot">&#x276E;</button>' +
+    '<button type="button" class="carousel-btn" data-action="prev" aria-label="' + attr('carousel.prev') + '">&#x276E;</button>' +
     '<span class="carousel-counter" aria-hidden="true"></span>' +
-    '<button type="button" class="carousel-btn" data-action="next" aria-label="Next screenshot">&#x276F;</button>' +
-    '<button type="button" class="carousel-btn carousel-pause" data-action="pause" aria-label="Pause slideshow" aria-pressed="false">&#x275A;&#x275A;</button>' +
-    '<button type="button" class="carousel-btn carousel-zoom" data-action="zoom" aria-label="View screenshot full size">&#x1F50D;</button>';
+    '<button type="button" class="carousel-btn" data-action="next" aria-label="' + attr('carousel.next') + '">&#x276F;</button>' +
+    '<button type="button" class="carousel-btn carousel-pause" data-action="pause" aria-label="' + attr('carousel.pause') + '" aria-pressed="false">&#x275A;&#x275A;</button>' +
+    '<button type="button" class="carousel-btn carousel-zoom" data-action="zoom" aria-label="' + attr('carousel.zoom') + '">&#x1F50D;</button>';
   carousel.appendChild(bar);
 
   // Announces manual slide changes (autoplay stays silent)
@@ -86,7 +89,7 @@
     updateCounter();
     updateHidden();
     if (announce) {
-      live.textContent = 'Screenshot ' + (current + 1) + ' of ' + images.length + ': ' + images[current].alt;
+      live.textContent = agwT('carousel.announce', { n: current + 1, total: images.length, alt: images[current].alt });
     }
   }
 
@@ -114,7 +117,7 @@
   function setUserPaused(paused) {
     userPaused = paused;
     pauseBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
-    pauseBtn.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+    pauseBtn.setAttribute('aria-label', agwT(paused ? 'carousel.play' : 'carousel.pause'));
     pauseBtn.innerHTML = paused ? '&#x25B6;' : '&#x275A;&#x275A;';
     syncAutoplay();
   }

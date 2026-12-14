@@ -1545,3 +1545,83 @@ html.motion-paused *::after {
   *, *::before, *::after { animation: none !important; }
   .fade-in { opacity: 1; transform: none; transition: none; }
 }
+
+/* --- Languages (see tools/l10n_site.py) --- */
+/* VT323 and Almendra have no Cyrillic. Ukrainian pages use Terminus Bold
+   (the game's Ukrainian terminal font, OFL, assets/fonts/OFL-Terminus.txt)
+   for display text and Philosopher for the logo-style lines. The font file
+   is only downloaded on pages that use it. */
+@font-face {
+  font-family: 'Terminus AGW';
+  src: url('assets/fonts/TerminusTTF-Bold.ttf') format('truetype');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+html:lang(uk) {
+  --font-display: 'Terminus AGW', 'VT323', monospace;
+  --font-logo: 'Philosopher', Georgia, serif;
+}
+
+.site-header { position: relative; }
+
+.lang-switch {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  color: #FFE6B3;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.lang-switch:hover,
+.lang-switch:focus-visible { color: #fff; text-decoration: underline; }
+
+/* Main page: top right of the release banner */
+.site-header .lang-switch {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  z-index: 11;
+  padding: 0.1rem 0.5rem;
+  border: 1px solid rgba(212, 160, 23, 0.55);
+  border-radius: 4px;
+  background: #0A0806;
+}
+.site-header .demo-banner { padding-right: 9rem; padding-left: 9rem; }
+
+@media (max-width: 700px) {
+  .site-header .lang-switch { position: static; transform: none; display: block; width: max-content; margin: 0.4rem 0.8rem 0 auto; }
+  .site-header .demo-banner { padding-left: 1.2rem; padding-right: 1.2rem; }
+}
+
+/* "This page is also in Ukrainian" notice (src/lang.js) */
+.lang-notice {
+  position: relative;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.35rem 1rem;
+  background: #1A1408;
+  border-bottom: 1px solid rgba(212, 160, 23, 0.55);
+  font-family: 'Terminus AGW', var(--font-body);
+  font-size: 1.05rem;
+}
+.lang-notice a { color: var(--logo-green); text-decoration: none; }
+.lang-notice a:hover, .lang-notice a:focus-visible { text-decoration: underline; }
+.lang-notice-close {
+  background: none;
+  border: 1px solid rgba(212, 160, 23, 0.45);
+  border-radius: 4px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 0.9rem;
+  line-height: 1;
+  padding: 0.2rem 0.45rem;
+}
+.lang-notice-close:hover, .lang-notice-close:focus-visible { color: #fff; }
+/* The link's Cyrillic falls back to a system font on English pages (the
+   Terminus file only loads on Ukrainian pages); keep it in scale. */
+.lang-switch:lang(uk) { font-size: 1rem; }

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sources &amp; Customers — AG&amp;W Field Manual</title>
+  <meta name="description" content="Every source, mixed source, hybrid and customer in AG&amp;W Inc., with output, demand, revenue and how quickly each one loses patience.">
+  <meta property="og:title" content="Sources &amp; Customers — AG&amp;W Field Manual">
+  <meta property="og:description" content="Every source, mixed source, hybrid and customer in AG&amp;W Inc., with output, demand, revenue and how quickly each one loses patience.">
+  <meta property="og:image" content="https://agw-game.com/assets/images/capsule-header.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agw-game.com/uk/field-manual/buildings.html">
+  <link rel="icon" type="image/png" href="../../assets/images/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Almendra:wght@400;700&family=Philosopher:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../field-manual/field-manual.css">
+  <!-- l10n:head -->
+  <link rel="canonical" href="https://agw-game.com/uk/field-manual/buildings.html">
+  <link rel="alternate" hreflang="en" href="https://agw-game.com/field-manual/buildings.html">
+  <link rel="alternate" hreflang="uk" href="https://agw-game.com/uk/field-manual/buildings.html">
+  <link rel="alternate" hreflang="x-default" href="https://agw-game.com/field-manual/buildings.html">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:locale:alternate" content="en_US">
+  <!-- /l10n:head -->
+</head>
+<body class="fm">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="fm-topbar">
+    <a class="fm-home" href="../"><img src="../../assets/images/icon.png" alt="" width="28" height="28">AG&amp;W Inc.</a>
+    <a class="fm-topbar-title" href="./">Field Manual</a>
+    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Play on Steam]</a>
+    <!-- l10n:switch --><a class="lang-switch" href="../../field-manual/buildings.html" hreflang="en" lang="en">English</a><!-- /l10n:switch -->
+    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Contents</button>
+  </header>
+
+  <div class="fm-layout">
+    <aside class="fm-sidebar" id="fm-sidebar">
+      <div class="fm-search" role="search">
+        <label for="fm-search-input">Search the manual</label>
+        <input id="fm-search-input" type="search" placeholder="relay, upkeep, eruption…" autocomplete="off" spellcheck="false">
+        <ul class="fm-results" id="fm-search-results" aria-label="Search results" hidden></ul>
+        <p class="sr-only" id="fm-search-status" aria-live="polite"></p>
+      </div>
+      <nav class="fm-nav" aria-label="Field Manual">
+        <p class="fm-nav-heading">Contents</p>
+        <ol>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="how-to-play.html">How to Play</a></li>
+          <li><a href="mana.html">Energy Types</a></li>
+          <li><a href="buildings.html" aria-current="page">Sources &amp; Customers</a></li>
+          <li><a href="components.html">Components &amp; Conduits</a></li>
+          <li><a href="interactions.html">Interactions</a></li>
+          <li><a href="controls.html">Controls</a></li>
+          <li><a href="tips.html">Tips &amp; Troubleshooting</a></li>
+        </ol>
+      </nav>
+    </aside>
+
+    <main class="fm-content" id="main" tabindex="-1">
+      <p class="fm-crumb">Field Manual</p>
+      <h1>Sources &amp; Customers</h1>
+      <p class="fm-lede">Every building you'll route mana to or from. Numbers here are each building's standard values. Operations sometimes adjust a particular building's needs or output, so the in-game tooltip always has the final word.</p>
+
+      <h2 id="reading-the-numbers">Reading the numbers</h2>
+      <ul>
+        <li><strong>Output</strong> is mana produced per day, in mana/day. It's split evenly across the building's outgoing conduits, and a source can have at most two.</li>
+        <li><strong>Needs</strong> is mana required per day, for each type, in mana/day.</li>
+        <li><strong>Pays</strong> is daily revenue in gc (Gold Crowns) when fully supplied and Content: total needs × 2gc. See <a href="how-to-play.html#revenue">Revenue</a>.</li>
+        <li><strong>Sensitivity</strong> is how fast the building gets frustrated when it's short, measured in feels. Each day it gains (shortfall in mana × feels) frustration. Higher means touchier. See <a href="how-to-play.html#satisfaction">Customer satisfaction</a>.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <p>Sources produce one type of mana, 30 mana per day, forever, for free. They never get frustrated. Since a basic conduit carries 15 mana, it takes two conduits (or one upgraded conduit) to use a source's full output.</p>
+      <div class="fm-entries two">
+        <article class="fm-entry" id="ley-line-nexus" data-mana="arcana">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#ley-line-nexus">Ley Line Nexus</a></h3></div>
+          <dl class="fm-stats"><div><dt>Output <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana arcana">30 Arcana</span></dd></div></dl>
+          <p>Where the ley lines cross. The realm's supply of raw magic.</p>
+        </article>
+        <article class="fm-entry" id="fire-geyser" data-mana="fire">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#fire-geyser">Fire Geyser</a></h3></div>
+          <dl class="fm-stats"><div><dt>Output <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana fire">30 Fire</span></dd></div></dl>
+          <p>A vent of elemental fire. Keep gas lines well away.</p>
+        </article>
+        <article class="fm-entry" id="underground-spring" data-mana="water">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#underground-spring">Underground Spring</a></h3></div>
+          <dl class="fm-stats"><div><dt>Output <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana water">30 Water</span></dd></div></dl>
+          <p>The only natural water supply on most maps, and hard to replace if it's missing.</p>
+        </article>
+        <article class="fm-entry" id="earth-vein" data-mana="earth">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#earth-vein">Earth Vein</a></h3></div>
+          <dl class="fm-stats"><div><dt>Output <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana earth">30 Earth</span></dd></div></dl>
+          <p>A seam of elemental earth. Often far from the customers who need it.</p>
+        </article>
+        <article class="fm-entry" id="gas-pocket" data-mana="gas">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#gas-pocket">Gas Pocket</a></h3></div>
+          <dl class="fm-stats"><div><dt>Output <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana gas">30 Gas</span></dd></div></dl>
+          <p>Trapped underground gas. Many maps don't have one, so plan on a hybrid or Transformer.</p>
+        </article>
+      </div>
+
+      <h2 id="mixed-sources">Mixed sources</h2>
+      <p>Three campaign operations (The Filtering Problem, The Intersection and Explosive Neighbors) have sources that produce <strong>two</strong> types at once: 15 mana of each per day. Operations give them local names (a Mud Spring might be called a bog, for instance), but hovering over one always shows what it produces. Mixed sources never appear in Freelance or Form 27-B jobs.</p>
+      <p>You have two ways to use one:</p>
+      <ul>
+        <li><strong>Raw.</strong> A conduit drawn straight from a mixed source is a <a href="components.html#raw-mixed-conduits">raw mixed line</a> carrying both types. It must run directly to a customer that needs <strong>both</strong> types, it can't feed any component, and its two types react with each other along its whole length.</li>
+        <li><strong>Filtered.</strong> Place a <a href="components.html#filter">Filter</a> on a hex next to the source to send out just one type, on an insulated line you can route anywhere. <kbd>Shift</kbd>+Click the Filter to choose which type.</li>
+      </ul>
+      <!-- fig:mixed -->
+      <figure class="fm-figure" id="fig-mixed"><div class="fm-shot" style="max-width:973px"><img src="../../assets/images/field-manual/fm-mixed-raw-vs-filtered.webp" width="973" height="398" alt="A two-type spring feeding a farm with a two-colored raw line inside a Fertile Growth zone, and a filter next to it sending an insulated water line with a grey sheath." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 973 398" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="423" y="27" width="54" height="54" rx="4"/><rect class="fm-co-box" x="423" y="27" width="54" height="54" rx="4"/><rect class="fm-co-halo" x="307" y="75" width="147" height="78" rx="4"/><rect class="fm-co-box" x="307" y="75" width="147" height="78" rx="4" stroke-dasharray="6 4"/><rect class="fm-co-halo" x="496" y="31" width="46" height="46" rx="4"/><rect class="fm-co-box" x="496" y="31" width="46" height="46" rx="4"/><g class="fm-co-badge"><circle cx="407" cy="54" r="14"/><text x="407" y="54" font-size="21">1</text></g><g class="fm-co-badge"><circle cx="262" cy="100" r="14"/><text x="262" y="100" font-size="21">2</text></g><g class="fm-co-badge"><circle cx="380" cy="169" r="14"/><text x="380" y="169" font-size="21">3</text></g><g class="fm-co-badge"><circle cx="558" cy="54" r="14"/><text x="558" y="54" font-size="21">4</text></g><g class="fm-co-badge"><circle cx="610" cy="38" r="14"/><text x="610" y="38" font-size="21">5</text></g></svg></div><figcaption><p>Left: a raw mixed line carries both types and reacts with itself. Right: a Filter sends one type on an insulated line. <a class="fm-shot-full" href="../../assets/images/field-manual/fm-mixed-raw-vs-filtered.webp">View full size</a></p><ol class="fm-callouts" role="list"><li><span>Mixed source (a Mud Spring)</span></li><li><span>Raw mixed line: earth and water together</span></li><li><span><a href="interactions.html#fertile-growth">Fertile Growth</a> along the raw line</span></li><li><span><a href="components.html#filter">Filter</a> on the next hex</span></li><li><span>Insulated water line: passes fire with no reaction</span></li></ol></figcaption></figure>
+      <!-- /fig:mixed -->
+      <blockquote class="fm-memo">
+        <p>A raw two-type line can only feed a customer that needs both types. Filter it at the source to send just one.</p>
+        <cite>Field prompt</cite>
+      </blockquote>
+      <!-- fig:mixed-source-tip -->
+      <figure class="fm-figure" id="fig-mixed-source-tip"><div class="fm-shot" style="max-width:698px"><img src="../../assets/images/field-manual/fm-mixed-tip-source.webp" width="698" height="240" alt="Mud spring tooltip: produces 15 earth and 15 water, with a hint to place a filter next to it." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 698 240" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="85" y="94" width="204" height="53" rx="4"/><rect class="fm-co-box" x="85" y="94" width="204" height="53" rx="4"/><rect class="fm-co-halo" x="85" y="144" width="600" height="28" rx="4"/><rect class="fm-co-box" x="85" y="144" width="600" height="28" rx="4"/><g class="fm-co-badge"><circle cx="302" cy="120" r="11"/><text x="302" y="120" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="72" cy="158" r="11"/><text x="72" y="158" font-size="16">2</text></g></svg></div><figcaption><p>A mixed source produces two types at once.</p><ol class="fm-callouts" role="list"><li><span>Two types, 15 of each</span></li><li><span>The game's hint to filter it</span></li></ol></figcaption></figure>
+      <!-- /fig:mixed-source-tip -->
+      <div class="fm-entries two">
+        <article class="fm-entry" id="caldera" data-keywords="mixed fire earth">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#caldera">Caldera</a></h3><span class="badge neutral">Mixed source</span></div>
+          <dl class="fm-stats"><div><dt>Output <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana fire">15 Fire</span> + <span class="mana earth">15 Earth</span></dd></div></dl>
+          <p>A raw Caldera line triggers <a href="interactions.html#magma-vents">Magma Vents</a> along its entire length.</p>
+        </article>
+        <article class="fm-entry" id="flare-pit" data-keywords="mixed fire gas">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#flare-pit">Flare Pit</a></h3><span class="badge neutral">Mixed source</span></div>
+          <dl class="fm-stats"><div><dt>Output <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana fire">15 Fire</span> + <span class="mana gas">15 Gas</span></dd></div></dl>
+          <p>A raw Flare Pit line is an <a href="interactions.html#explosion-risk">Explosion Risk</a> on every hex. Filter it.</p>
+        </article>
+        <article class="fm-entry" id="mud-spring" data-keywords="mixed earth water bog">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#mud-spring">Mud Spring</a></h3><span class="badge neutral">Mixed source</span></div>
+          <dl class="fm-stats"><div><dt>Output <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana earth">15 Earth</span> + <span class="mana water">15 Water</span></dd></div></dl>
+          <p>A raw Mud Spring line triggers <a href="interactions.html#fertile-growth">Fertile Growth</a> along its length, which is good news for any Farming Village it feeds.</p>
+        </article>
+      </div>
+
+      <h2 id="customers">Customers</h2>
+      <p>Customers need mana and pay for it. They only accept the types they need. Keep them supplied or they'll get frustrated, stop paying, and eventually start costing you money.</p>
+      <div class="fm-table-wrap">
+        <table class="fm-table">
+          <thead><tr><th>Customer</th><th>Needs <span class="fm-th-unit">(mana/day)</span></th><th class="n">Pays <span class="fm-th-unit">(gc/day)</span></th><th class="n">Sensitivity <span class="fm-th-unit">(feels)</span></th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="#farming-village">Farming Village</a></th><td><span class="mana water">5</span> <span class="mana earth">3</span></td><td class="n">16</td><td class="n">0.5</td></tr>
+            <tr><th scope="row"><a href="#market-town">Market Town</a></th><td><span class="mana arcana">5</span> <span class="mana gas">3</span></td><td class="n">16</td><td class="n">1.0</td></tr>
+            <tr><th scope="row"><a href="#goblin-bazaar">Goblin Bazaar</a></th><td><span class="mana gas">4</span> <span class="mana fire">2</span></td><td class="n">12</td><td class="n">1.0</td></tr>
+            <tr><th scope="row"><a href="#wizard-academy">Wizard Academy</a></th><td><span class="mana arcana">10</span> <span class="mana fire">3</span> <span class="mana water">2</span></td><td class="n">30</td><td class="n">1.5</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="fm-entries two">
+        <article class="fm-entry" id="farming-village">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#farming-village">Farming Village</a></h3></div>
+          <dl class="fm-stats"><div><dt>Needs <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana water">5</span> <span class="mana earth">3</span></dd></div><div><dt>Pays</dt><dd>16gc/day</dd></div><div><dt>Sensitivity</dt><dd>0.5 feels</dd></div></dl>
+          <p>Patient, reliable folk. Earns 25% more inside a <a href="interactions.html#fertile-growth">Fertile Growth</a> zone.</p>
+        </article>
+        <article class="fm-entry" id="market-town">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#market-town">Market Town</a></h3></div>
+          <dl class="fm-stats"><div><dt>Needs <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana arcana">5</span> <span class="mana gas">3</span></dd></div><div><dt>Pays</dt><dd>16gc/day</dd></div><div><dt>Sensitivity</dt><dd>1.0 feels</dd></div></dl>
+          <p>Wants arcana and gas, which never react with each other, so its lines can run side by side safely.</p>
+        </article>
+        <article class="fm-entry" id="goblin-bazaar">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#goblin-bazaar">Goblin Bazaar</a></h3></div>
+          <dl class="fm-stats"><div><dt>Needs <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana gas">4</span> <span class="mana fire">2</span></dd></div><div><dt>Pays</dt><dd>12gc/day</dd></div><div><dt>Sensitivity</dt><dd>1.0 feels</dd></div></dl>
+          <p>Needs fire and gas, which is exactly the pair that explodes. Bring the two lines in from different sides, or <a href="components.html#filter">filter</a> them.</p>
+        </article>
+        <article class="fm-entry" id="wizard-academy">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#wizard-academy">Wizard Academy</a></h3></div>
+          <dl class="fm-stats"><div><dt>Needs <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana arcana">10</span> <span class="mana fire">3</span> <span class="mana water">2</span></dd></div><div><dt>Pays</dt><dd>30gc/day</dd></div><div><dt>Sensitivity</dt><dd>1.5 feels</dd></div></dl>
+          <p>The best-paying regular customer and the touchiest. Its big arcana demand often needs a conduit of its own. It also needs fire and water, so keep those two lines apart or the <a href="interactions.html#steam-clouds">Steam Clouds</a> fog cuts its pay.</p>
+        </article>
+      </div>
+
+      <h2 id="hybrids">Hybrids</h2>
+      <p>Hybrids are customers that also produce. They need mana like any customer (and pay for it, and get frustrated without it), but while <strong>all</strong> of their needs are met they also put out a different type. If any need falls short, production stops completely, and everything downstream goes dark with it.</p>
+      <div class="fm-entries">
+        <article class="fm-entry" id="dragon-lair" data-keywords="hybrid fire producer">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#dragon-lair">Dragon Lair</a></h3><span class="badge neutral">Hybrid</span></div>
+          <dl class="fm-stats"><div><dt>Needs <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana water">2</span></dd></div><div><dt>Produces <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana fire">30 Fire</span></dd></div><div><dt>Pays</dt><dd>4gc/day</dd></div><div><dt>Sensitivity</dt><dd>3.0 feels</dd></div></dl>
+          <p>A tiny sip of water buys a full source's worth of fire. The catch: sensitivity 3.0 makes it the touchiest building in the realm. Never let its water run short.</p>
+        </article>
+        <article class="fm-entry" id="dwarven-forge" data-keywords="hybrid gas producer">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#dwarven-forge">Dwarven Forge</a></h3><span class="badge neutral">Hybrid</span></div>
+          <dl class="fm-stats"><div><dt>Needs <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana fire">8</span> <span class="mana earth">5</span></dd></div><div><dt>Produces <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana gas">12 Gas</span></dd></div><div><dt>Pays</dt><dd>26gc/day</dd></div><div><dt>Sensitivity</dt><dd>1.0 feels</dd></div></dl>
+          <p>Turns fire and earth into gas. Its two inputs are the <a href="interactions.html#magma-vents">Magma Vents</a> pair: run them together on the way in and the Forge earns 30% more, but those lines can erupt. Bring them in from different directions to skip both. Keep its gas output away from its fire input too, or they form an <a href="interactions.html#explosion-risk">Explosion Risk</a> along the way.</p>
+        </article>
+        <article class="fm-entry" id="mushroom-colony" data-keywords="hybrid gas producer">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#mushroom-colony">Mushroom Colony</a></h3><span class="badge neutral">Hybrid</span></div>
+          <dl class="fm-stats"><div><dt>Needs <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana water">3</span> <span class="mana earth">2</span></dd></div><div><dt>Produces <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana gas">12 Gas</span></dd></div><div><dt>Pays</dt><dd>10gc/day</dd></div><div><dt>Sensitivity</dt><dd>0.3 feels</dd></div></dl>
+          <p>A calm, cheap gas supply. With sensitivity 0.3 it's the most patient building in the campaign.</p>
+        </article>
+      </div>
+      <div class="fm-note tip">
+        <span class="fm-note-label">Tip</span>
+        <p>Hybrid output follows the same rules as any source: it's split evenly across the hybrid's outgoing conduits, and dissipation still applies on the way out.</p>
+      </div>
+
+      <h2 id="freelance-customers">Freelance customers</h2>
+      <p>Freelance Operations and Custom Requisitions can also generate these customers, which don't appear in the campaign. Each pays total needs × 2gc per day when Content.</p>
+      <div class="fm-table-wrap">
+        <table class="fm-table">
+          <thead><tr><th>Customer</th><th>Needs <span class="fm-th-unit">(mana/day)</span></th><th class="n">Pays <span class="fm-th-unit">(gc/day)</span></th><th class="n">Sensitivity <span class="fm-th-unit">(feels)</span></th></tr></thead>
+          <tbody>
+            <tr><th scope="row" id="water-mill">Water Mill</th><td><span class="mana water">6</span></td><td class="n">12</td><td class="n">0.4</td></tr>
+            <tr><th scope="row" id="smithy">Smithy</th><td><span class="mana fire">6</span></td><td class="n">12</td><td class="n">0.6</td></tr>
+            <tr><th scope="row" id="quarry">Quarry</th><td><span class="mana earth">6</span></td><td class="n">12</td><td class="n">0.4</td></tr>
+            <tr><th scope="row" id="carnival">Carnival</th><td><span class="mana gas">6</span></td><td class="n">12</td><td class="n">1.2</td></tr>
+            <tr><th scope="row" id="shrine">Shrine</th><td><span class="mana arcana">7</span></td><td class="n">14</td><td class="n">1.0</td></tr>
+            <tr><th scope="row" id="steamworks">Steamworks</th><td><span class="mana fire">5</span> <span class="mana water">3</span></td><td class="n">16</td><td class="n">1.0</td></tr>
+            <tr><th scope="row" id="oracle-pool">Oracle Pool</th><td><span class="mana arcana">5</span> <span class="mana water">3</span></td><td class="n">16</td><td class="n">1.3</td></tr>
+            <tr><th scope="row" id="crystal-mine">Crystal Mine</th><td><span class="mana arcana">5</span> <span class="mana earth">3</span></td><td class="n">16</td><td class="n">0.8</td></tr>
+            <tr><th scope="row" id="kiln-works">Kiln Works</th><td><span class="mana fire">4</span> <span class="mana earth">4</span></td><td class="n">16</td><td class="n">0.6</td></tr>
+            <tr><th scope="row" id="underground-market">Underground Market</th><td><span class="mana gas">4</span> <span class="mana earth">3</span></td><td class="n">14</td><td class="n">0.3</td></tr>
+            <tr><th scope="row" id="brewhouse">Brewhouse</th><td><span class="mana gas">4</span> <span class="mana water">3</span></td><td class="n">14</td><td class="n">0.9</td></tr>
+            <tr><th scope="row" id="rune-forge">Rune Forge</th><td><span class="mana arcana">5</span> <span class="mana fire">3</span></td><td class="n">16</td><td class="n">1.1</td></tr>
+            <tr><th scope="row" id="war-forge">War Forge</th><td><span class="mana arcana">8</span> <span class="mana fire">5</span> <span class="mana earth">3</span></td><td class="n">32</td><td class="n">1.8</td></tr>
+            <tr><th scope="row" id="alchemists-lab">Alchemist's Lab</th><td><span class="mana arcana">8</span> <span class="mana fire">4</span> <span class="mana gas">4</span></td><td class="n">32</td><td class="n">1.6</td></tr>
+            <tr><th scope="row" id="sacred-grove">Sacred Grove</th><td><span class="mana arcana">7</span> <span class="mana water">5</span> <span class="mana earth">3</span></td><td class="n">30</td><td class="n">1.4</td></tr>
+            <tr><th scope="row" id="skydock">Skydock</th><td><span class="mana arcana">7</span> <span class="mana water">4</span> <span class="mana gas">4</span></td><td class="n">30</td><td class="n">1.7</td></tr>
+            <tr><th scope="row" id="ward-checkpoint">Ward Checkpoint</th><td><span class="mana arcana">7</span> <span class="mana earth">4</span> <span class="mana gas">4</span></td><td class="n">30</td><td class="n">0.3</td></tr>
+            <tr><th scope="row" id="frontier-outpost">Frontier Outpost</th><td><span class="mana fire">5</span> <span class="mana water">5</span> <span class="mana earth">4</span></td><td class="n">28</td><td class="n">0.7</td></tr>
+            <tr><th scope="row" id="distillery">Distillery</th><td><span class="mana fire">5</span> <span class="mana water">4</span> <span class="mana gas">5</span></td><td class="n">28</td><td class="n">1.0</td></tr>
+            <tr><th scope="row" id="smelting-works">Smelting Works</th><td><span class="mana fire">6</span> <span class="mana earth">4</span> <span class="mana gas">4</span></td><td class="n">28</td><td class="n">0.8</td></tr>
+            <tr><th scope="row" id="marsh-outpost">Marsh Outpost</th><td><span class="mana water">5</span> <span class="mana earth">4</span> <span class="mana gas">4</span></td><td class="n">26</td><td class="n">0.6</td></tr>
+            <tr><th scope="row"><a href="#dark-citadel">Dark Citadel</a></th><td><span class="mana arcana">10</span> <span class="mana fire">5</span> <span class="mana water">5</span> <span class="mana earth">3</span></td><td class="n">46</td><td class="n">2.0</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Freelance contracts can also include the campaign's regular customers. They never include hybrids or mixed sources.</p>
+      <div class="fm-entries">
+        <article class="fm-entry" id="dark-citadel" data-keywords="citadel overload four types freelance form 27-b">
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#dark-citadel">Dark Citadel</a></h3><span class="badge neutral">Freelance &amp; Form 27-B</span></div>
+          <dl class="fm-stats"><div><dt>Needs <span class="fm-unit">(mana/day)</span></dt><dd><span class="mana arcana">10</span> <span class="mana fire">5</span> <span class="mana water">5</span> <span class="mana earth">3</span></dd></div><div><dt>Pays</dt><dd>46gc/day</dd></div><div><dt>Sensitivity</dt><dd>2.0 feels</dd></div></dl>
+          <p>The hungriest customer there is: four types and a short temper. It can appear on any Freelance or Form 27-B map that has all four of its types. The <strong>Overload a Citadel</strong> goal in Form 27-B always places one as the target: deliver at least 150% of its total need (34.5 mana against its 23) for the required number of days.</p>
+        </article>
+      </div>
+      <nav class="fm-pager" aria-label="Previous and next page">
+        <a class="prev" href="mana.html"><span>← Previous</span>Energy Types</a>
+        <a class="next" href="components.html"><span>Next →</span>Components &amp; Conduits</a>
+      </nav>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>Field Manual written for <em>Arcana, Gas &amp; Waterworks Inc.</em> version 1.1.0 · <a href="../">agw-game.com</a></p>
+    <p>© 2026 Shawn Rider <em>"Games for people who play."</em></p>
+  </footer>
+
+  <!-- Text for the scripts (../lang.js); tools/l10n_site.py translates it -->
+  <template id="l10n-js">
+    <p data-k="fm.table">Table</p>
+    <p data-k="fm.table_scrolls">{table} (scrolls sideways)</p>
+    <p data-k="fm.scroll_hint">Scroll sideways for more columns</p>
+    <p data-k="fm.no_results">No entries found. Try another word.</p>
+    <p data-k="fm.no_results_announce">No entries found.</p>
+    <p data-k="fm.results.one">{n} result. Press the down arrow to browse it.</p>
+    <p data-k="fm.results.other">{n} results. Press the down arrow to browse them.</p>
+  </template>
+
+  <script src="../../lang.js"></script>
+  <script src="../../field-manual/field-manual.js"></script>
+</body>
+</html>

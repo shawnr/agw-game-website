@@ -7,15 +7,23 @@
   <meta name="description" content="Out now on Steam. Route mana through a fantasy realm as a mid-level utilities employee. A comedic puzzle-strategy game about ley lines, complaints, and keeping the mana flowing.">
   <meta property="og:title" content="Arcana, Gas & Waterworks Inc. — Out Now on Steam">
   <meta property="og:description" content="Out now on Steam. Route mana through a fantasy realm in a comedic puzzle-strategy game about ley lines, complaints, and keeping the good energy flowing.">
-  <meta property="og:image" content="assets/images/capsule-header.png">
+  <meta property="og:image" content="https://agw-game.com/assets/images/capsule-header.png">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://agw-game.com">
+  <meta property="og:url" content="https://agw-game.com/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/images/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=VT323&family=Almendra:wght@400;700&family=Philosopher:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <!-- l10n:head -->
+  <link rel="canonical" href="https://agw-game.com/">
+  <link rel="alternate" hreflang="en" href="https://agw-game.com/">
+  <link rel="alternate" hreflang="uk" href="https://agw-game.com/uk/">
+  <link rel="alternate" hreflang="x-default" href="https://agw-game.com/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <!-- /l10n:head -->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -26,6 +34,7 @@
       <span class="db-text">&gt; <strong>OUT NOW.</strong> <em>AG&amp;W Inc.</em> is available on <strong>Steam</strong>. Your first shift starts whenever you like.<span class="db-cursor" aria-hidden="true">_</span></span>
       <span class="db-cta">[Play Today]</span><span class="sr-only"> (opens in a new tab)</span>
     </a>
+    <!-- l10n:switch --><a class="lang-switch" href="uk/" hreflang="uk" lang="uk">Українська</a><!-- /l10n:switch -->
   </header>
 
   <!-- Animated background canvas -->
@@ -265,8 +274,8 @@
           <!-- WYNNAMP PLAYER -->
           <div id="wynnamp" class="wynnamp" role="region" aria-label="WynnAmp music player">
             <div class="wa-titlebar">
-              <span class="wa-title-text">WynnAmp v2.7.3 — VoidSoft</span>
-              <button type="button" class="wa-title-badge">ChantCast</button>
+              <span class="wa-title-text" translate="no">WynnAmp v2.7.3 — VoidSoft</span>
+              <button type="button" class="wa-title-badge" translate="no">ChantCast</button>
             </div>
 
             <div class="wa-marquee" aria-hidden="true">
@@ -318,7 +327,7 @@
             <div class="music-tracklist">
               <div class="mt-group">
                 <h4 class="mt-artist"><a href="https://nobodyandtheneckromancers.bandcamp.com/" target="_blank" rel="noopener">Nobody and the NeckRomancers<span class="sr-only"> (opens in a new tab)</span></a></h4>
-                <ol class="mt-tracks">
+                <ol class="mt-tracks" translate="no">
                   <li>&ldquo;If It Don&rsquo;t Bite&rdquo;</li>
                   <li>&ldquo;Shatter&rdquo;</li>
                   <li>&ldquo;Hugs n Kittens&rdquo;</li>
@@ -330,7 +339,7 @@
               <div class="mt-group">
                 <h4 class="mt-artist"><a href="https://fireantseason.bandcamp.com/" target="_blank" rel="noopener">Fire Ant Season<span class="sr-only"> (opens in a new tab)</span></a></h4>
                 <p class="mt-band">in-game as Fire Ant Season</p>
-                <ol class="mt-tracks">
+                <ol class="mt-tracks" translate="no">
                   <li>&ldquo;Industriarcane&rdquo;</li>
                   <li>&ldquo;Mana Jungle&rdquo;</li>
                 </ol>
@@ -339,7 +348,7 @@
               <div class="mt-group">
                 <h4 class="mt-artist"><a href="https://backspinzx.bandcamp.com/" target="_blank" rel="noopener">BackspinZX<span class="sr-only"> (opens in a new tab)</span></a></h4>
                 <p class="mt-band">in-game as The Jacknives</p>
-                <ol class="mt-tracks">
+                <ol class="mt-tracks" translate="no">
                   <li>&ldquo;Dead Man&rsquo;s Hand&rdquo;</li>
                   <li>&ldquo;War Drums&rdquo;</li>
                   <li>&ldquo;Threat Assessment&rdquo;</li>
@@ -349,7 +358,7 @@
               <div class="mt-group">
                 <h4 class="mt-artist"><a href="https://harderwins.bandcamp.com/" target="_blank" rel="noopener">Harder Wins<span class="sr-only"> (opens in a new tab)</span></a></h4>
                 <p class="mt-band">in-game as The Riddle of Synth</p>
-                <ol class="mt-tracks">
+                <ol class="mt-tracks" translate="no">
                   <li>&ldquo;Moon Witch&rdquo;</li>
                   <li>&ldquo;Happy Gnome Blues&rdquo;</li>
                 </ol>
@@ -425,6 +434,40 @@
     </div>
   </div>
 
+  <!-- Text for the scripts (src/lang.js); tools/l10n_site.py translates it -->
+  <template id="l10n-js">
+    <p data-k="motion.play">Play animations</p>
+    <p data-k="motion.pause">Pause animations</p>
+    <p data-k="carousel.prev">Previous screenshot</p>
+    <p data-k="carousel.next">Next screenshot</p>
+    <p data-k="carousel.pause">Pause slideshow</p>
+    <p data-k="carousel.play">Play slideshow</p>
+    <p data-k="carousel.zoom">View screenshot full size</p>
+    <p data-k="carousel.announce">Screenshot {n} of {total}: {alt}</p>
+    <p data-k="wa.skin_title">{skin} skin. Click to change.</p>
+    <p data-k="wa.skin_label">Player skin: {skin}. Change skin</p>
+    <p data-k="wa.skin_announce">Player skin: {skin}</p>
+    <p data-k="wa.skin.amber">Amber</p>
+    <p data-k="wa.skin.arcana">Arcana</p>
+    <p data-k="wa.skin.nature">Nature</p>
+    <p data-k="wa.skin.hydro">Hydro</p>
+    <p data-k="wa.viz_title">Click to change visualization</p>
+    <p data-k="wa.viz_announce">Visualization: {mode}</p>
+    <p data-k="wa.viz.bars">bars</p>
+    <p data-k="wa.viz.oscilloscope">oscilloscope</p>
+    <p data-k="wa.viz.scatter">scatter</p>
+    <p data-k="wa.play_track">Play {title} by {artist}</p>
+    <p data-k="wa.now_playing">Now playing: {title} by {artist}</p>
+    <p data-k="wa.idle_marquee">WynnAmp v2.7.3 — ChantCast Edition. Select a track to begin...</p>
+    <p data-k="wa.paused_announce">Paused</p>
+    <p data-k="wa.stopped_announce">Stopped</p>
+    <p data-k="wa.status.playing">PLAYING</p>
+    <p data-k="wa.status.paused">PAUSED</p>
+    <p data-k="wa.status.stopped">STOPPED</p>
+    <p data-k="wa.seek_value">{time} of {total}</p>
+  </template>
+
+  <script src="lang.js"></script>
   <script src="background.js"></script>
   <script src="carousel.js"></script>
   <script src="wynnamp.js"></script>

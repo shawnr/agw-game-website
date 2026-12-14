@@ -2,11 +2,13 @@
  * AG&W Background — Mana Stream Portal
  * Ethereal energy streams flying past like a portal to a fantasy realm.
  */
+/* l10n keys: motion.play motion.pause */
 /* --- Site-wide motion control (WCAG 2.2.2) ---
  * Animations stop when the visitor's system asks for reduced motion, or when
  * they press the "Pause animations" toggle (remembered per browser). Sets
  * html.motion-paused for CSS and fires an "agw:motion" event for scripts. */
 (function () {
+  const agwT = window.agwT || function (k) { return k; };
   const root = document.documentElement;
   const toggle = document.querySelector('.motion-toggle');
   const media = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
@@ -17,7 +19,7 @@
     root.classList.toggle('motion-paused', paused);
     if (toggle) {
       toggle.setAttribute('aria-pressed', paused ? 'true' : 'false');
-      toggle.textContent = paused ? 'Play animations' : 'Pause animations';
+      toggle.textContent = agwT(paused ? 'motion.play' : 'motion.pause');
     }
     document.dispatchEvent(new CustomEvent('agw:motion', { detail: { paused: paused } }));
   }
