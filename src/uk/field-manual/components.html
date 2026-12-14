@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Components &amp; Conduits — AG&amp;W Field Manual</title>
-  <meta name="description" content="Relay Stations, Splitters, Transformers, Batteries and Filters in AG&amp;W Inc., plus conduit upgrades, merged lines and insulated lines.">
-  <meta property="og:title" content="Components &amp; Conduits — AG&amp;W Field Manual">
-  <meta property="og:description" content="Relay Stations, Splitters, Transformers, Batteries and Filters in AG&amp;W Inc., plus conduit upgrades, merged lines and insulated lines.">
+  <title>Компоненти й канали — Польовий посібник AG&amp;W</title>
+  <meta name="description" content="Ретрансляційні станції, гілкувачі, трансформатори, акумулятори й фільтри в AG&amp;W Inc., а також посилення каналів, об’єднані та ізольовані канали.">
+  <meta property="og:title" content="Компоненти й канали — Польовий посібник AG&amp;W">
+  <meta property="og:description" content="Ретрансляційні станції, гілкувачі, трансформатори, акумулятори й фільтри в AG&amp;W Inc., а також посилення каналів, об’єднані та ізольовані канали.">
   <meta property="og:image" content="https://agw-game.com/assets/images/capsule-header.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://agw-game.com/uk/field-manual/components.html">
@@ -26,269 +26,270 @@
   <!-- /l10n:head -->
 </head>
 <body class="fm">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="l10n-review-note" role="note">Український переклад сайту ще проходить вичитку.</p>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
   <div class="scanlines" aria-hidden="true"></div>
 
   <header class="fm-topbar">
     <a class="fm-home" href="../"><img src="../../assets/images/icon.png" alt="" width="28" height="28">AG&amp;W Inc.</a>
-    <a class="fm-topbar-title" href="./">Field Manual</a>
-    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Play on Steam]</a>
+    <a class="fm-topbar-title" href="./">Польовий посібник</a>
+    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Грати в Steam]</a>
     <!-- l10n:switch --><a class="lang-switch" href="../../field-manual/components.html" hreflang="en" lang="en">English</a><!-- /l10n:switch -->
-    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Contents</button>
+    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Зміст</button>
   </header>
 
   <div class="fm-layout">
     <aside class="fm-sidebar" id="fm-sidebar">
       <div class="fm-search" role="search">
-        <label for="fm-search-input">Search the manual</label>
-        <input id="fm-search-input" type="search" placeholder="relay, upkeep, eruption…" autocomplete="off" spellcheck="false">
-        <ul class="fm-results" id="fm-search-results" aria-label="Search results" hidden></ul>
+        <label for="fm-search-input">Пошук у посібнику</label>
+        <input id="fm-search-input" type="search" placeholder="ретранслятор, утримання, виверження…" autocomplete="off" spellcheck="false">
+        <ul class="fm-results" id="fm-search-results" aria-label="Результати пошуку" hidden></ul>
         <p class="sr-only" id="fm-search-status" aria-live="polite"></p>
       </div>
-      <nav class="fm-nav" aria-label="Field Manual">
-        <p class="fm-nav-heading">Contents</p>
+      <nav class="fm-nav" aria-label="Польовий посібник">
+        <p class="fm-nav-heading">Зміст</p>
         <ol>
-          <li><a href="index.html">Overview</a></li>
-          <li><a href="how-to-play.html">How to Play</a></li>
-          <li><a href="mana.html">Energy Types</a></li>
-          <li><a href="buildings.html">Sources &amp; Customers</a></li>
-          <li><a href="components.html" aria-current="page">Components &amp; Conduits</a></li>
-          <li><a href="interactions.html">Interactions</a></li>
-          <li><a href="controls.html">Controls</a></li>
-          <li><a href="tips.html">Tips &amp; Troubleshooting</a></li>
+          <li><a href="index.html">Огляд</a></li>
+          <li><a href="how-to-play.html">Як грати</a></li>
+          <li><a href="mana.html">Типи енергії</a></li>
+          <li><a href="buildings.html">Джерела й клієнти</a></li>
+          <li><a href="components.html" aria-current="page">Компоненти й канали</a></li>
+          <li><a href="interactions.html">Взаємодії</a></li>
+          <li><a href="controls.html">Керування</a></li>
+          <li><a href="tips.html">Поради й розв’язання проблем</a></li>
         </ol>
       </nav>
     </aside>
 
     <main class="fm-content" id="main" tabindex="-1">
-      <p class="fm-crumb">Field Manual</p>
-      <h1>Components &amp; Conduits</h1>
-      <p class="fm-lede">Five components let you extend, divide, convert, store and separate mana. Conduits come in a few varieties too. Here's what each one does, what it costs, and the fine print the tooltip doesn't have room for.</p>
+      <p class="fm-crumb">Польовий посібник</p>
+      <h1>Компоненти й канали</h1>
+      <p class="fm-lede">П’ять компонентів дають змогу подовжувати, ділити, перетворювати, зберігати й розділяти ману. Канали теж бувають кількох видів. Ось що робить кожен, скільки коштує і дрібний шрифт, для якого в підказці не знайшлося місця.</p>
 
-      <h2 id="at-a-glance">At a glance</h2>
+      <h2 id="at-a-glance">Коротко</h2>
       <div class="fm-table-wrap">
         <table class="fm-table">
-          <thead><tr><th>Component</th><th class="n">Cost <span class="fm-th-unit">(gc)</span></th><th class="n">Upkeep</th><th>Conduits</th><th>Job</th></tr></thead>
+          <thead><tr><th>Компонент</th><th class="n">Вартість <span class="fm-th-unit">(ЗК)</span></th><th class="n">Утримання</th><th>Канали</th><th>Призначення</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><a href="#relay-station">Relay Station</a></th><td class="n">50</td><td class="n">2gc/day</td><td>1 in, 1 out</td><td>Removes distance loss on the leg into it</td></tr>
-            <tr><th scope="row"><a href="#splitter">Splitter</a></th><td class="n">30</td><td class="n">1gc/day</td><td>up to 3 total</td><td>Splits one line in two, or merges two into one (two types make a merged conduit)</td></tr>
-            <tr><th scope="row"><a href="#transformer">Transformer</a></th><td class="n">100</td><td class="n">5gc/day</td><td>1 in, 1 out</td><td>Converts one mana type into another, at a loss</td></tr>
-            <tr><th scope="row"><a href="#battery">Battery</a></th><td class="n">75</td><td class="n">3gc/day</td><td>1 in, 1 out</td><td>Banks mana and covers dips in supply</td></tr>
-            <tr><th scope="row"><a href="#filter">Filter</a></th><td class="n">60</td><td class="n">3gc/day</td><td>1 in, 1 out</td><td>Sends one type from a source on an insulated line</td></tr>
+            <tr><th scope="row"><a href="#relay-station">Ретрансляційна станція</a></th><td class="n">50</td><td class="n">2 ЗК/день</td><td>1 вхід, 1 вихід</td><td>Прибирає втрати на відстані на відрізку до нього</td></tr>
+            <tr><th scope="row"><a href="#splitter">Гілкувач</a></th><td class="n">30</td><td class="n">1 ЗК/день</td><td>до 3 загалом</td><td>Ділить одну лінію на дві або об’єднує дві в одну (два типи дають об’єднаний канал)</td></tr>
+            <tr><th scope="row"><a href="#transformer">Трансформатор</a></th><td class="n">100</td><td class="n">5 ЗК/день</td><td>1 вхід, 1 вихід</td><td>Перетворює один тип мани на інший, із втратами</td></tr>
+            <tr><th scope="row"><a href="#battery">Акумулятор</a></th><td class="n">75</td><td class="n">3 ЗК/день</td><td>1 вхід, 1 вихід</td><td>Накопичує ману й покриває просідання подачі</td></tr>
+            <tr><th scope="row"><a href="#filter">Фільтр</a></th><td class="n">60</td><td class="n">3 ЗК/день</td><td>1 вхід, 1 вихід</td><td>Пропускає один тип із джерела ізольованою лінією</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h2 id="placing-components">Placing and removing components</h2>
+      <h2 id="placing-components">Як ставити й прибирати компоненти</h2>
       <ul>
-        <li>Right-click anywhere and open <strong>Build</strong> on the radial menu to choose a component. Only unlocked components appear, with their prices.</li>
-        <li>Place a component on an empty hex, then draw conduits into and out of it. Or place it on a hex an existing conduit passes through, and that conduit is cut in two and connected through the component. That's refused if it would give the component more conduits than it allows.</li>
-        <li>Conduits can't pass <em>through</em> a component they don't connect to; the router goes around.</li>
-        <li>Upkeep is charged every day, whether or not mana is flowing.</li>
-        <li>Right-click a component and choose <strong>Remove</strong> for a full refund. Components that were already on the map when you arrived refund nothing.</li>
+        <li>Клацніть правою кнопкою будь-де й відкрийте в круговому меню <strong>Будувати</strong>, щоб вибрати компонент. Там є лише відкриті компоненти, з цінами.</li>
+        <li>Поставте компонент на порожній гекс, а тоді проведіть канали до нього й від нього. Або поставте його на гекс, через який уже проходить канал: канал розріжеться навпіл і з’єднається через компонент. Якщо через це компонент матиме більше каналів, ніж дозволено, гра цього не дозволить.</li>
+        <li>Канали не можуть проходити <em>крізь</em> компонент, до якого не під’єднані; маршрут обходить його.</li>
+        <li>Утримання списується щодня, тече мана чи ні.</li>
+        <li>Клацніть на компонент правою кнопкою й виберіть <strong>Прибрати</strong> — кошти повернуть повністю. За компоненти, що вже стояли на мапі до вашого приходу, нічого не повертають.</li>
       </ul>
 
       <!-- fig:radial -->
-      <figure class="fm-figure" id="fig-radial"><div class="fm-shot-row pair"><div class="fm-shot-item"><div class="fm-shot" style="max-width:420px"><img src="../../assets/images/field-manual/fm-radial-build-root.webp" width="420" height="420" alt="Radial menu with three slices: Field Manual, Build and Demolish, with Build highlighted." loading="lazy" decoding="async"></div><p class="fm-shot-label">Radial menu: Field Manual, Build, Demolish</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:420px"><img src="../../assets/images/field-manual/fm-radial-build-submenu.webp" width="420" height="420" alt="The Build submenu: Relay Station 50gc, Splitter 30gc, Transformer 100gc, Battery 75gc and Filter 60gc, with Splitter highlighted." loading="lazy" decoding="async"></div><p class="fm-shot-label">Build submenu, with prices</p></div></div><figcaption><p>Right-click to open the radial menu. Build lists every component you've unlocked, with its price.</p></figcaption></figure>
+      <figure class="fm-figure" id="fig-radial"><div class="fm-shot-row pair"><div class="fm-shot-item"><div class="fm-shot" style="max-width:420px"><img src="../../assets/images/field-manual/fm-radial-build-root.webp" width="420" height="420" alt="Кругове меню з трьома секторами: Польовий посібник, Будувати і Знести; виділено «Будувати»." loading="lazy" decoding="async"></div><p class="fm-shot-label">Кругове меню: Польовий посібник, Будувати, Знести</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:420px"><img src="../../assets/images/field-manual/fm-radial-build-submenu.webp" width="420" height="420" alt="Підменю «Будувати»: Ретрансляційна станція 50 ЗК, Гілкувач 30 ЗК, Трансформатор 100 ЗК, Акумулятор 75 ЗК і Фільтр 60 ЗК; виділено Гілкувач." loading="lazy" decoding="async"></div><p class="fm-shot-label">Підменю «Будувати» з цінами</p></div></div><figcaption><p>Права кнопка миші відкриває кругове меню. У розділі «Будувати» — усі відкриті вами компоненти з цінами.</p></figcaption></figure>
       <!-- /fig:radial -->
-      <h2 id="unlocks">When components unlock</h2>
+      <h2 id="unlocks">Коли відкриваються компоненти</h2>
       <div class="fm-table-wrap">
         <table class="fm-table">
-          <thead><tr><th>Campaign operation</th><th>Unlocks</th></tr></thead>
+          <thead><tr><th>Операція кампанії</th><th>Що відкривається</th></tr></thead>
           <tbody>
-            <tr><th scope="row">1st–3rd</th><td class="muted">Conduits only</td></tr>
-            <tr><th scope="row">4th</th><td><a href="#relay-station">Relay Station</a>, <a href="#splitter">Splitter</a></td></tr>
-            <tr><th scope="row">8th</th><td><a href="#transformer">Transformer</a>, <a href="#battery">Battery</a></td></tr>
-            <tr><th scope="row">11th</th><td><a href="#filter">Filter</a>, <a href="#upgraded-conduits">conduit upgrades</a> (and with them, <a href="#raw-mixed-conduits">merged conduits</a>)</td></tr>
-            <tr><th scope="row">Freelance &amp; Custom</th><td>Everything</td></tr>
+            <tr><th scope="row">1–3-тя</th><td class="muted">Лише канали</td></tr>
+            <tr><th scope="row">4-та</th><td><a href="#relay-station">Ретрансляційна станція</a>, <a href="#splitter">Гілкувач</a></td></tr>
+            <tr><th scope="row">8-ма</th><td><a href="#transformer">Трансформатор</a>, <a href="#battery">Акумулятор</a></td></tr>
+            <tr><th scope="row">11-та</th><td><a href="#filter">Фільтр</a>, <a href="#upgraded-conduits">посилення каналів</a> (а з ним і <a href="#raw-mixed-conduits">об’єднані канали</a>)</td></tr>
+            <tr><th scope="row">Позаштатні й індивідуальні</th><td>Усе</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h2 id="components">Components</h2>
+      <h2 id="components">Компоненти</h2>
       <div class="fm-entries">
 
         <article class="fm-entry" id="relay-station" data-keywords="relay distance dissipation range amplify">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#relay-station">Relay Station</a></h3><span class="badge neutral">Unlocks 4th op</span></div>
-          <dl class="fm-stats"><div><dt>Cost</dt><dd>50gc</dd></div><div><dt>Upkeep</dt><dd>2gc/day</dd></div><div><dt>Conduits</dt><dd>1 in / 1 out</dd></div></dl>
-          <p class="fm-entry-sub">"Resets dissipation on the incoming conduit, allowing energy to travel further without loss. Stacking relays extends reach without multiplying output."</p>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#relay-station">Ретрансляційна станція</a></h3><span class="badge neutral">З 4-ї операції</span></div>
+          <dl class="fm-stats"><div><dt>Вартість</dt><dd>50 ЗК</dd></div><div><dt>Утримання</dt><dd>2 ЗК/день</dd></div><div><dt>Канали</dt><dd>1 вхід / 1 вихід</dd></div></dl>
+          <p class="fm-entry-sub">«Обнуляє втрати у вхідному каналі, тож енергія проходить далі без втрат. Ланцюжок ретрансляторів подовжує досяжність, але не збільшує виробіток.»</p>
           <ul>
-            <li>A conduit that <strong>ends at a Relay Station loses nothing</strong> to distance, however long it is. Only the leg after the last relay pays dissipation.</li>
-            <li>A relay passes mana through unchanged. It never adds any, so a 15 in is a 15 out.</li>
-            <li>Chain relays to cross a big map: every leg that ends at a relay arrives intact.</li>
-            <li>Relays don't protect against <a href="interactions.html#eruptions">eruptions</a>.</li>
+            <li>Канал, що <strong>закінчується на ретрансляційній станції, нічого не втрачає</strong> через відстань, хоч би яким довгим він був. Втрати несе лише відрізок після останнього ретранслятора.</li>
+            <li>Ретранслятор пропускає ману без змін. Він нічого не додає: 15 на вході — 15 на виході.</li>
+            <li>Щоб перетнути велику мапу, ставте ретранслятори ланцюжком: кожен відрізок, що закінчується на ретрансляторі, доходить без втрат.</li>
+            <li>Від <a href="interactions.html#eruptions">вивержень</a> ретранслятори не захищають.</li>
           </ul>
-          <div class="fm-note tip"><span class="fm-note-label">When it pays off</span><p>Distance costs 1 mana per 5 hexes. On a short hop that loss rarely matters; on a 15-hex run it's 3 of your 15 mana, which can be the difference between Content and Annoyed.</p></div>
+          <div class="fm-note tip"><span class="fm-note-label">Коли це окупається</span><p>Відстань коштує 1 одиницю мани на кожні 5 гексів. На короткому відрізку це рідко важить; на трасі в 15 гексів це 3 з ваших 15 мани, а це може бути різниця між «задоволений» і «роздратований».</p></div>
         </article>
 
         <article class="fm-entry" id="splitter" data-keywords="split merge merged trunk branch fan out combine two types">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#splitter">Splitter</a></h3><span class="badge neutral">Unlocks 4th op</span></div>
-          <dl class="fm-stats"><div><dt>Cost</dt><dd>30gc</dd></div><div><dt>Upkeep</dt><dd>1gc/day</dd></div><div><dt>Conduits</dt><dd>2 in / 2 out, 3 max</dd></div></dl>
-          <p class="fm-entry-sub">"Splits one input to two outputs, or merges two inputs into one. An upgraded output conduit can carry two different types together: a merged conduit follows the same rules as raw mixed energy from a mixed source. Up to 3 conduits total."</p>
-          <h4>Splitting</h4>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#splitter">Гілкувач</a></h3><span class="badge neutral">З 4-ї операції</span></div>
+          <dl class="fm-stats"><div><dt>Вартість</dt><dd>30 ЗК</dd></div><div><dt>Утримання</dt><dd>1 ЗК/день</dd></div><div><dt>Канали</dt><dd>2 входи / 2 виходи, макс. 3</dd></div></dl>
+          <p class="fm-entry-sub">«Ділить один вхід на два виходи або об’єднує два входи в один. Посилений вихідний канал може нести два різні типи разом — об’єднаний канал підкоряється тим самим правилам, що й сира змішана енергія зі змішаного джерела. Загалом до 3 каналів.»</p>
+          <h4>Поділ</h4>
           <ul>
-            <li>One in, two out. The input is divided <strong>50/50</strong>, regardless of what's downstream: 10 becomes 5 and 5.</li>
-            <li>This is how you serve more than two buildings from one source, since a source can only feed two conduits.</li>
+            <li>Один вхід, два виходи. Вхід ділиться <strong>50/50</strong>, незалежно від того, що далі за потоком: 10 стає 5 і 5.</li>
+            <li>Так можна обслужити з одного джерела більше двох будівель, адже джерело живить лише два канали.</li>
           </ul>
-          <h4>Merging the same type</h4>
+          <h4>Об’єднання одного типу</h4>
           <ul>
-            <li>Two in, one out. The inputs are added together, but the output conduit's capacity still applies: two full basic lines merged into one basic output carry 15 mana, not 30. Upgrade the output to carry 30.</li>
+            <li>Два входи, один вихід. Входи додаються, але пропускна здатність вихідного каналу нікуди не дівається: дві повні звичайні лінії, об’єднані в один звичайний вихід, несуть 15 мани, а не 30. Посильте вихід, щоб він ніс 30.</li>
           </ul>
-          <h4 id="merged-conduits">Merging two different types</h4>
-          <p>Feed two <em>different</em> types into a Splitter and the conduit you draw out of it is a <strong>merged conduit</strong> carrying both, 15 mana of each. One trunk where two lines wouldn't fit, if you can live with the side effects.</p>
+          <h4 id="merged-conduits">Об’єднання двох різних типів</h4>
+          <p>Заведіть у гілкувач два <em>різні</em> типи, і канал, який ви з нього проведете, стане <strong>об’єднаним каналом</strong> з обома, по 15 мани кожного. Одна магістраль там, де дві лінії не вмістилися б, — якщо вас влаштовують побічні ефекти.</p>
           <ul>
-            <li><strong>Needs conduit upgrades.</strong> A merged conduit is always an upgraded conduit, so merging only works in operations where upgrades are unlocked.</li>
-            <li><strong>The upgrade is automatic.</strong> A new output is built at 25gc per hex. If the Splitter already has a basic output, it's upgraded on the spot for 15gc per hex. If that would take you past your credit limit, the merge is refused.</li>
-            <li><strong>One output only.</strong> A merging Splitter can't also split, and a merged conduit can't be split or merged again.</li>
-            <li><strong>Straight to a customer.</strong> The merged conduit must run directly to a customer that uses <strong>both</strong> types. It can't feed any component, and nothing can be built on it.</li>
-            <li><strong>It reacts with itself.</strong> Its two types interact along its whole length, exactly like a <a href="#raw-mixed-conduits">raw mixed line</a>.</li>
-            <li>Hover over the Splitter to see <code>Merging … + … into one upgraded conduit</code>. Remove one input and it goes back to carrying a single type.</li>
+            <li><strong>Потрібне посилення каналів.</strong> Об’єднаний канал завжди посилений, тож об’єднувати можна лише в операціях, де посилення відкрито.</li>
+            <li><strong>Посилення автоматичне.</strong> Новий вихід будується за 25 ЗК за гекс. Якщо гілкувач уже має звичайний вихід, його одразу посилюють за 15 ЗК за гекс. Якщо це виведе вас за кредитний ліміт, об’єднання не відбудеться.</li>
+            <li><strong>Лише один вихід.</strong> Гілкувач, що об’єднує, не може водночас ділити, а об’єднаний канал не можна знову ділити чи об’єднувати.</li>
+            <li><strong>Просто до клієнта.</strong> Об’єднаний канал має йти напряму до клієнта, який використовує <strong>обидва</strong> типи. Живити компоненти він не може, і будувати на ньому нічого не можна.</li>
+            <li><strong>Він реагує сам із собою.</strong> Два його типи взаємодіють по всій довжині — так само, як у <a href="#raw-mixed-conduits">сирому змішаному каналі</a>.</li>
+            <li>Наведіть курсор на гілкувач — побачите <code>Об’єднує … + … в один посилений канал</code>. Приберіть один вхід, і канал знову нестиме один тип.</li>
           </ul>
-          <div class="fm-note tip"><span class="fm-note-label">Pick your pair</span><p>Arcana + Gas and Arcana + Earth don't react at all, so they make clean trunks. Earth + Water earns <a href="interactions.html#fertile-growth">Fertile Growth</a> all the way. Fire + Gas is an <a href="interactions.html#explosion-risk">Explosion Risk</a> on every hex; don't.</p></div>
+          <div class="fm-note tip"><span class="fm-note-label">Обирайте пару</span><p>Аркана + газ і аркана + земля не реагують зовсім, тож із них виходять чисті магістралі. Земля + вода дає <a href="interactions.html#fertile-growth">Родючий ріст</a> на всьому шляху. Вогонь + газ — це <a href="interactions.html#explosion-risk">Ризик вибуху</a> на кожному гексі; не треба.</p></div>
         </article>
 
         <article class="fm-entry" id="transformer" data-keywords="convert conversion change type ratio">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#transformer">Transformer</a></h3><span class="badge neutral">Unlocks 8th op</span></div>
-          <dl class="fm-stats"><div><dt>Cost</dt><dd>100gc</dd></div><div><dt>Upkeep</dt><dd>5gc/day</dd></div><div><dt>Conduits</dt><dd>1 in / 1 out</dd></div></dl>
-          <p class="fm-entry-sub">"Converts input energy to a different type. Shift+Click or right-click to cycle output type. Not every type converts to every other type, and ratios vary by pair; when its input changes it switches to a compatible output on its own."</p>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#transformer">Трансформатор</a></h3><span class="badge neutral">З 8-ї операції</span></div>
+          <dl class="fm-stats"><div><dt>Вартість</dt><dd>100 ЗК</dd></div><div><dt>Утримання</dt><dd>5 ЗК/день</dd></div><div><dt>Канали</dt><dd>1 вхід / 1 вихід</dd></div></dl>
+          <p class="fm-entry-sub">«Перетворює вхідну енергію на інший тип. Shift+клік або права кнопка миші перемикає тип виходу. Не кожен тип перетворюється на будь-який інший, а співвідношення залежить від пари; коли вхід змінюється, трансформатор сам перемикається на сумісний вихід.»</p>
           <ul>
-            <li>Output = input ÷ ratio. A ratio of 1.5 means 1.5 in for every 1 out, so 15 mana of fire becomes 10 mana of gas.</li>
-            <li>Choose the output with <kbd>Shift</kbd>+Click, or right-click and choose <strong>Cycle</strong>. A new Transformer starts on Gas, and cycling goes Gas → Fire → Arcana → Earth → Water.</li>
-            <li>When you connect a conduit into a Transformer and its current output can't be made from that input, it switches to one that can and tells you so.</li>
-            <li>Cycling by hand can still land on an impossible pair. The game warns <code>[TRANSFORMER] No conversion path</code>, and everything sent in is lost until you cycle again.</li>
-            <li>Cycling skips any output type that would meet a different type at a Splitter downstream, since that would turn the Splitter into a merge. The game tells you which type it skipped and why.</li>
-            <li>Transformer output is new mana. It's never <a href="#insulated-conduits">insulated</a>, even if the input was.</li>
+            <li>Вихід = вхід ÷ співвідношення. Співвідношення 1,5 означає 1,5 на вході за кожну 1 на виході, тож 15 мани вогню стають 10 мани газу.</li>
+            <li>Вихід обирають через <kbd>Shift</kbd>+клік або правою кнопкою миші, вибравши <strong>Змінити</strong>. Новий трансформатор починає з газу, а перемикання йде так: газ → вогонь → аркана → земля → вода.</li>
+            <li>Коли ви під’єднуєте до трансформатора канал, а поточний вихід із такого входу отримати не можна, трансформатор сам перемикається на можливий і повідомляє про це.</li>
+            <li>Перемикаючи вручну, усе ж можна натрапити на неможливу пару. Гра попереджає <code>[ТРАНСФОРМАТОР] Немає шляху перетворення</code>, і все надіслане втрачається, доки ви не перемкнете ще раз.</li>
+            <li>Перемикання пропускає вихідний тип, який далі за потоком зустрівся б з іншим типом на гілкувачі, бо тоді гілкувач став би об’єднувачем. Гра повідомляє, який тип пропущено і чому.</li>
+            <li>Вихід трансформатора — це нова мана. Вона ніколи не буває <a href="#insulated-conduits">ізольованою</a>, навіть якщо вхід був.</li>
           </ul>
           <div class="fm-table-wrap">
             <table class="fm-table fm-matrix">
-              <caption>Input needed per 1 output</caption>
-              <thead><tr><th>From ↓   To →</th><th><span class="mana arcana">Arcana</span></th><th><span class="mana fire">Fire</span></th><th><span class="mana water">Water</span></th><th><span class="mana earth">Earth</span></th><th><span class="mana gas">Gas</span></th></tr></thead>
+              <caption>Скільки входу на 1 одиницю виходу</caption>
+              <thead><tr><th>З ↓   На →</th><th><span class="mana arcana">Аркана</span></th><th><span class="mana fire">Вогонь</span></th><th><span class="mana water">Вода</span></th><th><span class="mana earth">Земля</span></th><th><span class="mana gas">Газ</span></th></tr></thead>
               <tbody>
-                <tr><th scope="row"><span class="mana arcana">Arcana</span></th><td class="self">&middot;</td><td>3</td><td>3</td><td>3</td><td>3</td></tr>
-                <tr><th scope="row"><span class="mana fire">Fire</span></th><td class="muted">&ndash;</td><td class="self">&middot;</td><td class="muted">&ndash;</td><td>3</td><td>1.5</td></tr>
-                <tr><th scope="row"><span class="mana water">Water</span></th><td>2</td><td class="muted">&ndash;</td><td class="self">&middot;</td><td>1.5</td><td class="muted">&ndash;</td></tr>
-                <tr><th scope="row"><span class="mana earth">Earth</span></th><td class="muted">&ndash;</td><td>3</td><td class="muted">&ndash;</td><td class="self">&middot;</td><td>2</td></tr>
-                <tr><th scope="row"><span class="mana gas">Gas</span></th><td>3</td><td>1.5</td><td class="muted">&ndash;</td><td class="muted">&ndash;</td><td class="self">&middot;</td></tr>
+                <tr><th scope="row"><span class="mana arcana">Аркана</span></th><td class="self">&middot;</td><td>3</td><td>3</td><td>3</td><td>3</td></tr>
+                <tr><th scope="row"><span class="mana fire">Вогонь</span></th><td class="muted">&ndash;</td><td class="self">&middot;</td><td class="muted">&ndash;</td><td>3</td><td>1,5</td></tr>
+                <tr><th scope="row"><span class="mana water">Вода</span></th><td>2</td><td class="muted">&ndash;</td><td class="self">&middot;</td><td>1,5</td><td class="muted">&ndash;</td></tr>
+                <tr><th scope="row"><span class="mana earth">Земля</span></th><td class="muted">&ndash;</td><td>3</td><td class="muted">&ndash;</td><td class="self">&middot;</td><td>2</td></tr>
+                <tr><th scope="row"><span class="mana gas">Газ</span></th><td>3</td><td>1,5</td><td class="muted">&ndash;</td><td class="muted">&ndash;</td><td class="self">&middot;</td></tr>
               </tbody>
             </table>
           </div>
-          <div class="fm-note tip"><span class="fm-note-label">Tip</span><p>The cheap conversions are Fire ↔ Gas (1.5) and Water → Earth (1.5). Arcana can become anything, but at 3 : 1. Water can only be made from Arcana.</p></div>
+          <div class="fm-note tip"><span class="fm-note-label">Порада</span><p>Дешеві перетворення — вогонь ↔ газ (1,5) і вода → земля (1,5). Аркана може стати чим завгодно, але за 3 : 1. Воду можна отримати лише з аркани.</p></div>
         </article>
 
         <article class="fm-entry" id="battery" data-keywords="store storage charge capacitor dip backup usual input">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#battery">Battery</a></h3><span class="badge neutral">Unlocks 8th op</span></div>
-          <dl class="fm-stats"><div><dt>Cost</dt><dd>75gc</dd></div><div><dt>Upkeep</dt><dd>3gc/day</dd></div><div><dt>Conduits</dt><dd>1 in / 1 out</dd></div><div><dt>Holds</dt><dd>50 mana</dd></div></dl>
-          <p class="fm-entry-sub">"Stores part of the energy passing through it. When its input dips below its recent peak, or stops, the battery makes up the difference from its charge until it runs dry."</p>
-          <h4>Charging</h4>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#battery">Акумулятор</a></h3><span class="badge neutral">З 8-ї операції</span></div>
+          <dl class="fm-stats"><div><dt>Вартість</dt><dd>75 ЗК</dd></div><div><dt>Утримання</dt><dd>3 ЗК/день</dd></div><div><dt>Канали</dt><dd>1 вхід / 1 вихід</dd></div><div><dt>Ємність</dt><dd>50 мани</dd></div></dl>
+          <p class="fm-entry-sub">«Зберігає частину енергії, що проходить крізь нього. Коли вхід просідає нижче за свій недавній пік або зникає зовсім, акумулятор покриває різницю зі свого заряду, доки не розрядиться.»</p>
+          <h4>Заряджання</h4>
           <ul>
-            <li>Everything that flows in also flows out. On top of that, the Battery banks <strong>30%</strong> of what passes through each day, for free, up to <span class="num">50</span> mana.</li>
-            <li>Above 45 mana (90% full) it slowly leaks, 1 mana per day.</li>
-            <li>It doesn't charge on a day it's covering a dip. A Battery either banks or spends.</li>
+            <li>Усе, що входить, і виходить. До того ж акумулятор щодня безкоштовно відкладає <strong>30%</strong> транзиту, аж до <span class="num">50</span> мани.</li>
+            <li>Понад 45 мани (заповнений на 90%) він потроху втрачає заряд — по 1 одиниці мани на день.</li>
+            <li>Того дня, коли він покриває просідання, він не заряджається. Акумулятор або відкладає, або витрачає.</li>
           </ul>
-          <h4>Covering dips</h4>
+          <h4>Покриття просідань</h4>
           <ul>
-            <li>The Battery remembers its <strong>usual input</strong>: the highest flow it has seen recently. That level sinks toward the current flow by 1 mana per day.</li>
-            <li>If input drops below the usual level, the Battery makes up the difference from its charge. An eruption, a hybrid that stalls when underfed, or a line you just tore down all count.</li>
-            <li>If input stops completely, the Battery keeps sending what it usually received, up to the output conduit's capacity, until it runs dry. It replaces the usual flow, not a full conduit, and that usual level fades by 1 mana a day while the input stays off.</li>
-            <li>A permanent drop is covered for a few days while the usual level sinks, then accepted as the new normal, so the Battery doesn't drain itself forever.</li>
+            <li>Акумулятор пам’ятає свій <strong>звичайний вхід</strong> — найбільший потік, який отримував останнім часом. Цей рівень знижується до поточного потоку на 1 одиницю мани на день.</li>
+            <li>Якщо вхід падає нижче за звичайний рівень, акумулятор покриває різницю зі свого заряду. Рахується все: виверження, гібрид, що зупинився без живлення, чи щойно демонтована лінія.</li>
+            <li>Якщо вхід зникає зовсім, акумулятор далі видає те, що звичайно отримував, у межах пропускної здатності вихідного каналу, доки не розрядиться. Він заміщає звичайний потік, а не повний канал, і поки входу немає, цей звичайний рівень знижується на 1 одиницю мани на день.</li>
+            <li>Тривале падіння акумулятор покриває кілька днів, поки звичайний рівень знижується, а тоді приймає як нову норму, тож не розряджається без кінця.</li>
           </ul>
-          <h4>Output</h4>
+          <h4>Вихід</h4>
           <ul>
-            <li>A Battery sends out whatever type its output conduit carries, and respects that conduit's capacity, upgraded or not.</li>
+            <li>Акумулятор видає той тип, який несе його вихідний канал, і не перевищує пропускну здатність цього каналу, посиленого чи ні.</li>
           </ul>
-          <div class="fm-note"><span class="fm-note-label">Not a booster</span><p>On a steady input a Battery adds nothing, so it's never a free relay. It's insurance for supply that wobbles. Hover over it to see its charge, its <code>Usual input</code>, and whether it's <code>Banking charge from pass-through</code> or <code>Covering a dip</code>.</p></div>
-          <h4 id="pre-placed-batteries">Pre-placed Batteries</h4>
-          <p>Some operations come with Batteries already on the map. They start empty unless the briefing says otherwise, so connect them early to bank some charge.</p>
+          <div class="fm-note"><span class="fm-note-label">Не підсилювач</span><p>За стабільного входу акумулятор нічого не додає, тож безкоштовним ретранслятором він не буде. Це страховка для нестабільної подачі. Наведіть на нього курсор, щоб побачити заряд, <code>Звичайний вхід</code> і те, чи він <code>Накопичує заряд із транзиту</code> чи <code>Покриває просідання</code>.</p></div>
+          <h4 id="pre-placed-batteries">Заздалегідь розміщені акумулятори</h4>
+          <p>У деяких операціях акумулятори вже стоять на мапі. Вони порожні, якщо в інструктажі не сказано інакше, тож під’єднуйте їх раніше, щоб вони встигли накопичити заряд.</p>
         </article>
 
         <article class="fm-entry" id="filter" data-keywords="separate mixed source insulation insulated isolate one type">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#filter">Filter</a></h3><span class="badge neutral">Unlocks 11th op</span></div>
-          <dl class="fm-stats"><div><dt>Cost</dt><dd>60gc</dd></div><div><dt>Upkeep</dt><dd>3gc/day</dd></div><div><dt>Conduits</dt><dd>1 in / 1 out</dd></div><div><dt>Output</dt><dd>7.5 or 15 mana/day</dd></div></dl>
-          <p class="fm-entry-sub">"Place on a hex adjacent to any source hex. Sends out one energy type at half the conduit's capacity, and the filtered conduit doesn't take part in interactions. On a mixed source, Shift+Click or right-click to choose which type passes."</p>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#filter">Фільтр</a></h3><span class="badge neutral">З 11-ї операції</span></div>
+          <dl class="fm-stats"><div><dt>Вартість</dt><dd>60 ЗК</dd></div><div><dt>Утримання</dt><dd>3 ЗК/день</dd></div><div><dt>Канали</dt><dd>1 вхід / 1 вихід</dd></div><div><dt>Вихід</dt><dd>7,5 або 15 мани/день</dd></div></dl>
+          <p class="fm-entry-sub">«Ставиться на гекс поруч із будь-яким гексом джерела. Випускає один тип енергії з половиною пропускної здатності каналу, а відфільтрований канал не бере участі у взаємодіях. На змішаному джерелі Shift+клік або права кнопка миші обирає, який тип пропускати.»</p>
           <ul>
-            <li><strong>Placement:</strong> on a hex next to a source. Hybrids count, so a Filter works on a Dragon Lair, Dwarven Forge or Mushroom Colony too. Its input must come straight from that source. If you place it on an existing conduit, it has to be that conduit's first hex out of the source.</li>
-            <li><strong>Output:</strong> one type only, on an insulated line. The insulation takes up room inside the conduit, so a basic line out of a Filter carries 7.5 mana per day instead of 15. <strong>Upgrade it and it carries 15</strong>: a normal conduit's flow, with the insulation on top. (An upgraded conduit without insulation carries 30.)</li>
-            <li><strong>Insulated:</strong> the output line is always insulated, upgraded or not. It takes no part in <a href="interactions.html">interactions</a> and is immune to <a href="interactions.html#eruptions">eruptions</a>. See <a href="#insulated-conduits">Insulated conduits</a>.</li>
-            <li><strong>Route it anywhere:</strong> a filtered line can feed components or any customer that uses its type, hybrids included.</li>
-            <li><strong>Choosing the type:</strong> on a mixed source, <kbd>Shift</kbd>+Click the Filter (or right-click and choose <strong>Cycle</strong>) to switch between the source's two types. On a single-type source there's only one choice. As with a Transformer, cycling skips a type that would meet a different type at a Splitter downstream.</li>
-            <li>A <a href="interactions.html#purification">Purification</a> zone anywhere on the map cuts every Filter's upkeep.</li>
+            <li><strong>Розміщення:</strong> на гексі поруч із джерелом. Гібриди теж рахуються, тож фільтр працює й біля Лігва дракона, Гномської кузні чи Грибної колонії. Вхід має йти просто з цього джерела. Якщо ставите його на наявний канал, це має бути перший гекс цього каналу після джерела.</li>
+            <li><strong>Вихід:</strong> лише один тип, ізольованою лінією. Ізоляція займає місце всередині каналу, тож звичайна лінія з фільтра несе 7,5 мани на день замість 15. <strong>Посильте її — і вона нестиме 15</strong>: потік звичайного каналу, та ще й з ізоляцією. (Посилений канал без ізоляції несе 30.)</li>
+            <li><strong>Ізольований:</strong> вихідна лінія завжди ізольована, посилена вона чи ні. Вона не бере участі у <a href="interactions.html">взаємодіях</a> і не вразлива до <a href="interactions.html#eruptions">вивержень</a>. Див. <a href="#insulated-conduits">Ізольовані канали</a>.</li>
+            <li><strong>Ведіть куди завгодно:</strong> відфільтрована лінія може живити компоненти або будь-якого клієнта, що використовує її тип, зокрема гібриди.</li>
+            <li><strong>Вибір типу:</strong> на змішаному джерелі зробіть <kbd>Shift</kbd>+клік по фільтру (або клацніть правою кнопкою й виберіть <strong>Змінити</strong>), щоб перемикатися між двома типами джерела. На однотипному джерелі вибір лише один. Як і в трансформатора, перемикання пропускає тип, який далі за потоком зустрівся б з іншим типом на гілкувачі.</li>
+            <li>Зона <a href="interactions.html#purification">Очищення</a> будь-де на мапі зменшує утримання кожного фільтра.</li>
           </ul>
       <!-- fig:filter-tip -->
-      <figure class="fm-figure" id="fig-filter-tip"><div class="fm-shot" style="max-width:401px"><img src="../../assets/images/field-manual/fm-mixed-tip-filter.webp" width="401" height="265" alt="Filter tooltip: allows water, insulated output at half capacity." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 401 265" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="85" y="119" width="141" height="28" rx="4"/><rect class="fm-co-box" x="85" y="119" width="141" height="28" rx="4"/><rect class="fm-co-halo" x="85" y="144" width="303" height="28" rx="4"/><rect class="fm-co-box" x="85" y="144" width="303" height="28" rx="4"/><g class="fm-co-badge"><circle cx="239" cy="133" r="11"/><text x="239" y="133" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="72" cy="158" r="11"/><text x="72" y="158" font-size="16">2</text></g></svg></div><figcaption><p>A Filter lets one type through on an insulated line at half capacity.</p><ol class="fm-callouts" role="list"><li><span>The type it passes</span></li><li><span>Insulated, at half capacity</span></li></ol></figcaption></figure>
+      <figure class="fm-figure" id="fig-filter-tip"><div class="fm-shot" style="max-width:401px"><img src="../../assets/images/field-manual/fm-mixed-tip-filter.webp" width="401" height="265" alt="Підказка фільтра: пропускає воду, ізольований вихід з половиною пропускної здатності." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 401 265" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="85" y="119" width="141" height="28" rx="4"/><rect class="fm-co-box" x="85" y="119" width="141" height="28" rx="4"/><rect class="fm-co-halo" x="85" y="144" width="303" height="28" rx="4"/><rect class="fm-co-box" x="85" y="144" width="303" height="28" rx="4"/><g class="fm-co-badge"><circle cx="239" cy="133" r="11"/><text x="239" y="133" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="72" cy="158" r="11"/><text x="72" y="158" font-size="16">2</text></g></svg></div><figcaption><p>Фільтр пропускає один тип ізольованою лінією з половиною пропускної здатності.</p><ol class="fm-callouts" role="list"><li><span>Тип, який він пропускає</span></li><li><span>Ізольована, з половиною пропускної здатності</span></li></ol></figcaption></figure>
       <!-- /fig:filter-tip -->
-          <div class="fm-note tip"><span class="fm-note-label">Tip</span><p>Filters aren't only for mixed sources. A Filter on an ordinary Fire Geyser gives you an insulated fire line that can run right past gas without any risk of explosion, at the cost of half the capacity. Upgrade the filtered line to carry a full 15.</p></div>
+          <div class="fm-note tip"><span class="fm-note-label">Порада</span><p>Фільтри не лише для змішаних джерел. Фільтр біля звичайного Вогняного гейзера дає ізольовану вогняну лінію, яка може йти впритул до газу без жодного ризику вибуху — ціною половини пропускної здатності. Посильте відфільтровану лінію, щоб вона несла повні 15.</p></div>
         </article>
       </div>
 
-      <h2 id="conduit-types">Conduits</h2>
+      <h2 id="conduit-types">Канали</h2>
       <div class="fm-entries">
         <article class="fm-entry" id="basic-conduits" data-keywords="line ley conduit cost capacity">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#basic-conduits">Basic conduit</a></h3></div>
-          <dl class="fm-stats"><div><dt>Cost</dt><dd>10gc/hex</dd></div><div><dt>Capacity</dt><dd>15 mana/day</dd></div><div><dt>Loss</dt><dd>0.2 mana/hex</dd></div><div><dt>Upkeep</dt><dd>none</dd></div></dl>
-          <p>Carries one mana type. See <a href="how-to-play.html#conduits">Building conduits</a> for routing rules.</p>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#basic-conduits">Звичайний канал</a></h3></div>
+          <dl class="fm-stats"><div><dt>Вартість</dt><dd>10 ЗК/гекс</dd></div><div><dt>Пропускна здатність</dt><dd>15 мани/день</dd></div><div><dt>Втрати</dt><dd>0,2 мани/гекс</dd></div><div><dt>Утримання</dt><dd>немає</dd></div></dl>
+          <p>Несе один тип мани. Правила прокладання див. у розділі <a href="how-to-play.html#conduits">Будівництво каналів</a>.</p>
         </article>
 
         <article class="fm-entry" id="upgraded-conduits" data-keywords="upgrade hardened tier 2 capacity 30">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#upgraded-conduits">Upgraded conduit</a></h3><span class="badge neutral">Unlocks 11th op</span></div>
-          <dl class="fm-stats"><div><dt>Cost</dt><dd>25gc/hex</dd></div><div><dt>Capacity</dt><dd>30 mana/day</dd></div><div><dt>Loss</dt><dd>0.2 mana/hex</dd></div><div><dt>Eruptions</dt><dd>half loss</dd></div></dl>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#upgraded-conduits">Посилений канал</a></h3><span class="badge neutral">З 11-ї операції</span></div>
+          <dl class="fm-stats"><div><dt>Вартість</dt><dd>25 ЗК/гекс</dd></div><div><dt>Пропускна здатність</dt><dd>30 мани/день</dd></div><div><dt>Втрати</dt><dd>0,2 мани/гекс</dd></div><div><dt>Виверження</dt><dd>половина втрат</dd></div></dl>
           <ul>
-            <li>Right-click a conduit and choose <strong>Upgrade</strong>. Upgrading costs the difference, 15gc per hex. The option is greyed out if it would put you over your credit limit.</li>
-            <li>Doubles capacity to 30 mana per day, so one upgraded conduit can carry a source's whole output.</li>
-            <li><strong>Hardened:</strong> takes only half the loss when an <a href="interactions.html#eruptions">eruption</a> hits it.</li>
-            <li>Distance loss is unchanged. Upgrades are for throughput and protection; <a href="#relay-station">relays</a> are still the answer for distance.</li>
-            <li>Hover over an upgraded conduit and its tooltip reads <code>Hardened: eruption losses halved</code>.</li>
-            <li>Every <a href="#merged-conduits">merged conduit</a> is an upgraded conduit.</li>
+            <li>Клацніть на канал правою кнопкою й виберіть <strong>Посилити</strong>. Посилення коштує різницю — 15 ЗК за гекс. Якщо воно виведе вас за кредитний ліміт, пункт буде неактивним.</li>
+            <li>Подвоює пропускну здатність до 30 мани на день, тож один посилений канал може нести весь виробіток джерела.</li>
+            <li><strong>Загартований:</strong> від <a href="interactions.html#eruptions">виверження</a> втрачає лише половину звичайних втрат.</li>
+            <li>Втрати на відстані не змінюються. Посилення — для пропускної здатності й захисту; проти відстані, як і раніше, допомагають <a href="#relay-station">ретранслятори</a>.</li>
+            <li>Наведіть курсор на посилений канал — у підказці буде <code>Загартований: втрати від вивержень удвічі менші</code>.</li>
+            <li>Кожен <a href="#merged-conduits">об’єднаний канал</a> — посилений.</li>
           </ul>
         </article>
 
         <article class="fm-entry" id="raw-mixed-conduits" data-keywords="mixed merged merge two types raw">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#raw-mixed-conduits">Raw mixed and merged conduits</a></h3></div>
-          <p>A conduit carrying two types at once. You get one by drawing a line straight out of a <a href="buildings.html#mixed-sources">mixed source</a> (a raw mixed line), or by merging two types at a <a href="#merged-conduits">Splitter</a> (a merged line). Both follow the same rules:</p>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#raw-mixed-conduits">Сирі змішані й об’єднані канали</a></h3></div>
+          <p>Канал, що несе два типи одночасно. Його отримують, проклавши лінію просто зі <a href="buildings.html#mixed-sources">змішаного джерела</a> (сирий змішаний канал), або об’єднавши два типи на <a href="#merged-conduits">гілкувачі</a> (об’єднаний канал). Обидва підкоряються однаковим правилам:</p>
           <ul>
-            <li>Each type gets half the capacity: 7.5 + 7.5 mana on a basic conduit, 15 + 15 on an upgraded one. Merged lines are always upgraded.</li>
-            <li>Distance loss is shared between the two types, 0.1 mana per hex each.</li>
-            <li>It must run <strong>directly to a customer that needs both types</strong>. It can't feed any component, nothing can be built on it, and it can't be split or merged again.</li>
-            <li>The two types <strong>react with each other on every hex</strong> of the line. A Fire + Earth line is <a href="interactions.html#magma-vents">Magma Vents</a> from end to end; a Fire + Gas line is an <a href="interactions.html#explosion-risk">Explosion Risk</a> along its whole length. The tooltip warns <code>Raw mixed energy reacts with itself</code>.</li>
-            <li>Hover over it to see how much of each type is being delivered.</li>
+            <li>Кожен тип отримує половину пропускної здатності: 7,5 + 7,5 мани у звичайному каналі, 15 + 15 у посиленому. Об’єднані канали завжди посилені.</li>
+            <li>Втрати на відстані діляться між двома типами: по 0,1 мани на гекс кожен.</li>
+            <li>Він має йти <strong>напряму до клієнта, якому потрібні обидва типи</strong>. Живити компоненти він не може, будувати на ньому нічого не можна, і його не можна знову ділити чи об’єднувати.</li>
+            <li>Два типи <strong>реагують між собою на кожному гексі</strong> лінії. Лінія вогонь + земля — це <a href="interactions.html#magma-vents">Магмові жерла</a> від краю до краю; лінія вогонь + газ — <a href="interactions.html#explosion-risk">Ризик вибуху</a> по всій довжині. Підказка попереджає: <code>Сира змішана енергія реагує сама з собою</code>.</li>
+            <li>Наведіть на нього курсор, щоб побачити, скільки доставляється кожного типу.</li>
           </ul>
       <!-- fig:mixed-raw-tip -->
-      <figure class="fm-figure" id="fig-mixed-raw-tip"><div class="fm-shot" style="max-width:437px"><img src="../../assets/images/field-manual/fm-mixed-tip-raw.webp" width="437" height="290" alt="Tooltip on a raw earth and water conduit: 7.5 of each type, raw mixed energy reacts with itself." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 437 290" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="85" y="119" width="186" height="53" rx="4"/><rect class="fm-co-box" x="85" y="119" width="186" height="53" rx="4"/><rect class="fm-co-halo" x="85" y="194" width="339" height="28" rx="4"/><rect class="fm-co-box" x="85" y="194" width="339" height="28" rx="4"/><g class="fm-co-badge"><circle cx="284" cy="146" r="11"/><text x="284" y="146" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="72" cy="208" r="11"/><text x="72" y="208" font-size="16">2</text></g></svg></div><figcaption><p>A raw mixed conduit carries both types, half its capacity each, and reacts with itself.</p><ol class="fm-callouts" role="list"><li><span>Each type gets half the capacity</span></li><li><span>Its two types react with each other</span></li></ol></figcaption></figure>
+      <figure class="fm-figure" id="fig-mixed-raw-tip"><div class="fm-shot" style="max-width:437px"><img src="../../assets/images/field-manual/fm-mixed-tip-raw.webp" width="437" height="290" alt="Підказка сирого каналу землі й води: по 7,5 кожного типу, сира змішана енергія реагує сама з собою." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 437 290" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="85" y="119" width="186" height="53" rx="4"/><rect class="fm-co-box" x="85" y="119" width="186" height="53" rx="4"/><rect class="fm-co-halo" x="85" y="194" width="339" height="28" rx="4"/><rect class="fm-co-box" x="85" y="194" width="339" height="28" rx="4"/><g class="fm-co-badge"><circle cx="284" cy="146" r="11"/><text x="284" y="146" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="72" cy="208" r="11"/><text x="72" y="208" font-size="16">2</text></g></svg></div><figcaption><p>Сирий змішаний канал несе обидва типи, кожен на половину пропускної здатності, і реагує сам із собою.</p><ol class="fm-callouts" role="list"><li><span>Кожен тип отримує половину пропускної здатності</span></li><li><span>Два його типи реагують між собою</span></li></ol></figcaption></figure>
       <!-- /fig:mixed-raw-tip -->
-          <blockquote class="fm-memo"><p>Raw mixed energy can't go into components. Put a Filter on the conduit at the source.</p><cite>[MIXED] notice</cite></blockquote>
+          <blockquote class="fm-memo"><p>Сиру змішану енергію не можна вести в компоненти. Поставте Фільтр на канал біля джерела.</p><cite>Сповіщення [ЗМІШАНА]</cite></blockquote>
         </article>
 
         <article class="fm-entry" id="insulated-conduits" data-keywords="insulation filtered sheath safe protected">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#insulated-conduits">Insulated conduit</a></h3></div>
-          <p>A conduit leaving a <a href="#filter">Filter</a>, drawn with a slate-grey sheath underneath.</p>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#insulated-conduits">Ізольований канал</a></h3></div>
+          <p>Канал, що виходить із <a href="#filter">фільтра</a>; під ним видно графітово-сіру оболонку.</p>
           <ul>
-            <li>Takes no part in any <a href="interactions.html">interaction</a>, good or bad, and is immune to eruptions.</li>
-            <li>Carries half the usual capacity, because the insulation takes up room inside the conduit: 7.5 mana per day basic, 15 upgraded. Upgrading a filtered line gives you a normal conduit's 15 with the insulation intact.</li>
-            <li>Insulation carries on through Relays, Splitters and Batteries, but only if <em>every</em> line going into that component is insulated. A Transformer always ends it.</li>
-            <li>Its tooltip reads <code>Insulation along the conduit prevents interactions with other lines</code>.</li>
+            <li>Не бере участі в жодній <a href="interactions.html">взаємодії</a>, ні в корисній, ні в шкідливій, і не вразливий до вивержень.</li>
+            <li>Несе половину звичайної пропускної здатності, бо ізоляція займає місце всередині каналу: 7,5 мани на день у звичайного, 15 у посиленого. Посилена відфільтрована лінія дає 15, як звичайний канал, і зберігає ізоляцію.</li>
+            <li>Ізоляція проходить крізь ретранслятори, гілкувачі й акумулятори, але лише якщо <em>кожна</em> лінія, що входить у компонент, ізольована. Трансформатор завжди її обриває.</li>
+            <li>Його підказка: <code>Ізоляція вздовж каналу не дає йому взаємодіяти з іншими лініями</code>.</li>
           </ul>
         </article>
       </div>
-      <nav class="fm-pager" aria-label="Previous and next page">
-        <a class="prev" href="buildings.html"><span>← Previous</span>Sources &amp; Customers</a>
-        <a class="next" href="interactions.html"><span>Next →</span>Interactions</a>
+      <nav class="fm-pager" aria-label="Попередня й наступна сторінки">
+        <a class="prev" href="buildings.html"><span>← Назад</span>Джерела й клієнти</a>
+        <a class="next" href="interactions.html"><span>Далі →</span>Взаємодії</a>
       </nav>
     </main>
   </div>
 
   <footer class="site-footer">
-    <p>Field Manual written for <em>Arcana, Gas &amp; Waterworks Inc.</em> version 1.1.0 · <a href="../">agw-game.com</a></p>
-    <p>© 2026 Shawn Rider <em>"Games for people who play."</em></p>
+    <p>Польовий посібник написано для <em>ТОВ «Аркана, Газ і Водоканал»</em>, версія 1.1.0 · <a href="../">agw-game.com</a></p>
+    <p>© 2026 Shawn Rider <em>«Ігри для тих, хто грає».</em></p>
   </footer>
 
   <!-- Text for the scripts (../lang.js); tools/l10n_site.py translates it -->
   <template id="l10n-js">
-    <p data-k="fm.table">Table</p>
-    <p data-k="fm.table_scrolls">{table} (scrolls sideways)</p>
-    <p data-k="fm.scroll_hint">Scroll sideways for more columns</p>
-    <p data-k="fm.no_results">No entries found. Try another word.</p>
-    <p data-k="fm.no_results_announce">No entries found.</p>
-    <p data-k="fm.results.one">{n} result. Press the down arrow to browse it.</p>
-    <p data-k="fm.results.other">{n} results. Press the down arrow to browse them.</p>
+    <p data-k="fm.table">Таблиця</p>
+    <p data-k="fm.table_scrolls">{table} (прокручується вбік)</p>
+    <p data-k="fm.scroll_hint">Прокрутіть убік, щоб побачити інші стовпці</p>
+    <p data-k="fm.no_results">Нічого не знайдено. Спробуйте інше слово.</p>
+    <p data-k="fm.no_results_announce">Нічого не знайдено.</p>
+    <p data-k="fm.results.one">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
+    <p data-k="fm.results.other">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.few">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.many">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
   </template>
 
   <script src="../../lang.js"></script>

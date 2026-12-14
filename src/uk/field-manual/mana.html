@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Energy Types — AG&amp;W Field Manual</title>
-  <meta name="description" content="The five energy types in AG&amp;W Inc.: Arcana, Fire, Water, Earth and Gas. Where each comes from, who needs it, what it reacts with, and how to convert it.">
-  <meta property="og:title" content="Energy Types — AG&amp;W Field Manual">
-  <meta property="og:description" content="The five energy types in AG&amp;W Inc.: Arcana, Fire, Water, Earth and Gas. Where each comes from, who needs it, what it reacts with, and how to convert it.">
+  <title>Типи енергії — Польовий посібник AG&amp;W</title>
+  <meta name="description" content="П’ять типів енергії в AG&amp;W Inc.: аркана, вогонь, вода, земля і газ. Звідки береться кожен, кому він потрібен, з чим реагує і як його перетворити.">
+  <meta property="og:title" content="Типи енергії — Польовий посібник AG&amp;W">
+  <meta property="og:description" content="П’ять типів енергії в AG&amp;W Inc.: аркана, вогонь, вода, земля і газ. Звідки береться кожен, кому він потрібен, з чим реагує і як його перетворити.">
   <meta property="og:image" content="https://agw-game.com/assets/images/capsule-header.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://agw-game.com/uk/field-manual/mana.html">
@@ -26,181 +26,182 @@
   <!-- /l10n:head -->
 </head>
 <body class="fm">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="l10n-review-note" role="note">Український переклад сайту ще проходить вичитку.</p>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
   <div class="scanlines" aria-hidden="true"></div>
 
   <header class="fm-topbar">
     <a class="fm-home" href="../"><img src="../../assets/images/icon.png" alt="" width="28" height="28">AG&amp;W Inc.</a>
-    <a class="fm-topbar-title" href="./">Field Manual</a>
-    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Play on Steam]</a>
+    <a class="fm-topbar-title" href="./">Польовий посібник</a>
+    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Грати в Steam]</a>
     <!-- l10n:switch --><a class="lang-switch" href="../../field-manual/mana.html" hreflang="en" lang="en">English</a><!-- /l10n:switch -->
-    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Contents</button>
+    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Зміст</button>
   </header>
 
   <div class="fm-layout">
     <aside class="fm-sidebar" id="fm-sidebar">
       <div class="fm-search" role="search">
-        <label for="fm-search-input">Search the manual</label>
-        <input id="fm-search-input" type="search" placeholder="relay, upkeep, eruption…" autocomplete="off" spellcheck="false">
-        <ul class="fm-results" id="fm-search-results" aria-label="Search results" hidden></ul>
+        <label for="fm-search-input">Пошук у посібнику</label>
+        <input id="fm-search-input" type="search" placeholder="ретранслятор, утримання, виверження…" autocomplete="off" spellcheck="false">
+        <ul class="fm-results" id="fm-search-results" aria-label="Результати пошуку" hidden></ul>
         <p class="sr-only" id="fm-search-status" aria-live="polite"></p>
       </div>
-      <nav class="fm-nav" aria-label="Field Manual">
-        <p class="fm-nav-heading">Contents</p>
+      <nav class="fm-nav" aria-label="Польовий посібник">
+        <p class="fm-nav-heading">Зміст</p>
         <ol>
-          <li><a href="index.html">Overview</a></li>
-          <li><a href="how-to-play.html">How to Play</a></li>
-          <li><a href="mana.html" aria-current="page">Energy Types</a></li>
-          <li><a href="buildings.html">Sources &amp; Customers</a></li>
-          <li><a href="components.html">Components &amp; Conduits</a></li>
-          <li><a href="interactions.html">Interactions</a></li>
-          <li><a href="controls.html">Controls</a></li>
-          <li><a href="tips.html">Tips &amp; Troubleshooting</a></li>
+          <li><a href="index.html">Огляд</a></li>
+          <li><a href="how-to-play.html">Як грати</a></li>
+          <li><a href="mana.html" aria-current="page">Типи енергії</a></li>
+          <li><a href="buildings.html">Джерела й клієнти</a></li>
+          <li><a href="components.html">Компоненти й канали</a></li>
+          <li><a href="interactions.html">Взаємодії</a></li>
+          <li><a href="controls.html">Керування</a></li>
+          <li><a href="tips.html">Поради й розв’язання проблем</a></li>
         </ol>
       </nav>
     </aside>
 
     <main class="fm-content" id="main" tabindex="-1">
-      <p class="fm-crumb">Field Manual</p>
-      <h1>Energy Types</h1>
-      <p class="fm-lede">The realm runs on five kinds of magickal energy, measured in mana.</p>
+      <p class="fm-crumb">Польовий посібник</p>
+      <h1>Типи енергії</h1>
+      <p class="fm-lede">Королівство живе на п’яти видах магічної енергії, яку вимірюють у мані.</p>
 
-      <h2 id="how-types-differ">How the types differ</h2>
-      <p>All five types follow the same rules on the grid: the same conduit capacity (15 mana per day, or 30 upgraded), the same dissipation (0.2 mana per hex), the same costs. What makes each one different is:</p>
+      <h2 id="how-types-differ">Чим різняться типи</h2>
+      <p>У мережі всі п’ять типів підкоряються однаковим правилам: та сама пропускна здатність каналу (15 мани на день, або 30 у посиленого), ті самі втрати (0,2 мани на гекс), ті самі ціни. Відрізняє їх ось що:</p>
       <ul>
-        <li><strong>Who needs it</strong> and where it comes from on a given map.</li>
-        <li><strong>What it reacts with</strong> when conduits of two types share or neighbor a hex. See <a href="interactions.html">Interactions</a>.</li>
-        <li><strong>How it converts</strong> in a <a href="components.html#transformer">Transformer</a>. Some conversions are cheap, some are wasteful, and some aren't possible at all.</li>
+        <li><strong>Кому він потрібен</strong> і звідки береться на конкретній мапі.</li>
+        <li><strong>З чим він реагує</strong>, коли канали двох типів ділять гекс або проходять сусідніми гексами. Див. <a href="interactions.html">Взаємодії</a>.</li>
+        <li><strong>Як він перетворюється</strong> в <a href="components.html#transformer">трансформаторі</a>. Одні перетворення дешеві, інші марнотратні, а деякі взагалі неможливі.</li>
       </ul>
-      <p>Each type also has its own pulse animation along the conduit, which is how you tell them apart at a glance. See <a href="#pulses">Pulses and flow</a>.</p>
+      <p>Крім того, кожен тип має власну анімацію імпульсів уздовж каналу — так їх і розрізняють з першого погляду. Див. <a href="#pulses">Імпульси й потік</a>.</p>
 
-      <h2 id="types" data-keywords="energy types mana types five kinds magickal energy">The five types</h2>
-      <p>Every type is measured in the same unit, mana. Numbers in parentheses below are mana per day: what a source produces, or what a customer needs.</p>
+      <h2 id="types" data-keywords="energy types mana types five kinds magickal energy">П’ять типів</h2>
+      <p>Усі типи вимірюються в одній одиниці — мані. Числа в дужках нижче — це мана на день: скільки виробляє джерело або скільки потрібно клієнтові.</p>
       <div class="fm-entries">
         <article class="fm-entry" id="arcana" data-mana="arcana" data-keywords="purple violet ley">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#arcana"><span class="mana arcana">Arcana</span></a></h3><span class="badge neutral">Violet</span></div>
-          <p>Raw magic, drawn from ley lines. Arcana is in the most demand of any type, and it's the only one that can be transformed into every other type.</p>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#arcana"><span class="mana arcana">Аркана</span></a></h3><span class="badge neutral">Фіолетовий</span></div>
+          <p>Сира магія, яку черпають із лей-ліній. Аркана — найзатребуваніший тип і єдиний, який можна перетворити на будь-який інший.</p>
           <ul>
-            <li><strong>Sources:</strong> <a href="buildings.html#ley-line-nexus">Ley Line Nexus</a> (30).</li>
-            <li><strong>Needed by:</strong> <a href="buildings.html#wizard-academy">Wizard Academy</a> (10), <a href="buildings.html#market-town">Market Town</a> (5).</li>
-            <li><strong>Reacts with:</strong> <span class="mana fire">Fire</span> as <a href="interactions.html#enchanted-flames">Enchanted Flames</a>; <span class="mana water">Water</span> as <a href="interactions.html#purification">Purification</a>. No reaction with Earth or Gas.</li>
-            <li><strong>Transforms into:</strong> Fire, Water, Earth or Gas, all at 3 : 1.</li>
-            <li><strong>Made from:</strong> Water (2 : 1) or Gas (3 : 1).</li>
+            <li><strong>Джерела:</strong> <a href="buildings.html#ley-line-nexus">Вузол лей-ліній</a> (30).</li>
+            <li><strong>Потрібна:</strong> <a href="buildings.html#wizard-academy">Академія чарівників</a> (10), <a href="buildings.html#market-town">Ярмаркове містечко</a> (5).</li>
+            <li><strong>Реагує з:</strong> <span class="mana fire">вогнем</span> — <a href="interactions.html#enchanted-flames">Зачароване полум’я</a>; <span class="mana water">водою</span> — <a href="interactions.html#purification">Очищення</a>. Із землею та газом не реагує.</li>
+            <li><strong>Перетворюється на:</strong> вогонь, воду, землю або газ, усе — 3 : 1.</li>
+            <li><strong>Отримують із:</strong> води (2 : 1) або газу (3 : 1).</li>
           </ul>
         </article>
 
         <article class="fm-entry" id="fire" data-mana="fire" data-keywords="red orange flame">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#fire"><span class="mana fire">Fire</span></a></h3><span class="badge neutral">Red-orange</span></div>
-          <p>Heat for forges, academies and markets. Fire reacts with every other type, so it's the type most likely to cause trouble when routed carelessly.</p>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#fire"><span class="mana fire">Вогонь</span></a></h3><span class="badge neutral">Червоно-помаранчевий</span></div>
+          <p>Жар для кузень, академій і ринків. Вогонь реагує з усіма іншими типами, тож саме він найімовірніше наробить біди, якщо прокладати його необачно.</p>
           <ul>
-            <li><strong>Sources:</strong> <a href="buildings.html#fire-geyser">Fire Geyser</a> (30), <a href="buildings.html#dragon-lair">Dragon Lair</a> (30, when fed), <a href="buildings.html#caldera">Caldera</a> and <a href="buildings.html#flare-pit">Flare Pit</a> (15 each).</li>
-            <li><strong>Needed by:</strong> <a href="buildings.html#dwarven-forge">Dwarven Forge</a> (8), <a href="buildings.html#wizard-academy">Wizard Academy</a> (3), <a href="buildings.html#goblin-bazaar">Goblin Bazaar</a> (2).</li>
-            <li><strong>Reacts with:</strong> <span class="mana arcana">Arcana</span> as <a href="interactions.html#enchanted-flames">Enchanted Flames</a>; <span class="mana earth">Earth</span> as <a href="interactions.html#magma-vents">Magma Vents</a>; <span class="mana gas">Gas</span> as <a href="interactions.html#explosion-risk">Explosion Risk</a>; <span class="mana water">Water</span> as <a href="interactions.html#steam-clouds">Steam Clouds</a>.</li>
-            <li><strong>Transforms into:</strong> Gas (1.5 : 1) or Earth (3 : 1).</li>
-            <li><strong>Made from:</strong> Gas (1.5 : 1), Earth (3 : 1) or Arcana (3 : 1).</li>
+            <li><strong>Джерела:</strong> <a href="buildings.html#fire-geyser">Вогняний гейзер</a> (30), <a href="buildings.html#dragon-lair">Лігво дракона</a> (30, коли його живлять), <a href="buildings.html#caldera">Кальдера</a> і <a href="buildings.html#flare-pit">Факельна яма</a> (по 15).</li>
+            <li><strong>Потрібен:</strong> <a href="buildings.html#dwarven-forge">Гномська кузня</a> (8), <a href="buildings.html#wizard-academy">Академія чарівників</a> (3), <a href="buildings.html#goblin-bazaar">Гоблінський базар</a> (2).</li>
+            <li><strong>Реагує з:</strong> <span class="mana arcana">арканою</span> — <a href="interactions.html#enchanted-flames">Зачароване полум’я</a>; <span class="mana earth">землею</span> — <a href="interactions.html#magma-vents">Магмові жерла</a>; <span class="mana gas">газом</span> — <a href="interactions.html#explosion-risk">Ризик вибуху</a>; <span class="mana water">водою</span> — <a href="interactions.html#steam-clouds">Хмари пари</a>.</li>
+            <li><strong>Перетворюється на:</strong> газ (1,5 : 1) або землю (3 : 1).</li>
+            <li><strong>Отримують із:</strong> газу (1,5 : 1), землі (3 : 1) або аркани (3 : 1).</li>
           </ul>
         </article>
 
         <article class="fm-entry" id="water" data-mana="water" data-keywords="blue spring">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#water"><span class="mana water">Water</span></a></h3><span class="badge neutral">Blue</span></div>
-          <p>For farms, mushrooms, academies and thirsty dragons. Water is the hardest type to make if a map doesn't have it: Arcana is the only thing a Transformer can turn into Water.</p>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#water"><span class="mana water">Вода</span></a></h3><span class="badge neutral">Синій</span></div>
+          <p>Для ферм, грибів, академій і спраглих драконів. Воду найважче отримати, якщо на мапі її немає: трансформатор може зробити воду лише з аркани.</p>
           <ul>
-            <li><strong>Sources:</strong> <a href="buildings.html#underground-spring">Underground Spring</a> (30), <a href="buildings.html#mud-spring">Mud Spring</a> (15).</li>
-            <li><strong>Needed by:</strong> <a href="buildings.html#farming-village">Farming Village</a> (5), <a href="buildings.html#mushroom-colony">Mushroom Colony</a> (3), <a href="buildings.html#wizard-academy">Wizard Academy</a> (2), <a href="buildings.html#dragon-lair">Dragon Lair</a> (2).</li>
-            <li><strong>Reacts with:</strong> <span class="mana earth">Earth</span> as <a href="interactions.html#fertile-growth">Fertile Growth</a>; <span class="mana arcana">Arcana</span> as <a href="interactions.html#purification">Purification</a>; <span class="mana gas">Gas</span> as <a href="interactions.html#mineral-springs">Mineral Springs</a>; <span class="mana fire">Fire</span> as <a href="interactions.html#steam-clouds">Steam Clouds</a>.</li>
-            <li><strong>Transforms into:</strong> Arcana (2 : 1) or Earth (1.5 : 1).</li>
-            <li><strong>Made from:</strong> Arcana only (3 : 1).</li>
+            <li><strong>Джерела:</strong> <a href="buildings.html#underground-spring">Підземне джерело</a> (30), <a href="buildings.html#mud-spring">Грязьове джерело</a> (15).</li>
+            <li><strong>Потрібна:</strong> <a href="buildings.html#farming-village">Хліборобське село</a> (5), <a href="buildings.html#mushroom-colony">Грибна колонія</a> (3), <a href="buildings.html#wizard-academy">Академія чарівників</a> (2), <a href="buildings.html#dragon-lair">Лігво дракона</a> (2).</li>
+            <li><strong>Реагує з:</strong> <span class="mana earth">землею</span> — <a href="interactions.html#fertile-growth">Родючий ріст</a>; <span class="mana arcana">арканою</span> — <a href="interactions.html#purification">Очищення</a>; <span class="mana gas">газом</span> — <a href="interactions.html#mineral-springs">Мінеральні джерела</a>; <span class="mana fire">вогнем</span> — <a href="interactions.html#steam-clouds">Хмари пари</a>.</li>
+            <li><strong>Перетворюється на:</strong> аркану (2 : 1) або землю (1,5 : 1).</li>
+            <li><strong>Отримують із:</strong> лише аркани (3 : 1).</li>
           </ul>
         </article>
 
         <article class="fm-entry" id="earth" data-mana="earth" data-keywords="green brown vein">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#earth"><span class="mana earth">Earth</span></a></h3><span class="badge neutral">Green</span></div>
-          <p>Solid, slow, dependable. Earth is a small part of many recipes and the key ingredient in two of the best money-making interactions.</p>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#earth"><span class="mana earth">Земля</span></a></h3><span class="badge neutral">Зелений</span></div>
+          <p>Тверда, повільна, надійна. Земля — невелика частина багатьох рецептів і ключовий інгредієнт двох найприбутковіших взаємодій.</p>
           <ul>
-            <li><strong>Sources:</strong> <a href="buildings.html#earth-vein">Earth Vein</a> (30), <a href="buildings.html#caldera">Caldera</a> and <a href="buildings.html#mud-spring">Mud Spring</a> (15 each).</li>
-            <li><strong>Needed by:</strong> <a href="buildings.html#dwarven-forge">Dwarven Forge</a> (5), <a href="buildings.html#farming-village">Farming Village</a> (3), <a href="buildings.html#mushroom-colony">Mushroom Colony</a> (2).</li>
-            <li><strong>Reacts with:</strong> <span class="mana water">Water</span> as <a href="interactions.html#fertile-growth">Fertile Growth</a>; <span class="mana gas">Gas</span> as <a href="interactions.html#mineral-deposits">Mineral Deposits</a>; <span class="mana fire">Fire</span> as <a href="interactions.html#magma-vents">Magma Vents</a>. No reaction with Arcana.</li>
-            <li><strong>Transforms into:</strong> Gas (2 : 1) or Fire (3 : 1).</li>
-            <li><strong>Made from:</strong> Water (1.5 : 1), Fire (3 : 1) or Arcana (3 : 1).</li>
+            <li><strong>Джерела:</strong> <a href="buildings.html#earth-vein">Земляна жила</a> (30), <a href="buildings.html#caldera">Кальдера</a> і <a href="buildings.html#mud-spring">Грязьове джерело</a> (по 15).</li>
+            <li><strong>Потрібна:</strong> <a href="buildings.html#dwarven-forge">Гномська кузня</a> (5), <a href="buildings.html#farming-village">Хліборобське село</a> (3), <a href="buildings.html#mushroom-colony">Грибна колонія</a> (2).</li>
+            <li><strong>Реагує з:</strong> <span class="mana water">водою</span> — <a href="interactions.html#fertile-growth">Родючий ріст</a>; <span class="mana gas">газом</span> — <a href="interactions.html#mineral-deposits">Мінеральні родовища</a>; <span class="mana fire">вогнем</span> — <a href="interactions.html#magma-vents">Магмові жерла</a>. З арканою не реагує.</li>
+            <li><strong>Перетворюється на:</strong> газ (2 : 1) або вогонь (3 : 1).</li>
+            <li><strong>Отримують із:</strong> води (1,5 : 1), вогню (3 : 1) або аркани (3 : 1).</li>
           </ul>
         </article>
 
         <article class="fm-entry" id="gas" data-mana="gas" data-keywords="yellow pocket fumes">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#gas"><span class="mana gas">Gas</span></a></h3><span class="badge neutral">Yellow-green</span></div>
-          <p>Fuel for bazaar stalls and town lamps. Plenty of maps have no Gas Pocket at all, so gas often has to come from a hybrid or a Transformer.</p>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#gas"><span class="mana gas">Газ</span></a></h3><span class="badge neutral">Жовто-зелений</span></div>
+          <p>Паливо для базарних яток і міських ліхтарів. На багатьох мапах газової кишені немає зовсім, тож газ часто доводиться брати з гібрида або трансформатора.</p>
           <ul>
-            <li><strong>Sources:</strong> <a href="buildings.html#gas-pocket">Gas Pocket</a> (30), <a href="buildings.html#dwarven-forge">Dwarven Forge</a> and <a href="buildings.html#mushroom-colony">Mushroom Colony</a> (12 each, when fed), <a href="buildings.html#flare-pit">Flare Pit</a> (15).</li>
-            <li><strong>Needed by:</strong> <a href="buildings.html#goblin-bazaar">Goblin Bazaar</a> (4), <a href="buildings.html#market-town">Market Town</a> (3).</li>
-            <li><strong>Reacts with:</strong> <span class="mana earth">Earth</span> as <a href="interactions.html#mineral-deposits">Mineral Deposits</a>; <span class="mana water">Water</span> as <a href="interactions.html#mineral-springs">Mineral Springs</a>; <span class="mana fire">Fire</span> as <a href="interactions.html#explosion-risk">Explosion Risk</a>. No reaction with Arcana.</li>
-            <li><strong>Transforms into:</strong> Fire (1.5 : 1) or Arcana (3 : 1).</li>
-            <li><strong>Made from:</strong> Fire (1.5 : 1), Earth (2 : 1) or Arcana (3 : 1).</li>
+            <li><strong>Джерела:</strong> <a href="buildings.html#gas-pocket">Газова кишеня</a> (30), <a href="buildings.html#dwarven-forge">Гномська кузня</a> і <a href="buildings.html#mushroom-colony">Грибна колонія</a> (по 12, коли їх живлять), <a href="buildings.html#flare-pit">Факельна яма</a> (15).</li>
+            <li><strong>Потрібен:</strong> <a href="buildings.html#goblin-bazaar">Гоблінський базар</a> (4), <a href="buildings.html#market-town">Ярмаркове містечко</a> (3).</li>
+            <li><strong>Реагує з:</strong> <span class="mana earth">землею</span> — <a href="interactions.html#mineral-deposits">Мінеральні родовища</a>; <span class="mana water">водою</span> — <a href="interactions.html#mineral-springs">Мінеральні джерела</a>; <span class="mana fire">вогнем</span> — <a href="interactions.html#explosion-risk">Ризик вибуху</a>. З арканою не реагує.</li>
+            <li><strong>Перетворюється на:</strong> вогонь (1,5 : 1) або аркану (3 : 1).</li>
+            <li><strong>Отримують із:</strong> вогню (1,5 : 1), землі (2 : 1) або аркани (3 : 1).</li>
           </ul>
         </article>
       </div>
-      <p>Demand figures above are each building's standard needs. Individual operations sometimes change them, so always check the building's tooltip in-game.</p>
+      <p>Наведені вище потреби — стандартні для кожної будівлі. Окремі операції іноді їх змінюють, тож у грі завжди перевіряйте підказку будівлі.</p>
 
-      <h2 id="conversion-chart">Conversion chart</h2>
-      <p>How much input a <a href="components.html#transformer">Transformer</a> needs to make 1 mana of output. A dash means that conversion isn't possible, and any mana sent into it is lost.</p>
+      <h2 id="conversion-chart">Таблиця перетворень</h2>
+      <p>Скільки вхідної мани потрібно <a href="components.html#transformer">трансформатору</a>, щоб видати 1 одиницю мани на виході. Риска означає, що таке перетворення неможливе, і вся надіслана в нього мана втрачається.</p>
       <div class="fm-table-wrap">
         <table class="fm-table fm-matrix">
           <thead>
-            <tr><th>From ↓   To →</th><th><span class="mana arcana">Arcana</span></th><th><span class="mana fire">Fire</span></th><th><span class="mana water">Water</span></th><th><span class="mana earth">Earth</span></th><th><span class="mana gas">Gas</span></th></tr>
+            <tr><th>З ↓   На →</th><th><span class="mana arcana">Аркана</span></th><th><span class="mana fire">Вогонь</span></th><th><span class="mana water">Вода</span></th><th><span class="mana earth">Земля</span></th><th><span class="mana gas">Газ</span></th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row"><span class="mana arcana">Arcana</span></th><td class="self">&middot;</td><td>3</td><td>3</td><td>3</td><td>3</td></tr>
-            <tr><th scope="row"><span class="mana fire">Fire</span></th><td class="muted">&ndash;</td><td class="self">&middot;</td><td class="muted">&ndash;</td><td>3</td><td>1.5</td></tr>
-            <tr><th scope="row"><span class="mana water">Water</span></th><td>2</td><td class="muted">&ndash;</td><td class="self">&middot;</td><td>1.5</td><td class="muted">&ndash;</td></tr>
-            <tr><th scope="row"><span class="mana earth">Earth</span></th><td class="muted">&ndash;</td><td>3</td><td class="muted">&ndash;</td><td class="self">&middot;</td><td>2</td></tr>
-            <tr><th scope="row"><span class="mana gas">Gas</span></th><td>3</td><td>1.5</td><td class="muted">&ndash;</td><td class="muted">&ndash;</td><td class="self">&middot;</td></tr>
+            <tr><th scope="row"><span class="mana arcana">Аркана</span></th><td class="self">&middot;</td><td>3</td><td>3</td><td>3</td><td>3</td></tr>
+            <tr><th scope="row"><span class="mana fire">Вогонь</span></th><td class="muted">&ndash;</td><td class="self">&middot;</td><td class="muted">&ndash;</td><td>3</td><td>1,5</td></tr>
+            <tr><th scope="row"><span class="mana water">Вода</span></th><td>2</td><td class="muted">&ndash;</td><td class="self">&middot;</td><td>1,5</td><td class="muted">&ndash;</td></tr>
+            <tr><th scope="row"><span class="mana earth">Земля</span></th><td class="muted">&ndash;</td><td>3</td><td class="muted">&ndash;</td><td class="self">&middot;</td><td>2</td></tr>
+            <tr><th scope="row"><span class="mana gas">Газ</span></th><td>3</td><td>1,5</td><td class="muted">&ndash;</td><td class="muted">&ndash;</td><td class="self">&middot;</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Example: a full conduit of 15 mana of fire becomes 10 mana of gas, or 5 mana of earth.</p>
+      <p>Приклад: повний канал із 15 мани вогню дає 10 мани газу або 5 мани землі.</p>
 
-      <h2 id="pulses">Pulses and flow</h2>
-      <p>Mana travels as glowing pulses, and each type has its own look. The in-game Field Manual lists these figures, but they only describe the animation. They don't change how much mana is delivered.</p>
+      <h2 id="pulses">Імпульси й потік</h2>
+      <p>Мана рухається світними імпульсами, і кожен тип має свій вигляд. Польовий посібник у грі наводить ці числа, але вони описують лише анімацію. На те, скільки мани доставлено, вони не впливають.</p>
       <div class="fm-table-wrap">
         <table class="fm-table">
-          <thead><tr><th>Type</th><th class="n">Pulse rate</th><th class="n">Flow speed</th><th class="n">Pulse size</th><th>Pulse shape</th></tr></thead>
+          <thead><tr><th>Тип</th><th class="n">Частота імпульсів</th><th class="n">Швидкість потоку</th><th class="n">Розмір імпульсу</th><th>Форма імпульсу</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><span class="mana arcana">Arcana</span></th><td class="n">2.5/sec</td><td class="n">3.0 hex/sec</td><td class="n">5</td><td>shimmering orb</td></tr>
-            <tr><th scope="row"><span class="mana fire">Fire</span></th><td class="n">4.0/sec</td><td class="n">4.0 hex/sec</td><td class="n">4</td><td>flickering cluster</td></tr>
-            <tr><th scope="row"><span class="mana water">Water</span></th><td class="n">1.5/sec</td><td class="n">2.0 hex/sec</td><td class="n">6</td><td>stretched droplet</td></tr>
-            <tr><th scope="row"><span class="mana earth">Earth</span></th><td class="n">1.0/sec</td><td class="n">1.5 hex/sec</td><td class="n">7</td><td>square block</td></tr>
-            <tr><th scope="row"><span class="mana gas">Gas</span></th><td class="n">2.0/sec</td><td class="n">2.5 hex/sec</td><td class="n">5</td><td>scattered dots</td></tr>
+            <tr><th scope="row"><span class="mana arcana">Аркана</span></th><td class="n">2,5/с</td><td class="n">3,0 гекс/с</td><td class="n">5</td><td>мерехтлива куля</td></tr>
+            <tr><th scope="row"><span class="mana fire">Вогонь</span></th><td class="n">4,0/с</td><td class="n">4,0 гекс/с</td><td class="n">4</td><td>миготливе скупчення</td></tr>
+            <tr><th scope="row"><span class="mana water">Вода</span></th><td class="n">1,5/с</td><td class="n">2,0 гекс/с</td><td class="n">6</td><td>витягнута крапля</td></tr>
+            <tr><th scope="row"><span class="mana earth">Земля</span></th><td class="n">1,0/с</td><td class="n">1,5 гекс/с</td><td class="n">7</td><td>квадратний блок</td></tr>
+            <tr><th scope="row"><span class="mana gas">Газ</span></th><td class="n">2,0/с</td><td class="n">2,5 гекс/с</td><td class="n">5</td><td>розсипані цятки</td></tr>
           </tbody>
         </table>
       </div>
-      <p>A conduit running above 80% of its capacity pulses faster and glows brighter as a warning that it's nearly full.</p>
+      <p>Канал, завантажений понад 80% пропускної здатності, пульсує частіше й світиться яскравіше: це попередження, що він майже заповнений.</p>
 
-      <h2 id="colorblind">Colorblind mode</h2>
-      <p>Turn on <strong>Colorblind Mode</strong> in Settings for a palette that avoids red/green confusion:</p>
+      <h2 id="colorblind">Режим для дальтоніків</h2>
+      <p>Увімкніть у налаштуваннях <strong>режим для дальтоніків</strong> — палітру, у якій червоний і зелений не плутаються:</p>
       <ul>
-        <li><span class="mana arcana">Arcana</span> stays purple and <span class="mana water">Water</span> stays blue.</li>
-        <li>Fire becomes orange, Earth becomes <strong>brown</strong>, and Gas becomes bright yellow.</li>
-        <li>The Content ring on customers turns blue instead of green.</li>
+        <li><span class="mana arcana">Аркана</span> лишається фіолетовою, а <span class="mana water">вода</span> — синьою.</li>
+        <li>Вогонь стає помаранчевим, земля — <strong>коричневою</strong>, а газ — яскраво-жовтим.</li>
+        <li>Кільце задоволеного клієнта стає синім замість зеленого.</li>
       </ul>
-      <nav class="fm-pager" aria-label="Previous and next page">
-        <a class="prev" href="how-to-play.html"><span>← Previous</span>How to Play</a>
-        <a class="next" href="buildings.html"><span>Next →</span>Sources &amp; Customers</a>
+      <nav class="fm-pager" aria-label="Попередня й наступна сторінки">
+        <a class="prev" href="how-to-play.html"><span>← Назад</span>Як грати</a>
+        <a class="next" href="buildings.html"><span>Далі →</span>Джерела й клієнти</a>
       </nav>
     </main>
   </div>
 
   <footer class="site-footer">
-    <p>Field Manual written for <em>Arcana, Gas &amp; Waterworks Inc.</em> version 1.1.0 · <a href="../">agw-game.com</a></p>
-    <p>© 2026 Shawn Rider <em>"Games for people who play."</em></p>
+    <p>Польовий посібник написано для <em>ТОВ «Аркана, Газ і Водоканал»</em>, версія 1.1.0 · <a href="../">agw-game.com</a></p>
+    <p>© 2026 Shawn Rider <em>«Ігри для тих, хто грає».</em></p>
   </footer>
 
   <!-- Text for the scripts (../lang.js); tools/l10n_site.py translates it -->
   <template id="l10n-js">
-    <p data-k="fm.table">Table</p>
-    <p data-k="fm.table_scrolls">{table} (scrolls sideways)</p>
-    <p data-k="fm.scroll_hint">Scroll sideways for more columns</p>
-    <p data-k="fm.no_results">No entries found. Try another word.</p>
-    <p data-k="fm.no_results_announce">No entries found.</p>
-    <p data-k="fm.results.one">{n} result. Press the down arrow to browse it.</p>
-    <p data-k="fm.results.other">{n} results. Press the down arrow to browse them.</p>
+    <p data-k="fm.table">Таблиця</p>
+    <p data-k="fm.table_scrolls">{table} (прокручується вбік)</p>
+    <p data-k="fm.scroll_hint">Прокрутіть убік, щоб побачити інші стовпці</p>
+    <p data-k="fm.no_results">Нічого не знайдено. Спробуйте інше слово.</p>
+    <p data-k="fm.no_results_announce">Нічого не знайдено.</p>
+    <p data-k="fm.results.one">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
+    <p data-k="fm.results.other">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.few">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.many">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
   </template>
 
   <script src="../../lang.js"></script>

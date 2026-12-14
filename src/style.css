@@ -1625,3 +1625,20 @@ html:lang(uk) {
 /* The link's Cyrillic falls back to a system font on English pages (the
    Terminus file only loads on Ukrainian pages); keep it in scale. */
 .lang-switch:lang(uk) { font-size: 1rem; }
+
+/* Text only the translated pages show (data-l10n-only + hidden in English). */
+.hero-video-lang {
+  margin: -0.75rem 0 1.25rem;
+  font-size: 0.95rem;
+  color: var(--text-dim, #b8a888);
+}
+/* "@page.review_note" in l10n/<lang>.json: the draft-under-review line. */
+.l10n-review-note {
+  margin: 0;
+  padding: 0.4rem 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+  background: rgba(212, 160, 23, 0.12);
+  border-bottom: 1px solid rgba(212, 160, 23, 0.35);
+  color: #e8d9a8;
+}

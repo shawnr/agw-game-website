@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tips &amp; Troubleshooting — AG&amp;W Field Manual</title>
-  <meta name="description" content="Fixes for common AG&amp;W Inc. problems: customers arriving short, eruptions, money trouble, resetting win timers, and more.">
-  <meta property="og:title" content="Tips &amp; Troubleshooting — AG&amp;W Field Manual">
-  <meta property="og:description" content="Fixes for common AG&amp;W Inc. problems: customers arriving short, eruptions, money trouble, resetting win timers, and more.">
+  <title>Поради й усунення проблем — Польовий посібник AG&amp;W</title>
+  <meta name="description" content="Як розв’язати поширені проблеми в AG&amp;W Inc.: клієнтам бракує енергії, виверження, нестача грошей, скидання лічильника перемоги та інше.">
+  <meta property="og:title" content="Поради й усунення проблем — Польовий посібник AG&amp;W">
+  <meta property="og:description" content="Як розв’язати поширені проблеми в AG&amp;W Inc.: клієнтам бракує енергії, виверження, нестача грошей, скидання лічильника перемоги та інше.">
   <meta property="og:image" content="https://agw-game.com/assets/images/capsule-header.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://agw-game.com/uk/field-manual/tips.html">
@@ -26,158 +26,159 @@
   <!-- /l10n:head -->
 </head>
 <body class="fm">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="l10n-review-note" role="note">Український переклад сайту ще проходить вичитку.</p>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
   <div class="scanlines" aria-hidden="true"></div>
 
   <header class="fm-topbar">
     <a class="fm-home" href="../"><img src="../../assets/images/icon.png" alt="" width="28" height="28">AG&amp;W Inc.</a>
-    <a class="fm-topbar-title" href="./">Field Manual</a>
-    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Play on Steam]</a>
+    <a class="fm-topbar-title" href="./">Польовий посібник</a>
+    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Грати в Steam]</a>
     <!-- l10n:switch --><a class="lang-switch" href="../../field-manual/tips.html" hreflang="en" lang="en">English</a><!-- /l10n:switch -->
-    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Contents</button>
+    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Зміст</button>
   </header>
 
   <div class="fm-layout">
     <aside class="fm-sidebar" id="fm-sidebar">
       <div class="fm-search" role="search">
-        <label for="fm-search-input">Search the manual</label>
-        <input id="fm-search-input" type="search" placeholder="relay, upkeep, eruption…" autocomplete="off" spellcheck="false">
-        <ul class="fm-results" id="fm-search-results" aria-label="Search results" hidden></ul>
+        <label for="fm-search-input">Пошук у посібнику</label>
+        <input id="fm-search-input" type="search" placeholder="ретранслятор, утримання, виверження…" autocomplete="off" spellcheck="false">
+        <ul class="fm-results" id="fm-search-results" aria-label="Результати пошуку" hidden></ul>
         <p class="sr-only" id="fm-search-status" aria-live="polite"></p>
       </div>
-      <nav class="fm-nav" aria-label="Field Manual">
-        <p class="fm-nav-heading">Contents</p>
+      <nav class="fm-nav" aria-label="Польовий посібник">
+        <p class="fm-nav-heading">Зміст</p>
         <ol>
-          <li><a href="index.html">Overview</a></li>
-          <li><a href="how-to-play.html">How to Play</a></li>
-          <li><a href="mana.html">Energy Types</a></li>
-          <li><a href="buildings.html">Sources &amp; Customers</a></li>
-          <li><a href="components.html">Components &amp; Conduits</a></li>
-          <li><a href="interactions.html">Interactions</a></li>
-          <li><a href="controls.html">Controls</a></li>
-          <li><a href="tips.html" aria-current="page">Tips &amp; Troubleshooting</a></li>
+          <li><a href="index.html">Огляд</a></li>
+          <li><a href="how-to-play.html">Як грати</a></li>
+          <li><a href="mana.html">Типи енергії</a></li>
+          <li><a href="buildings.html">Джерела й клієнти</a></li>
+          <li><a href="components.html">Компоненти й канали</a></li>
+          <li><a href="interactions.html">Взаємодії</a></li>
+          <li><a href="controls.html">Керування</a></li>
+          <li><a href="tips.html" aria-current="page">Поради й розв’язання проблем</a></li>
         </ol>
       </nav>
     </aside>
 
     <main class="fm-content" id="main" tabindex="-1">
-      <p class="fm-crumb">Field Manual</p>
-      <h1>Tips &amp; Troubleshooting</h1>
-      <p class="fm-lede">Something's not working and the customers are getting loud. Find your symptom below. In the campaign, the game also watches for these problems: if one lasts a few days you'll get an <code>[ADVISORY]</code> hint, and if it drags on, a fuller explanation. You can turn hints off in Settings with Field Hints; see <a href="how-to-play.html#hints">Field hints</a>.</p>
+      <p class="fm-crumb">Польовий посібник</p>
+      <h1>Поради й розв’язання проблем</h1>
+      <p class="fm-lede">Щось не працює, а клієнти дедалі гучніше обурюються. Знайдіть свій симптом нижче. У кампанії гра теж стежить за цими проблемами: якщо якась триває кілька днів, ви отримаєте підказку <code>[ПОРАДА]</code>, а якщо затягується — докладніше пояснення. Підказки можна вимкнути в Налаштуваннях (ПОЛЬОВІ ПІДКАЗКИ); див. <a href="how-to-play.html#hints">Польові підказки</a>.</p>
 
-      <h2 id="supply-problems">Supply problems</h2>
+      <h2 id="supply-problems">Проблеми з подачею</h2>
 
-      <h3 id="arriving-short" data-keywords="short missing not enough deficit dissipation surplus">A customer is connected but arriving just short</h3>
-      <p>That's distance. Every conduit loses 0.2 mana per hex, so 15 mana sent down a 10-hex line arrives as 13. Send surplus rather than exact amounts, shorten the route, or put a <a href="components.html#relay-station">Relay Station</a> on it: a leg ending at a relay loses nothing.</p>
-      <blockquote class="fm-memo"><p>Conduits lose 0.2 per hex. Branches need surplus, not exact amounts.</p><cite>[ADVISORY] hint</cite></blockquote>
+      <h3 id="arriving-short" data-keywords="short missing not enough deficit dissipation surplus">Клієнта під’єднано, але до нього доходить трохи менше, ніж треба</h3>
+      <p>Це відстань. Кожен канал втрачає 0,2 мани на гекс, тож 15 мани, надіслані лінією завдовжки 10 гексів, доходять як 13. Надсилайте із запасом, а не точну кількість, скоротіть маршрут або поставте на ньому <a href="components.html#relay-station">Ретрансляційну станцію</a>: ділянка, що закінчується на ретрансляторі, нічого не втрачає.</p>
+      <blockquote class="fm-memo"><p>Канали втрачають 0,2 на гекс — відгалуженням потрібен запас, а не точна кількість.</p><cite>Підказка [ПОРАДА]</cite></blockquote>
 
-      <h3 id="source-only-15" data-keywords="30 15 half single conduit wasted">My source makes 30 mana but only 15 is going anywhere</h3>
-      <p>A basic conduit carries 15 mana. A source with one conduit wastes the other half. Give it a second conduit, or <a href="components.html#upgraded-conduits">upgrade</a> the one it has to carry 30.</p>
+      <h3 id="source-only-15" data-keywords="30 15 half single conduit wasted">Моє джерело дає 30 мани, але кудись іде лише 15</h3>
+      <p>Звичайний канал несе 15 мани. Джерело з одним каналом марнує другу половину. Дайте йому другий канал або <a href="components.html#upgraded-conduits">посильте</a> наявний, щоб він ніс 30.</p>
 
-      <h3 id="third-conduit" data-keywords="source limit two conduits fan out">I can't draw a third conduit from a source</h3>
-      <p>Sources feed at most two conduits. Run one of them to a <a href="components.html#splitter">Splitter</a> and branch from there.</p>
+      <h3 id="third-conduit" data-keywords="source limit two conduits fan out">Не вдається провести третій канал від джерела</h3>
+      <p>Джерело живить щонайбільше два канали. Проведіть один із них до <a href="components.html#splitter">Гілкувача</a> й розгалужуйте звідти.</p>
 
-      <h3 id="uneven-split" data-keywords="split even 50/50 big customer">The big customer is short but the small one has extra</h3>
-      <p>Splits are always even, whatever each building needs. A Splitter sends half each way even if one side needs 10 mana and the other needs 3. Give big consumers their own conduit, or rearrange branches so the shares line up with demand.</p>
+      <h3 id="uneven-split" data-keywords="split even 50/50 big customer">Великому клієнтові бракує, а в малого надлишок</h3>
+      <p>Розподіл завжди рівний, хоч би скільки потребувала кожна будівля. Гілкувач надсилає по половині в кожен бік, навіть якщо одній стороні треба 10 мани, а іншій 3. Дайте великим споживачам окремий канал або переставте відгалуження так, щоб частки відповідали потребам.</p>
 
-      <h3 id="no-source" data-keywords="nothing produces missing type transformer hybrid">Nothing on the map produces the type I need</h3>
-      <p>Make it. A <a href="components.html#transformer">Transformer</a> converts one type into another (see the <a href="mana.html#conversion-chart">conversion chart</a>), and <a href="buildings.html#hybrids">hybrids</a> produce gas or fire when they're fed.</p>
+      <h3 id="no-source" data-keywords="nothing produces missing type transformer hybrid">На мапі ніщо не виробляє потрібний тип</h3>
+      <p>Зробіть його. <a href="components.html#transformer">Трансформатор</a> перетворює один тип на інший (див. <a href="mana.html#conversion-chart">таблицю перетворень</a>), а <a href="buildings.html#hybrids">гібриди</a> виробляють газ або вогонь, коли їх живлять.</p>
 
-      <h3 id="hybrid-stopped" data-keywords="hybrid not producing forge mushroom dragon">A hybrid stopped producing</h3>
-      <p>Hybrids only produce while <em>all</em> of their own needs are met. Hover over it to see which input is short. A <a href="components.html#battery">Battery</a> downstream can cover a hybrid's occasional hiccups.</p>
+      <h3 id="hybrid-stopped" data-keywords="hybrid not producing forge mushroom dragon">Гібрид перестав виробляти</h3>
+      <p>Гібриди виробляють, лише поки задоволено <em>всі</em> їхні власні потреби. Наведіть на гібрид курсор, щоб побачити, якого входу бракує. <a href="components.html#battery">Акумулятор</a> далі по лінії може покрити його випадкові збої.</p>
 
-      <h3 id="cant-connect" data-keywords="doesn't use energy type refused grid.type mixed merged both">The game won't let me connect a conduit to a customer</h3>
-      <p>Every conduit must end at a customer that uses what it carries. Dispatch tells you which rule you hit:</p>
+      <h3 id="cant-connect" data-keywords="doesn't use energy type refused grid.type mixed merged both">Гра не дає під’єднати канал до клієнта</h3>
+      <p>Кожен канал має закінчуватися в клієнта, який використовує те, що канал несе. Диспетчерська підкаже, яке правило порушено:</p>
       <ul>
-        <li><code>[GRID.TYPE] … doesn't use … energy.</code> The customer doesn't need that type at all.</li>
-        <li><code>[MIXED] … doesn't use both …</code> A raw line from a mixed source needs a customer that uses both of its types. Filter it at the source instead.</li>
-        <li><code>[MERGED] … doesn't use both …</code> The same rule for a conduit leaving a merging Splitter.</li>
+        <li><code>[МЕРЕЖА.ТИП] … не використовує енергію типу «…».</code> Клієнтові цей тип узагалі не потрібен.</li>
+        <li><code>[ЗМІШАНА] … не використовує водночас …</code> Сирій лінії від змішаного джерела потрібен клієнт, який використовує обидва її типи. Натомість відфільтруйте її біля джерела.</li>
+        <li><code>[ОБ’ЄДНАННЯ] … не використовує водночас …</code> Те саме правило для каналу, що виходить з об’єднувального Гілкувача.</li>
       </ul>
 
-      <h3 id="destination-doesnt-use" data-keywords="destination doesn't use tooltip nothing delivered transformer cycled">A conduit's tooltip says "Destination doesn't use …"</h3>
-      <p>The conduit is delivering nothing. This happens when you change what flows into an existing line, usually by cycling a <a href="components.html#transformer">Transformer</a> or <a href="components.html#filter">Filter</a> upstream, and the customer at the end doesn't use the new type. Cycle back, or tear the line down and reroute.</p>
+      <h3 id="destination-doesnt-use" data-keywords="destination doesn't use tooltip nothing delivered transformer cycled">Підказка каналу пише «Отримувач не використовує: …»</h3>
+      <p>Канал нічого не доставляє. Так буває, коли ви змінюєте те, що надходить в наявну лінію, — зазвичай перемиканням <a href="components.html#transformer">Трансформатора</a> чи <a href="components.html#filter">Фільтра</a> вище по лінії, — а клієнт на кінці не використовує новий тип. Перемкніть назад або демонтуйте лінію й прокладіть заново.</p>
 
-      <h3 id="mixed-into-component" data-keywords="raw mixed component filter refused">"Raw mixed energy can't go into components"</h3>
-      <p>Lines straight out of a mixed source carry two types and can't feed a Relay, Splitter, Transformer or Battery. Put a <a href="components.html#filter">Filter</a> on the hex next to the source to send out a single type, then route that wherever you like.</p>
+      <h3 id="mixed-into-component" data-keywords="raw mixed component filter refused">«Сиру змішану енергію не можна вести в компоненти»</h3>
+      <p>Лінії просто зі змішаного джерела несуть два типи й не можуть живити Ретранслятор, Гілкувач, Трансформатор чи Акумулятор. Поставте <a href="components.html#filter">Фільтр</a> на гекс поруч із джерелом, щоб він випускав один тип, і ведіть його куди завгодно.</p>
 
-      <h3 id="transformer-nothing" data-keywords="transformer no output lost conversion path">My Transformer isn't putting anything out</h3>
-      <p>Not every type converts to every other. If you see <code>[TRANSFORMER] No conversion path</code>, the output you picked can't be made from that input and everything sent in is lost. <kbd>Shift</kbd>+Click it to cycle to a type that works.</p>
+      <h3 id="transformer-nothing" data-keywords="transformer no output lost conversion path">Мій Трансформатор нічого не видає</h3>
+      <p>Не кожен тип перетворюється на будь-який інший. Якщо бачите <code>[ТРАНСФОРМАТОР] Немає шляху перетворення</code>, вибраний вихід не можна отримати з цього входу, і все, що надходить, втрачається. <kbd>Shift</kbd>+клік по ньому перемикає на тип, що працює.</p>
 
-      <h3 id="transformer-skipped" data-keywords="transformer filter skipped can't switch splitter downstream">My Transformer skipped a type, or "can't switch"</h3>
-      <p>Cycling a Transformer or Filter skips any type that would meet a <em>different</em> type at a Splitter further down the line, because that would quietly turn the Splitter into a merge. The notice names the type and what the Splitter is already carrying. See <a href="components.html#merged-conduits">merged conduits</a>.</p>
+      <h3 id="transformer-skipped" data-keywords="transformer filter skipped can't switch splitter downstream">Мій Трансформатор пропустив тип або пише «не можна перемкнути»</h3>
+      <p>Коли ви перемикаєте Трансформатор чи Фільтр, пропускається будь-який тип, який зустрівся б з <em>іншим</em> типом на Гілкувачі далі по лінії, бо це непомітно перетворило б Гілкувач на об’єднувальний. Повідомлення називає цей тип і те, що Гілкувач уже несе. Див. <a href="components.html#merged-conduits">об’єднані канали</a>.</p>
 
-      <h3 id="cant-merge" data-keywords="splitter merge two types refused upgraded credit">My Splitter won't take a second type</h3>
+      <h3 id="cant-merge" data-keywords="splitter merge two types refused upgraded credit">Мій Гілкувач не приймає другий тип</h3>
       <ul>
-        <li><code>Conduit upgrades aren't available in this operation.</code> A merged conduit is always upgraded, so merging only works once upgrades are unlocked.</li>
-        <li><code>Two energy types only merge into an upgraded conduit.</code> Upgrading the Splitter's output would take you past your credit limit.</li>
-        <li><code>A Splitter that splits can't also merge two types.</code> Remove one of its two outputs first.</li>
-        <li><code>… doesn't use both …</code> The Splitter's output already runs to a customer that doesn't need both types.</li>
+        <li><code>Посилення каналів у цій операції недоступне.</code> Об’єднаний канал завжди посилений, тож об’єднання працює лише тоді, коли посилення вже відкрито.</li>
+        <li><code>Два типи енергії об’єднуються лише в посилений канал.</code> Посилення виходу Гілкувача вивело б вас за кредитний ліміт.</li>
+        <li><code>Гілкувач, який розгалужує, не може ще й об’єднувати два типи.</code> Спершу приберіть один із двох його виходів.</li>
+        <li><code>… не використовує водночас …</code> Вихід Гілкувача вже веде до клієнта, якому не потрібні обидва типи.</li>
       </ul>
 
-      <h3 id="battery-not-helping" data-keywords="battery not working empty charge usual input">My Battery isn't helping</h3>
+      <h3 id="battery-not-helping" data-keywords="battery not working empty charge usual input">Мій Акумулятор не допомагає</h3>
       <ul>
-        <li><strong>The supply is steady.</strong> A Battery only pays out when its input drops below its usual level, or stops. On a steady line it just banks charge.</li>
-        <li><strong>It's empty.</strong> A new Battery starts at zero and banks 30% of what passes through each day. Give it time to charge before you need it.</li>
-        <li><strong>The drop is permanent.</strong> A Battery covers a lasting drop for a few days, then treats the lower input as normal. Fix the supply itself.</li>
+        <li><strong>Подача стабільна.</strong> Акумулятор віддає заряд, лише коли його вхід падає нижче звичного рівня або зникає. На стабільній лінії він просто накопичує заряд.</li>
+        <li><strong>Він порожній.</strong> Новий Акумулятор починає з нуля й щодня відкладає 30% того, що крізь нього проходить. Дайте йому зарядитися, перш ніж він знадобиться.</li>
+        <li><strong>Спад постійний.</strong> Акумулятор покриває тривалий спад кілька днів, а потім вважає нижчий вхід нормою. Виправте саму подачу.</li>
       </ul>
-      <p>Hover over the Battery to see its charge, its usual input, and whether it's banking or covering.</p>
+      <p>Наведіть курсор на Акумулятор, щоб побачити його заряд, звичний вхід і те, накопичує він заряд чи покриває спад.</p>
 
-      <h2 id="money-problems">Money problems</h2>
+      <h2 id="money-problems">Грошові проблеми</h2>
 
-      <h3 id="losing-money" data-keywords="budget broke debt money income negative">I'm losing money every day</h3>
+      <h3 id="losing-money" data-keywords="budget broke debt money income negative">Я щодня втрачаю гроші</h3>
       <ul>
-        <li><strong>Angry and Furious customers pay nothing</strong>, and each Furious one costs 50gc per day on top. Fix them first.</li>
-        <li><strong>Upkeep adds up.</strong> Every component charges daily. Remove ones you no longer need; you'll get the full price back.</li>
-        <li><strong>Partial supply means partial pay.</strong> A customer at half supply pays half.</li>
-      </ul>
-
-      <h3 id="debt" data-keywords="debt limit audit fail credit">How far into debt can I go?</h3>
-      <p>Down to the credit limit shown in the briefing. You can keep building on credit until then, but if your balance reaches the limit the operation ends on the spot. Don't spend right up to it: upkeep and penalties can push you over without you building anything.</p>
-
-      <h3 id="fog-penalty" data-keywords="steam clouds fog revenue less pay penalty fire water">A customer is Content but pays less than it should</h3>
-      <p>Hover over it and look for <code>Interaction: -20% revenue (Steam Clouds)</code>. A fire line and a water line share or neighbor a hex somewhere upstream, and every customer fed through that fog pays 10 to 20% less. Separate the two lines, or <a href="components.html#filter">filter</a> one of them. See <a href="interactions.html#steam-clouds">Steam Clouds</a>.</p>
-
-      <h2 id="winning-problems">Winning problems</h2>
-
-      <h3 id="streak-resets" data-keywords="win timer progress streak reset content days">The win timer keeps resetting</h3>
-      <p>The streak needs <em>every</em> customer fully supplied <em>and</em> Content on the same days. One Annoyed customer, or one that's a fraction short, sets it back to zero. Common culprits:</p>
-      <ul>
-        <li>A new customer just came online and isn't connected yet. Customers keep arriving every 5 days until they've all appeared.</li>
-        <li>An <a href="interactions.html#eruptions">eruption</a> knocked a line down for a day.</li>
-        <li>A customer is Content but receiving slightly less than its need. Hover over it and look for <code>!!</code> next to a type.</li>
+        <li><strong>Сердиті й розлючені клієнти не платять нічого</strong>, а кожен розлючений ще й коштує 50 ЗК на день. Займіться ними насамперед.</li>
+        <li><strong>Утримання накопичується.</strong> Кожен компонент щодня коштує грошей. Прибирайте непотрібні — вам повернуть повну ціну.</li>
+        <li><strong>Часткова подача — часткова оплата.</strong> Клієнт, який отримує половину потрібного, платить половину.</li>
       </ul>
 
-      <h3 id="cant-finish" data-keywords="all connected not winning waiting customers reveal">Everyone's happy but the operation won't end</h3>
-      <p>More customers may still be on their way; you can't win until they've all appeared and been supplied. Check the goal at the top of the screen, too. Some operations need a streak of several days, and some later ones add extra conditions listed in the briefing.</p>
+      <h3 id="debt" data-keywords="debt limit audit fail credit">Наскільки глибоко можна піти в борг?</h3>
+      <p>До кредитного ліміту, вказаного в інструктажі. Будувати в кредит можна аж до нього, але щойно баланс досягне ліміту, операцію буде негайно завершено. Не витрачайте все впритул: утримання й штрафи можуть перевищити ліміт, навіть якщо ви нічого не будуєте.</p>
 
-      <h3 id="eruptions-help" data-keywords="eruption explosion hazard losing mana fire gas">My lines keep erupting</h3>
+      <h3 id="fog-penalty" data-keywords="steam clouds fog revenue less pay penalty fire water">Клієнт задоволений, але платить менше, ніж мав би</h3>
+      <p>Наведіть на нього курсор і пошукайте <code>Взаємодія: -20% доходу (Хмари пари)</code>. Десь вище по лінії вогняна й водяна лінії ділять гекс або йдуть поруч, і кожен клієнт, якого живлять крізь цей туман, платить на 10–20% менше. Розведіть ці дві лінії або <a href="components.html#filter">відфільтруйте</a> одну з них. Див. <a href="interactions.html#steam-clouds">Хмари пари</a>.</p>
+
+      <h2 id="winning-problems">Проблеми з перемогою</h2>
+
+      <h3 id="streak-resets" data-keywords="win timer progress streak reset content days">Лічильник перемоги постійно скидається</h3>
+      <p>Для серії потрібно, щоб <em>кожен</em> клієнт отримував усе сповна <em>і</em> був задоволений в ті самі дні. Один роздратований клієнт або клієнт, якому бракує дрібки, обнуляє її. Типові причини:</p>
       <ul>
-        <li>Keep fire and gas at least two hexes apart, and earth and fire too if the eruptions bother you more than the Forge bonus helps.</li>
-        <li>Never run a raw Flare Pit line or a merged fire + gas line any distance; every hex is a separate roll.</li>
-        <li><a href="components.html#filter">Filter</a> one side so it's insulated, or <a href="components.html#upgraded-conduits">upgrade</a> the exposed lines to halve the loss.</li>
-        <li>Check where lines arrive at a building. Two conduits that run side by side into the same building react on the way in; bring them in from different directions.</li>
-        <li>Put a <a href="components.html#battery">Battery</a> on lines that must never dip. It covers an eruption from its charge.</li>
+        <li>Новий клієнт щойно з’явився й ще не під’єднаний. Клієнти з’являються кожні 5 днів, доки не з’являться всі.</li>
+        <li><a href="interactions.html#eruptions">Виверження</a> на день вибило лінію з ладу.</li>
+        <li>Клієнт задоволений, але отримує трохи менше, ніж потребує. Наведіть на нього курсор і пошукайте <code>!!</code> біля якогось типу.</li>
       </ul>
 
-      <h2 id="strategy">General strategy</h2>
+      <h3 id="cant-finish" data-keywords="all connected not winning waiting customers reveal">Усі задоволені, але операція не закінчується</h3>
+      <p>Можливо, ще не всі клієнти з’явилися: перемогти можна лише тоді, коли всі вони з’являться й отримають енергію. Також перевірте мету вгорі екрана. Деякі операції вимагають серії з кількох днів, а деякі пізніші додають умови, перелічені в інструктажі.</p>
+
+      <h3 id="eruptions-help" data-keywords="eruption explosion hazard losing mana fire gas">Мої лінії постійно вивергаються</h3>
       <ul>
-        <li><strong>Pause to plan.</strong> You can build while paused. Lay out a whole network before the clock starts.</li>
-        <li><strong>Hover over everything.</strong> Tooltips show exactly what each conduit is delivering, what it's losing to distance, and what each customer is short.</li>
-        <li><strong>Fix frustration early.</strong> Frustration falls only 3 per day once a customer is fully supplied. A Furious customer takes weeks to calm down.</li>
-        <li><strong>Save for latecomers.</strong> Customers keep appearing every 5 days. Keep budget in reserve and leave room in your routes.</li>
-        <li><strong>Mind the touchy ones.</strong> Wizard Academies and Dragon Lairs sour fast. Feed them first and with surplus.</li>
-        <li><strong>Put good interactions to work.</strong> Earth + water near a Farming Village, or a few separate earth + gas crossings, are free money. Passive income pays once per separate crossing, so several short crossings beat one long one.</li>
-        <li><strong>Merge where space is tight.</strong> A <a href="components.html#merged-conduits">merged conduit</a> carries two types to one customer on a single trunk. Pick a pair that doesn't react badly.</li>
-        <li><strong>Tear up and redo.</strong> Everything you build refunds in full. Experiment freely.</li>
+        <li>Тримайте вогонь і газ щонайменше за два гекси один від одного, а також землю й вогонь, якщо виверження шкодять вам більше, ніж допомагає бонус кузні.</li>
+        <li>Ніколи не тягніть сиру лінію від Факельної ями чи об’єднану лінію вогню + газу на будь-яку відстань: кожен гекс — окремий шанс виверження.</li>
+        <li><a href="components.html#filter">Відфільтруйте</a> одну зі сторін, щоб вона була ізольована, або <a href="components.html#upgraded-conduits">посильте</a> відкриті лінії, щоб удвічі зменшити втрати.</li>
+        <li>Перевірте, де лінії підходять до будівлі. Два канали, що йдуть поруч до однієї будівлі, реагують на підході; заводьте їх із різних боків.</li>
+        <li>Ставте <a href="components.html#battery">Акумулятор</a> на лінії, які ніколи не мають просідати. Він покриває виверження зі свого заряду.</li>
       </ul>
 
-      <h2 id="saves">Saves and bug reports</h2>
+      <h2 id="strategy">Загальна стратегія</h2>
+      <ul>
+        <li><strong>Плануйте на паузі.</strong> Будувати можна й на паузі. Прокладіть усю мережу, перш ніж запустити годинник.</li>
+        <li><strong>Наводьте курсор на все.</strong> Підказки показують, скільки саме доставляє кожен канал, скільки він втрачає через відстань і чого бракує кожному клієнтові.</li>
+        <li><strong>Розв’язуйте невдоволення рано.</strong> Коли клієнт отримує все сповна, його невдоволення спадає лише на 3 на день. Розлюченого клієнта доводиться заспокоювати тижнями.</li>
+        <li><strong>Залишайте запас для запізнілих.</strong> Нові клієнти з’являються кожні 5 днів. Тримайте резерв у бюджеті й залишайте місце в маршрутах.</li>
+        <li><strong>Стежте за вибагливими.</strong> Академії чарівників і лігва драконів швидко втрачають терпець. Живіть їх першими й із запасом.</li>
+        <li><strong>Змусьте корисні взаємодії працювати.</strong> Земля + вода біля Хліборобського села або кілька окремих перетинів землі й газу — це дармові гроші. Пасивний дохід платиться раз за кожен окремий перетин, тож кілька коротких перетинів вигідніші за один довгий.</li>
+        <li><strong>Об’єднуйте там, де тісно.</strong> <a href="components.html#merged-conduits">Об’єднаний канал</a> несе два типи до одного клієнта однією магістраллю. Обирайте пару без шкідливої реакції.</li>
+        <li><strong>Зносьте й переробляйте.</strong> За все збудоване повертають повну вартість. Експериментуйте сміливо.</li>
+      </ul>
 
-      <h3 id="save-folder" data-keywords="save folder location career files where">Where are my saves?</h3>
-      <p>Careers are saved in the game's save folder. In-progress operations go in a <code>saves</code> folder inside it.</p>
+      <h2 id="saves">Збереження та звіти про помилки</h2>
+
+      <h3 id="save-folder" data-keywords="save folder location career files where">Де мої збереження?</h3>
+      <p>Кар’єри зберігаються в теці збережень гри. Незавершені операції лежать у теці <code>saves</code> усередині неї.</p>
       <div class="fm-table-wrap">
         <table class="fm-table">
-          <thead><tr><th>System</th><th>Save folder</th></tr></thead>
+          <thead><tr><th>Система</th><th>Тека збережень</th></tr></thead>
           <tbody>
             <tr><th scope="row">Windows</th><td><code>%APPDATA%\agw-inc\</code></td></tr>
             <tr><th scope="row">macOS</th><td><code>~/Library/Application Support/agw-inc/</code></td></tr>
@@ -185,33 +186,33 @@
           </tbody>
         </table>
       </div>
-      <p>The game autosaves every 5 days by default, and whenever you leave an operation: <kbd>F1</kbd>, Minimize, logging out, switching to the desktop from the taskbar, or quitting. A failed operation is saved as failed, so quitting won't undo it.</p>
+      <p>За замовчуванням гра автоматично зберігається кожні 5 днів, а також щоразу, коли ви залишаєте операцію: <kbd>F1</kbd>, згортання, вихід із системи, перехід на робочий стіл через панель завдань або вихід із гри. Провалену операцію збережено як провалену, тож вихід її не скасує.</p>
 
-      <h3 id="steam-cloud" data-keywords="steam cloud sync two computers deck">Can I play on more than one computer?</h3>
-      <p>Yes. Steam Cloud syncs your careers. If you've played on two machines, Steam may ask once which copy to keep. Operations in progress stay on the machine you were playing on, so finish or save out of an operation before you switch.</p>
+      <h3 id="steam-cloud" data-keywords="steam cloud sync two computers deck">Чи можна грати на кількох комп’ютерах?</h3>
+      <p>Так. Steam Cloud синхронізує ваші кар’єри. Якщо ви грали на двох комп’ютерах, Steam може один раз запитати, яку копію залишити. Незавершені операції лишаються на тому комп’ютері, де ви грали, тож перед переходом завершіть операцію або вийдіть із неї зі збереженням.</p>
 
-      <h3 id="crash" data-keywords="crash bug report log agw.log crash file">The game crashed</h3>
-      <p>The game writes two files to the save folder that help track down the problem: a <code>crash_&lt;date&gt;.txt</code> report and a session log, <code>agw.log</code>. Please attach both when you report a bug.</p>
-      <nav class="fm-pager" aria-label="Previous and next page">
-        <a class="prev" href="controls.html"><span>← Previous</span>Controls</a>
+      <h3 id="crash" data-keywords="crash bug report log agw.log crash file">Гра аварійно завершилася</h3>
+      <p>Гра записує в теку збережень два файли, які допомагають знайти проблему: звіт <code>crash_&lt;date&gt;.txt</code> і журнал сеансу <code>agw.log</code>. Будь ласка, додайте обидва, коли повідомляєте про помилку.</p>
+      <nav class="fm-pager" aria-label="Попередня й наступна сторінки">
+        <a class="prev" href="controls.html"><span>← Назад</span>Керування</a>
       </nav>
     </main>
   </div>
 
   <footer class="site-footer">
-    <p>Field Manual written for <em>Arcana, Gas &amp; Waterworks Inc.</em> version 1.1.0 · <a href="../">agw-game.com</a></p>
-    <p>© 2026 Shawn Rider <em>"Games for people who play."</em></p>
+    <p>Польовий посібник написано для <em>ТОВ «Аркана, Газ і Водоканал»</em>, версія 1.1.0 · <a href="../">agw-game.com</a></p>
+    <p>© 2026 Shawn Rider <em>«Ігри для тих, хто грає».</em></p>
   </footer>
 
   <!-- Text for the scripts (../lang.js); tools/l10n_site.py translates it -->
   <template id="l10n-js">
-    <p data-k="fm.table">Table</p>
-    <p data-k="fm.table_scrolls">{table} (scrolls sideways)</p>
-    <p data-k="fm.scroll_hint">Scroll sideways for more columns</p>
-    <p data-k="fm.no_results">No entries found. Try another word.</p>
-    <p data-k="fm.no_results_announce">No entries found.</p>
-    <p data-k="fm.results.one">{n} result. Press the down arrow to browse it.</p>
-    <p data-k="fm.results.other">{n} results. Press the down arrow to browse them.</p>
+    <p data-k="fm.table">Таблиця</p>
+    <p data-k="fm.table_scrolls">{table} (прокручується вбік)</p>
+    <p data-k="fm.scroll_hint">Прокрутіть убік, щоб побачити інші стовпці</p>
+    <p data-k="fm.no_results">Нічого не знайдено. Спробуйте інше слово.</p>
+    <p data-k="fm.no_results_announce">Нічого не знайдено.</p>
+    <p data-k="fm.results.one">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
+    <p data-k="fm.results.other">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.few">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.many">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
   </template>
 
   <script src="../../lang.js"></script>

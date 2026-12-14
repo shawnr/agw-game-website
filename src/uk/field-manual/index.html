@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AG&amp;W Inc. Field Manual</title>
-  <meta name="description" content="The AG&amp;W Inc. Field Manual: how to play Arcana, Gas &amp; Waterworks Inc., with a quick start, glossary, and every game system explained.">
-  <meta property="og:title" content="AG&amp;W Inc. Field Manual">
-  <meta property="og:description" content="The AG&amp;W Inc. Field Manual: how to play Arcana, Gas &amp; Waterworks Inc., with a quick start, glossary, and every game system explained.">
+  <title>Польовий посібник AG&amp;W Inc.</title>
+  <meta name="description" content="Польовий посібник AG&amp;W Inc.: як грати в «Аркана, Газ і Водоканал» — швидкий старт, глосарій і пояснення всіх ігрових систем.">
+  <meta property="og:title" content="Польовий посібник AG&amp;W Inc.">
+  <meta property="og:description" content="Польовий посібник AG&amp;W Inc.: як грати в «Аркана, Газ і Водоканал» — швидкий старт, глосарій і пояснення всіх ігрових систем.">
   <meta property="og:image" content="https://agw-game.com/assets/images/capsule-header.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://agw-game.com/uk/field-manual/">
@@ -26,156 +26,157 @@
   <!-- /l10n:head -->
 </head>
 <body class="fm">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="l10n-review-note" role="note">Український переклад сайту ще проходить вичитку.</p>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
   <div class="scanlines" aria-hidden="true"></div>
 
   <header class="fm-topbar">
     <a class="fm-home" href="../"><img src="../../assets/images/icon.png" alt="" width="28" height="28">AG&amp;W Inc.</a>
-    <a class="fm-topbar-title" href="./">Field Manual</a>
-    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Play on Steam]</a>
+    <a class="fm-topbar-title" href="./">Польовий посібник</a>
+    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Грати в Steam]</a>
     <!-- l10n:switch --><a class="lang-switch" href="../../field-manual/" hreflang="en" lang="en">English</a><!-- /l10n:switch -->
-    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Contents</button>
+    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Зміст</button>
   </header>
 
   <div class="fm-layout">
     <aside class="fm-sidebar" id="fm-sidebar">
       <div class="fm-search" role="search">
-        <label for="fm-search-input">Search the manual</label>
-        <input id="fm-search-input" type="search" placeholder="relay, upkeep, eruption…" autocomplete="off" spellcheck="false">
-        <ul class="fm-results" id="fm-search-results" aria-label="Search results" hidden></ul>
+        <label for="fm-search-input">Пошук у посібнику</label>
+        <input id="fm-search-input" type="search" placeholder="ретранслятор, утримання, виверження…" autocomplete="off" spellcheck="false">
+        <ul class="fm-results" id="fm-search-results" aria-label="Результати пошуку" hidden></ul>
         <p class="sr-only" id="fm-search-status" aria-live="polite"></p>
       </div>
-      <nav class="fm-nav" aria-label="Field Manual">
-        <p class="fm-nav-heading">Contents</p>
+      <nav class="fm-nav" aria-label="Польовий посібник">
+        <p class="fm-nav-heading">Зміст</p>
         <ol>
-          <li><a href="index.html" aria-current="page">Overview</a></li>
-          <li><a href="how-to-play.html">How to Play</a></li>
-          <li><a href="mana.html">Energy Types</a></li>
-          <li><a href="buildings.html">Sources &amp; Customers</a></li>
-          <li><a href="components.html">Components &amp; Conduits</a></li>
-          <li><a href="interactions.html">Interactions</a></li>
-          <li><a href="controls.html">Controls</a></li>
-          <li><a href="tips.html">Tips &amp; Troubleshooting</a></li>
+          <li><a href="index.html" aria-current="page">Огляд</a></li>
+          <li><a href="how-to-play.html">Як грати</a></li>
+          <li><a href="mana.html">Типи енергії</a></li>
+          <li><a href="buildings.html">Джерела й клієнти</a></li>
+          <li><a href="components.html">Компоненти й канали</a></li>
+          <li><a href="interactions.html">Взаємодії</a></li>
+          <li><a href="controls.html">Керування</a></li>
+          <li><a href="tips.html">Поради й розв’язання проблем</a></li>
         </ol>
       </nav>
     </aside>
 
     <main class="fm-content" id="main" tabindex="-1">
-      <p class="fm-crumb">AG&amp;W Inc. · Employee Reference</p>
-      <h1>Field Manual</h1>
-      <p class="fm-lede">Everything a new line technician needs to keep the magick flowing: how operations work, what every building wants, what each component does, and which mana combinations will make your afternoon interesting.</p>
+      <p class="fm-crumb">AG&amp;W Inc. · Довідник співробітника</p>
+      <h1>Польовий посібник</h1>
+      <p class="fm-lede">Усе, що потрібно новому технікові лінії, щоб магія текла й далі: як працюють операції, чого хоче кожна будівля, що робить кожен компонент і які поєднання мани зроблять ваш робочий день цікавим.</p>
 
       <blockquote class="fm-memo">
-        <p>Be aware: some energy interactions in this region are beneficial, and some are hazardous. Inspect your routes carefully. The Field Manual has details if you'd like to be surprised less.</p>
-        <cite>Dispatch, AG&amp;W Inc.</cite>
+        <p>Майте на увазі: деякі взаємодії енергій у цьому регіоні корисні, а деякі небезпечні. Уважно перевіряйте маршрути. У Польовому посібнику є подробиці, якщо вам хочеться менше сюрпризів.</p>
+        <cite>Диспетчерська, AG&amp;W</cite>
       </blockquote>
 
-      <h2 id="quick-start">Quick start</h2>
+      <h2 id="quick-start">Швидкий старт</h2>
       <ol class="fm-steps">
-        <li><strong>Read the briefing.</strong> Each operation opens with a memo. It names the goal, your starting budget, and your credit limit.</li>
-        <li><strong>Find the sources and customers.</strong> Sources glow with the mana they produce. Customers show a ring for their mood. Hover over any buildings to see what they produce or need.</li>
-        <li><strong>Draw conduits.</strong> Click a source, then click a customer that needs that mana. The conduit routes itself and costs <span class="num">10gc</span> per hex.</li>
-        <li><strong>Mind capacity and distance.</strong> A conduit carries <span class="num">15</span> mana per day and loses <span class="num">1</span> mana for every <span class="num">5</span> hexes it travels. Sources make <span class="num">30</span> mana a day, so most need two conduits.</li>
-        <li><strong>Keep everyone Content.</strong> In most operations you win by keeping every customer fully supplied and Content for a set number of days in a row.</li>
-        <li><strong>Press <kbd>C</kbd></strong> during an operation to open the in-game Field Manual, or come back here for the long version.</li>
+        <li><strong>Прочитайте інструктаж.</strong> Кожна операція починається зі службової записки. У ній названо мету, стартовий бюджет і ваш кредитний ліміт.</li>
+        <li><strong>Знайдіть джерела й клієнтів.</strong> Джерела світяться маною, яку виробляють. Навколо клієнтів є кільце, що показує їхній настрій. Наведіть курсор на будь-яку будівлю, щоб побачити, що вона виробляє або чого потребує.</li>
+        <li><strong>Прокладайте канали.</strong> Клацніть на джерело, потім на клієнта, якому потрібна ця мана. Канал прокладає маршрут сам і коштує <span class="num">10 ЗК</span> за гекс.</li>
+        <li><strong>Стежте за пропускною здатністю й відстанню.</strong> Канал несе <span class="num">15</span> мани на день і втрачає <span class="num">1</span> ману на кожні <span class="num">5</span> гексів шляху. Джерела дають <span class="num">30</span> мани на день, тож більшості з них потрібні два канали.</li>
+        <li><strong>Тримайте всіх задоволеними.</strong> У більшості операцій ви перемагаєте, коли кожен клієнт повністю забезпечений і перебуває в стані «задоволений» певну кількість днів поспіль.</li>
+        <li><strong>Натисніть <kbd>C</kbd></strong> під час операції, щоб відкрити Польовий посібник у грі, або поверніться сюди по докладну версію.</li>
       </ol>
 
-      <h2 id="sections">What's in this manual</h2>
+      <h2 id="sections">Що є в цьому посібнику</h2>
       <div class="fm-cards">
-        <a class="fm-card" href="how-to-play.html"><span class="fm-card-title">How to Play</span><span class="fm-card-desc">Operations, conduits, capacity, distance, money, satisfaction, and how to win.</span></a>
-        <a class="fm-card" href="mana.html"><span class="fm-card-title">Energy Types</span><span class="fm-card-desc">Arcana, Fire, Water, Earth and Gas: where each comes from and who needs it.</span></a>
-        <a class="fm-card" href="buildings.html"><span class="fm-card-title">Sources &amp; Customers</span><span class="fm-card-desc">Every building on the map, what it makes, what it needs, and how patient it is.</span></a>
-        <a class="fm-card" href="components.html"><span class="fm-card-title">Components &amp; Conduits</span><span class="fm-card-desc">Relays, Splitters, Transformers, Batteries, Filters, upgraded and merged conduits.</span></a>
-        <a class="fm-card" href="interactions.html"><span class="fm-card-title">Interactions</span><span class="fm-card-desc">What happens when two mana types share a hex? Some help. Some explode.</span></a>
-        <a class="fm-card" href="controls.html"><span class="fm-card-title">Controls</span><span class="fm-card-desc">Mouse, keyboard, the radial menu, time controls and settings.</span></a>
-        <a class="fm-card" href="tips.html"><span class="fm-card-title">Tips &amp; Troubleshooting</span><span class="fm-card-desc">Why is that customer arriving short? Why does the win timer keep resetting? Where are my saves?</span></a>
+        <a class="fm-card" href="how-to-play.html"><span class="fm-card-title">Як грати</span><span class="fm-card-desc">Операції, канали, пропускна здатність, відстань, гроші, задоволеність і як перемогти.</span></a>
+        <a class="fm-card" href="mana.html"><span class="fm-card-title">Типи енергії</span><span class="fm-card-desc">Аркана, вогонь, вода, земля й газ: звідки береться кожен тип і кому він потрібен.</span></a>
+        <a class="fm-card" href="buildings.html"><span class="fm-card-title">Джерела й клієнти</span><span class="fm-card-desc">Кожна будівля на мапі: що вона виробляє, чого потребує і наскільки вона терпляча.</span></a>
+        <a class="fm-card" href="components.html"><span class="fm-card-title">Компоненти й канали</span><span class="fm-card-desc">Ретранслятори, гілкувачі, трансформатори, акумулятори, фільтри, посилені й об’єднані канали.</span></a>
+        <a class="fm-card" href="interactions.html"><span class="fm-card-title">Взаємодії</span><span class="fm-card-desc">Що буває, коли два типи мани ділять гекс? Одні допомагають. Інші вибухають.</span></a>
+        <a class="fm-card" href="controls.html"><span class="fm-card-title">Керування</span><span class="fm-card-desc">Миша, клавіатура, кругове меню, керування часом і налаштування.</span></a>
+        <a class="fm-card" href="tips.html"><span class="fm-card-title">Поради й розв’язання проблем</span><span class="fm-card-desc">Чому до клієнта доходить замало? Чому лічильник перемоги весь час скидається? Де мої збереження?</span></a>
       </div>
 
-      <h2 id="numbers">The numbers that matter most</h2>
-      <p id="units">Three units appear throughout this manual. <strong>Mana</strong> measures magical energy of every type. <strong>gc</strong> (Gold Crowns) measures money. <strong>Feels</strong> measure how quickly a customer loses patience when it's short.</p>
+      <h2 id="numbers">Найважливіші числа</h2>
+      <p id="units">У цьому посібнику трапляються три одиниці. <strong>Мана</strong> вимірює магічну енергію будь-якого типу. <strong>ЗК</strong> (золоті корони) вимірюють гроші. <strong>Почуття</strong> показують, як швидко клієнт утрачає терпіння, коли йому бракує мани.</p>
       <div class="fm-table-wrap">
         <table class="fm-table">
           <tbody>
-            <tr><th scope="row">Source output</th><td class="n">30</td><td>mana per day (mixed sources: 15 + 15 mana)</td></tr>
-            <tr><th scope="row">Conduit capacity</th><td class="n">15 / 30</td><td>mana per day, basic / upgraded</td></tr>
-            <tr><th scope="row">Conduits per source</th><td class="n">2</td><td>use a Splitter to fan out further</td></tr>
-            <tr><th scope="row">Conduits per hex</th><td class="n">2</td><td>on open ground</td></tr>
-            <tr><th scope="row">Distance loss</th><td class="n">0.2</td><td>mana per hex (1 mana for every 5 hexes), none on a leg that ends at a Relay Station</td></tr>
-            <tr><th scope="row">Conduit cost</th><td class="n">10 / 25</td><td>gc per hex, basic / upgraded</td></tr>
-            <tr><th scope="row">Revenue</th><td class="n">2</td><td>gc per mana of demand per day, scaled by supply and mood</td></tr>
-            <tr><th scope="row">Furious penalty</th><td class="n">&minus;50</td><td>gc per day, per furious customer</td></tr>
-            <tr><th scope="row">Refunds</th><td class="n">100%</td><td>on anything you built yourself</td></tr>
+            <tr><th scope="row">Вихід джерела</th><td class="n">30</td><td>мани на день (змішані джерела: 15 + 15 мани)</td></tr>
+            <tr><th scope="row">Пропускна здатність каналу</th><td class="n">15 / 30</td><td>мани на день, звичайний / посилений</td></tr>
+            <tr><th scope="row">Каналів на джерело</th><td class="n">2</td><td>щоб розгалузити далі, ставте Гілкувач</td></tr>
+            <tr><th scope="row">Каналів на гекс</th><td class="n">2</td><td>на відкритій місцевості</td></tr>
+            <tr><th scope="row">Втрати на відстані</th><td class="n">0,2</td><td>мани на гекс (1 мана на кожні 5 гексів); на відрізку, що закінчується в Ретрансляційній станції, втрат немає</td></tr>
+            <tr><th scope="row">Вартість каналу</th><td class="n">10 / 25</td><td>ЗК за гекс, звичайний / посилений</td></tr>
+            <tr><th scope="row">Дохід</th><td class="n">2</td><td>ЗК за одиницю мани в потребі на день, з поправкою на подачу й настрій</td></tr>
+            <tr><th scope="row">Штраф за лють</th><td class="n">&minus;50</td><td>ЗК на день за кожного розлюченого клієнта</td></tr>
+            <tr><th scope="row">Повернення коштів</th><td class="n">100%</td><td>за все, що ви збудували самі</td></tr>
           </tbody>
         </table>
       </div>
 
-      <h2 id="glossary">Glossary</h2>
+      <h2 id="glossary">Глосарій</h2>
       <dl class="fm-glossary">
-        <dt id="g-operation">Operation</dt>
-        <dd>One level of the campaign: a map, a budget, a goal, and a memo from Dispatch. See <a href="how-to-play.html#operations">Operations</a>.</dd>
-        <dt id="g-mana">Mana</dt>
-        <dd>The unit of magical energy. Arcana, fire, water, earth and gas are all measured in mana, so production, needs and conduit capacity are given in mana per day. See <a href="mana.html">Energy Types</a>.</dd>
-        <dt id="g-source">Source</dt>
-        <dd>A building that produces mana, such as a Ley Line Nexus or Fire Geyser. See <a href="buildings.html#sources">Sources</a>.</dd>
-        <dt id="g-customer">Customer</dt>
-        <dd>A building that needs mana and pays for it. Some screens call them consumers. See <a href="buildings.html#customers">Customers</a>.</dd>
-        <dt id="g-hybrid">Hybrid</dt>
-        <dd>A building that needs some mana and produces another kind, but only while all of its needs are met. See <a href="buildings.html#hybrids">Hybrids</a>.</dd>
-        <dt id="g-conduit">Conduit</dt>
-        <dd>A ley line you build between two buildings or components. Also called a line. See <a href="how-to-play.html#conduits">Building conduits</a>.</dd>
-        <dt id="g-capacity">Capacity</dt>
-        <dd>The most mana a conduit can carry per day: 15 mana basic, 30 mana upgraded.</dd>
-        <dt id="g-dissipation">Dissipation</dt>
-        <dd>Mana lost to distance: 0.2 mana per hex. See <a href="how-to-play.html#distance">Distance and dissipation</a>.</dd>
-        <dt id="g-gc">gc (Gold Crowns)</dt>
-        <dd>AG&amp;W's currency, written gc. You spend it on construction and upkeep and earn it from customers. See <a href="how-to-play.html#money">Money</a>.</dd>
-        <dt id="g-upkeep">Upkeep</dt>
-        <dd>The daily running cost of a component. Conduits have no upkeep.</dd>
-        <dt id="g-debt-limit">Credit limit</dt>
-        <dd>How far below zero your budget may go. Reaching it ends the operation. See <a href="how-to-play.html#money">Money</a>.</dd>
-        <dt id="g-feels">Feels</dt>
-        <dd>The unit of a customer's sensitivity. Each day a customer is short, it gains frustration equal to its shortfall in mana times its feels. See <a href="how-to-play.html#satisfaction">Customer satisfaction</a>.</dd>
-        <dt id="g-satisfaction">Satisfaction</dt>
-        <dd>A customer's mood, from Content to Furious, shown by the ring around it. See <a href="how-to-play.html#satisfaction">Customer satisfaction</a>.</dd>
-        <dt id="g-streak">Contentment streak</dt>
-        <dd>The count of consecutive days on which every customer is fully supplied and Content. Most operations are won by filling it.</dd>
-        <dt id="g-interaction">Interaction</dt>
-        <dd>A reaction between two different mana types whose conduits share a hex or sit side by side. See <a href="interactions.html">Interactions</a>.</dd>
-        <dt id="g-eruption">Eruption</dt>
-        <dd>A hazard interaction going off. Every exposed conduit in the zone loses part of its flow for the day. See <a href="interactions.html#eruptions">Eruptions</a>.</dd>
-        <dt id="g-mixed-source">Mixed source</dt>
-        <dd>A source that produces two mana types at once. See <a href="buildings.html#mixed-sources">Mixed sources</a>.</dd>
-        <dt id="g-raw-mixed">Raw mixed line</dt>
-        <dd>A conduit carrying two mana types together, straight out of a mixed source. See <a href="components.html#raw-mixed-conduits">Raw mixed and merged conduits</a>.</dd>
-        <dt id="g-merged">Merged conduit</dt>
-        <dd>An upgraded conduit carrying two mana types, made by feeding two different types into a Splitter. It follows the same rules as a raw mixed line. See <a href="components.html#splitter">Splitter</a>.</dd>
-        <dt id="g-insulated">Insulated conduit</dt>
-        <dd>A conduit leaving a Filter. It carries one type at half capacity, never takes part in interactions, and is immune to eruptions. See <a href="components.html#insulated-conduits">Insulated conduits</a>.</dd>
-        <dt id="g-hardened">Hardened</dt>
-        <dd>An upgraded conduit takes only half the loss from an eruption. See <a href="components.html#upgraded-conduits">Upgraded conduit</a>.</dd>
-        <dt id="g-usual-input">Usual input</dt>
-        <dd>The flow a Battery expects to receive. When the input drops below it, the Battery covers the gap from its charge. See <a href="components.html#battery">Battery</a>.</dd>
+        <dt id="g-operation">Операція</dt>
+        <dd>Один рівень кампанії: мапа, бюджет, мета й службова записка від Диспетчерської. Див. <a href="how-to-play.html#operations">Операції</a>.</dd>
+        <dt id="g-mana">Мана</dt>
+        <dd>Одиниця магічної енергії. Аркану, вогонь, воду, землю й газ вимірюють у мані, тож виробництво, потреби й пропускну здатність каналів подано в мані на день. Див. <a href="mana.html">Типи енергії</a>.</dd>
+        <dt id="g-source">Джерело</dt>
+        <dd>Будівля, що виробляє ману, як-от Вузол лей-ліній чи Вогняний гейзер. Див. <a href="buildings.html#sources">Джерела</a>.</dd>
+        <dt id="g-customer">Клієнт</dt>
+        <dd>Будівля, якій потрібна мана і яка за неї платить. На деяких екранах їх називають споживачами. Див. <a href="buildings.html#customers">Клієнти</a>.</dd>
+        <dt id="g-hybrid">Гібрид</dt>
+        <dd>Будівля, якій потрібна певна мана і яка виробляє інший тип, але лише поки задоволено всі її потреби. Див. <a href="buildings.html#hybrids">Гібриди</a>.</dd>
+        <dt id="g-conduit">Канал</dt>
+        <dd>Лей-лінія, яку ви прокладаєте між двома будівлями чи компонентами. Її також називають лінією. Див. <a href="how-to-play.html#conduits">Прокладання каналів</a>.</dd>
+        <dt id="g-capacity">Пропускна здатність</dt>
+        <dd>Найбільше мани, яку канал може пропустити за день: 15 мани в звичайного, 30 мани в посиленого.</dd>
+        <dt id="g-dissipation">Розсіювання</dt>
+        <dd>Мана, втрачена на відстані: 0,2 мани на гекс. Див. <a href="how-to-play.html#distance">Відстань і втрати</a>.</dd>
+        <dt id="g-gc">ЗК (золоті корони)</dt>
+        <dd>Валюта AG&amp;W, скорочено ЗК. Ви витрачаєте її на будівництво й утримання та заробляєте на клієнтах. Див. <a href="how-to-play.html#money">Гроші</a>.</dd>
+        <dt id="g-upkeep">Утримання</dt>
+        <dd>Щоденні витрати на роботу компонента. Канали утримання не потребують.</dd>
+        <dt id="g-debt-limit">Кредитний ліміт</dt>
+        <dd>Наскільки нижче нуля може опуститися ваш бюджет. Досягнення ліміту завершує операцію. Див. <a href="how-to-play.html#money">Гроші</a>.</dd>
+        <dt id="g-feels">Почуття</dt>
+        <dd>Одиниця чутливості клієнта. Щодня, коли клієнтові бракує мани, його невдоволення зростає на величину нестачі в мані, помножену на його почуття. Див. <a href="how-to-play.html#satisfaction">Задоволеність клієнтів</a>.</dd>
+        <dt id="g-satisfaction">Задоволеність</dt>
+        <dd>Настрій клієнта, від стану «задоволений» до «розлючений»; його показує кільце навколо будівлі. Див. <a href="how-to-play.html#satisfaction">Задоволеність клієнтів</a>.</dd>
+        <dt id="g-streak">Серія задоволеності</dt>
+        <dd>Кількість днів поспіль, коли кожен клієнт повністю забезпечений і задоволений. Більшість операцій виграють, заповнивши цю серію.</dd>
+        <dt id="g-interaction">Взаємодія</dt>
+        <dd>Реакція між двома різними типами мани, чиї канали ділять гекс або йдуть поруч. Див. <a href="interactions.html">Взаємодії</a>.</dd>
+        <dt id="g-eruption">Виверження</dt>
+        <dd>Спрацювання небезпечної взаємодії. Кожен незахищений канал у зоні втрачає частину свого потоку на цей день. Див. <a href="interactions.html#eruptions">Виверження</a>.</dd>
+        <dt id="g-mixed-source">Змішане джерело</dt>
+        <dd>Джерело, що виробляє одразу два типи мани. Див. <a href="buildings.html#mixed-sources">Змішані джерела</a>.</dd>
+        <dt id="g-raw-mixed">Сирий змішаний канал</dt>
+        <dd>Канал, що несе два типи мани разом, просто зі змішаного джерела. Див. <a href="components.html#raw-mixed-conduits">Сирі змішані та об’єднані канали</a>.</dd>
+        <dt id="g-merged">Об’єднаний канал</dt>
+        <dd>Посилений канал, що несе два типи мани; утворюється, коли в Гілкувач подають два різні типи. Підкоряється тим самим правилам, що й сирий змішаний канал. Див. <a href="components.html#splitter">Гілкувач</a>.</dd>
+        <dt id="g-insulated">Ізольований канал</dt>
+        <dd>Канал, що виходить із Фільтра. Він несе один тип із половиною пропускної здатності, ніколи не бере участі у взаємодіях і не боїться вивержень. Див. <a href="components.html#insulated-conduits">Ізольовані канали</a>.</dd>
+        <dt id="g-hardened">Загартований</dt>
+        <dd>Посилений канал зазнає лише половини втрат від виверження. Див. <a href="components.html#upgraded-conduits">Посилений канал</a>.</dd>
+        <dt id="g-usual-input">Звичайний вхід</dt>
+        <dd>Потік, який Акумулятор очікує отримувати. Коли вхід падає нижче, Акумулятор покриває різницю зі свого заряду. Див. <a href="components.html#battery">Акумулятор</a>.</dd>
       </dl>
-      <nav class="fm-pager" aria-label="Previous and next page">
-        <a class="next" href="how-to-play.html"><span>Next →</span>How to Play</a>
+      <nav class="fm-pager" aria-label="Попередня й наступна сторінки">
+        <a class="next" href="how-to-play.html"><span>Далі →</span>Як грати</a>
       </nav>
     </main>
   </div>
 
   <footer class="site-footer">
-    <p>Field Manual written for <em>Arcana, Gas &amp; Waterworks Inc.</em> version 1.1.0 · <a href="../">agw-game.com</a></p>
-    <p>© 2026 Shawn Rider <em>"Games for people who play."</em></p>
+    <p>Польовий посібник написано для <em>ТОВ «Аркана, Газ і Водоканал»</em>, версія 1.1.0 · <a href="../">agw-game.com</a></p>
+    <p>© 2026 Shawn Rider <em>«Ігри для тих, хто грає».</em></p>
   </footer>
 
   <!-- Text for the scripts (../lang.js); tools/l10n_site.py translates it -->
   <template id="l10n-js">
-    <p data-k="fm.table">Table</p>
-    <p data-k="fm.table_scrolls">{table} (scrolls sideways)</p>
-    <p data-k="fm.scroll_hint">Scroll sideways for more columns</p>
-    <p data-k="fm.no_results">No entries found. Try another word.</p>
-    <p data-k="fm.no_results_announce">No entries found.</p>
-    <p data-k="fm.results.one">{n} result. Press the down arrow to browse it.</p>
-    <p data-k="fm.results.other">{n} results. Press the down arrow to browse them.</p>
+    <p data-k="fm.table">Таблиця</p>
+    <p data-k="fm.table_scrolls">{table} (прокручується вбік)</p>
+    <p data-k="fm.scroll_hint">Прокрутіть убік, щоб побачити інші стовпці</p>
+    <p data-k="fm.no_results">Нічого не знайдено. Спробуйте інше слово.</p>
+    <p data-k="fm.no_results_announce">Нічого не знайдено.</p>
+    <p data-k="fm.results.one">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
+    <p data-k="fm.results.other">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.few">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.many">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
   </template>
 
   <script src="../../lang.js"></script>

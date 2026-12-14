@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Interactions — AG&amp;W Field Manual</title>
-  <meta name="description" content="All eight mana interactions in AG&amp;W Inc.: how stacked and adjacent conduits react, what each interaction does, and how eruptions work.">
-  <meta property="og:title" content="Interactions — AG&amp;W Field Manual">
-  <meta property="og:description" content="All eight mana interactions in AG&amp;W Inc.: how stacked and adjacent conduits react, what each interaction does, and how eruptions work.">
+  <title>Взаємодії — Польовий посібник AG&amp;W</title>
+  <meta name="description" content="Усі вісім взаємодій мани в AG&amp;W Inc.: як реагують канали на спільному гексі й поруч, що робить кожна взаємодія і як відбуваються виверження.">
+  <meta property="og:title" content="Взаємодії — Польовий посібник AG&amp;W">
+  <meta property="og:description" content="Усі вісім взаємодій мани в AG&amp;W Inc.: як реагують канали на спільному гексі й поруч, що робить кожна взаємодія і як відбуваються виверження.">
   <meta property="og:image" content="https://agw-game.com/assets/images/capsule-header.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://agw-game.com/uk/field-manual/interactions.html">
@@ -26,239 +26,240 @@
   <!-- /l10n:head -->
 </head>
 <body class="fm">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="l10n-review-note" role="note">Український переклад сайту ще проходить вичитку.</p>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
   <div class="scanlines" aria-hidden="true"></div>
 
   <header class="fm-topbar">
     <a class="fm-home" href="../"><img src="../../assets/images/icon.png" alt="" width="28" height="28">AG&amp;W Inc.</a>
-    <a class="fm-topbar-title" href="./">Field Manual</a>
-    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Play on Steam]</a>
+    <a class="fm-topbar-title" href="./">Польовий посібник</a>
+    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Грати в Steam]</a>
     <!-- l10n:switch --><a class="lang-switch" href="../../field-manual/interactions.html" hreflang="en" lang="en">English</a><!-- /l10n:switch -->
-    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Contents</button>
+    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Зміст</button>
   </header>
 
   <div class="fm-layout">
     <aside class="fm-sidebar" id="fm-sidebar">
       <div class="fm-search" role="search">
-        <label for="fm-search-input">Search the manual</label>
-        <input id="fm-search-input" type="search" placeholder="relay, upkeep, eruption…" autocomplete="off" spellcheck="false">
-        <ul class="fm-results" id="fm-search-results" aria-label="Search results" hidden></ul>
+        <label for="fm-search-input">Пошук у посібнику</label>
+        <input id="fm-search-input" type="search" placeholder="ретранслятор, утримання, виверження…" autocomplete="off" spellcheck="false">
+        <ul class="fm-results" id="fm-search-results" aria-label="Результати пошуку" hidden></ul>
         <p class="sr-only" id="fm-search-status" aria-live="polite"></p>
       </div>
-      <nav class="fm-nav" aria-label="Field Manual">
-        <p class="fm-nav-heading">Contents</p>
+      <nav class="fm-nav" aria-label="Польовий посібник">
+        <p class="fm-nav-heading">Зміст</p>
         <ol>
-          <li><a href="index.html">Overview</a></li>
-          <li><a href="how-to-play.html">How to Play</a></li>
-          <li><a href="mana.html">Energy Types</a></li>
-          <li><a href="buildings.html">Sources &amp; Customers</a></li>
-          <li><a href="components.html">Components &amp; Conduits</a></li>
-          <li><a href="interactions.html" aria-current="page">Interactions</a></li>
-          <li><a href="controls.html">Controls</a></li>
-          <li><a href="tips.html">Tips &amp; Troubleshooting</a></li>
+          <li><a href="index.html">Огляд</a></li>
+          <li><a href="how-to-play.html">Як грати</a></li>
+          <li><a href="mana.html">Типи енергії</a></li>
+          <li><a href="buildings.html">Джерела й клієнти</a></li>
+          <li><a href="components.html">Компоненти й канали</a></li>
+          <li><a href="interactions.html" aria-current="page">Взаємодії</a></li>
+          <li><a href="controls.html">Керування</a></li>
+          <li><a href="tips.html">Поради й розв’язання проблем</a></li>
         </ol>
       </nav>
     </aside>
 
     <main class="fm-content" id="main" tabindex="-1">
-      <p class="fm-crumb">Field Manual</p>
-      <h1>Interactions</h1>
-      <p class="fm-lede">Run two different mana types too close together and they react. Some reactions earn you money. Some cost you mana, or cost your customers' revenue. There are eight in all.</p>
+      <p class="fm-crumb">Польовий посібник</p>
+      <h1>Взаємодії</h1>
+      <p class="fm-lede">Проведіть два різні типи мани надто близько — і вони зреагують. Деякі реакції приносять гроші. Деякі коштують вам мани або зменшують дохід від клієнтів. Усього їх вісім.</p>
 
-      <h2 id="how-interactions-work">How interactions work</h2>
+      <h2 id="how-interactions-work">Як працюють взаємодії</h2>
       <ul>
-        <li><strong>Stacked: full strength.</strong> Two conduits of different types on the <em>same hex</em> react at 100%.</li>
-        <li><strong>Adjacent: half strength.</strong> Different types on <em>neighboring</em> hexes react at 50%.</li>
-        <li><strong>Any farther apart:</strong> nothing happens.</li>
+        <li><strong>Спільний гекс: повна сила.</strong> Два канали різних типів на <em>одному гексі</em> реагують на 100%.</li>
+        <li><strong>Поруч: половина сили.</strong> Різні типи на <em>сусідніх</em> гексах реагують на 50%.</li>
+        <li><strong>Будь-яка більша відстань:</strong> нічого не відбувається.</li>
       </ul>
-      <p>Interactions are checked once per game day. A few details worth knowing:</p>
+      <p>Взаємодії перевіряються раз на ігровий день. Кілька деталей, які варто знати:</p>
       <ul>
-        <li>What matters is the conduit's type and route, not how much is flowing. An idle conduit still reacts.</li>
-        <li><strong>A building's own hex never reacts.</strong> Conduits react only along the way, on a hex they share or side by side, so two lines arriving at the same building don't react there. Bring them in from different directions and they won't touch at all: up to three conduits can reach a building without touching. Components are different: a Relay, Splitter, Transformer, Battery or Filter hex does react.</li>
-        <li><a href="components.html#raw-mixed-conduits">Raw mixed and merged lines</a> carry two types, so they react with themselves on every hex they cross, with no second conduit needed.</li>
-        <li><a href="components.html#insulated-conduits">Insulated conduits</a> (anything leaving a Filter) never react, and are immune to eruptions.</li>
-        <li>Reactions of the same pair on neighboring hexes can share a <strong>zone</strong>, which uses the strongest reaction inside it. A long shared run is still many zones, and each hazard zone rolls for eruptions on its own.</li>
+        <li>Значення мають тип і маршрут каналу, а не обсяг потоку. Порожній канал теж реагує.</li>
+        <li><strong>Гекс самої будівлі ніколи не реагує.</strong> Канали реагують лише дорогою — на спільному гексі або поруч, тож дві лінії, що приходять до однієї будівлі, там не реагують. Заведіть їх із різних боків, і вони взагалі не торкнуться: до будівлі можуть підходити до трьох каналів, не торкаючись один одного. З компонентами інакше: гекс Ретранслятора, Гілкувача, Трансформатора, Акумулятора чи Фільтра реагує.</li>
+        <li><a href="components.html#raw-mixed-conduits">Сирі змішані й об’єднані лінії</a> несуть два типи, тож реагують самі з собою на кожному гексі, який проходять; другий канал для цього не потрібен.</li>
+        <li><a href="components.html#insulated-conduits">Ізольовані канали</a> (усе, що виходить із Фільтра) ніколи не реагують і захищені від вивержень.</li>
+        <li>Реакції тієї самої пари на сусідніх гексах можуть утворювати спільну <strong>зону</strong>, яка діє за найсильнішою реакцією в ній. Довга спільна ділянка однаково складається з багатьох зон, і кожна небезпечна зона перевіряється на виверження окремо.</li>
       </ul>
-      <p>Click any reacting hex to open the inspector. It names the interaction, explains it, and shows whether it's at <code>100% (stacked conduits)</code> or <code>50% (adjacent conduits)</code>. Tooltips show the results, too: a fire conduit losing less to distance, a customer earning a bonus or paying less in the fog, a discounted Filter, and a conduit that lost mana to an eruption, listed separately from its distance loss.</p>
+      <p>Клацніть на будь-який гекс, де йде реакція, щоб відкрити інспектор. Він назве взаємодію, пояснить її і покаже, чи діє вона на <code>100% (канали на спільному гексі)</code>, чи на <code>50% (канали поруч)</code>. Наслідки видно й у підказках: вогняний канал втрачає менше через відстань, клієнт отримує бонус або платить менше в тумані, Фільтр коштує дешевше, а канал, що втратив ману через виверження, показує це окремо від втрат через відстань.</p>
       <!-- fig:inspector -->
       <!-- /fig:inspector -->
       <blockquote class="fm-memo">
-        <p>Two different energy types are reacting here. Conduits sharing a hex react at full strength; conduits in adjacent hexes react at half strength. Click a reacting hex any time to see what the interaction does.</p>
-        <cite>Field prompt</cite>
+        <p>Тут реагують між собою два різні типи енергії. Канали на спільному гексі реагують на повну силу, канали на сусідніх гексах — наполовину. Клацніть на гекс, де йде реакція, щоб будь-коли дізнатися, що робить ця взаємодія.</p>
+        <cite>Польова підказка</cite>
       </blockquote>
 
-      <h2 id="chart">Interaction chart</h2>
+      <h2 id="chart">Таблиця взаємодій</h2>
       <div class="fm-table-wrap">
         <table class="fm-table fm-matrix">
-          <thead><tr><th><span class="sr-only">Mana type</span></th><th><span class="mana arcana">Arcana</span></th><th><span class="mana fire">Fire</span></th><th><span class="mana water">Water</span></th><th><span class="mana earth">Earth</span></th><th><span class="mana gas">Gas</span></th></tr></thead>
+          <thead><tr><th><span class="sr-only">Тип мани</span></th><th><span class="mana arcana">Аркана</span></th><th><span class="mana fire">Вогонь</span></th><th><span class="mana water">Вода</span></th><th><span class="mana earth">Земля</span></th><th><span class="mana gas">Газ</span></th></tr></thead>
           <tbody>
-            <tr><th scope="row"><span class="mana arcana">Arcana</span></th><td class="self">&middot;</td><td class="beneficial"><a href="#enchanted-flames">Enchanted Flames</a></td><td class="beneficial"><a href="#purification">Purification</a></td><td class="muted">none</td><td class="muted">none</td></tr>
-            <tr><th scope="row"><span class="mana fire">Fire</span></th><td class="beneficial"><a href="#enchanted-flames">Enchanted Flames</a></td><td class="self">&middot;</td><td class="hazard"><a href="#steam-clouds">Steam Clouds</a></td><td class="mixed"><a href="#magma-vents">Magma Vents</a></td><td class="hazard"><a href="#explosion-risk">Explosion Risk</a></td></tr>
-            <tr><th scope="row"><span class="mana water">Water</span></th><td class="beneficial"><a href="#purification">Purification</a></td><td class="hazard"><a href="#steam-clouds">Steam Clouds</a></td><td class="self">&middot;</td><td class="beneficial"><a href="#fertile-growth">Fertile Growth</a></td><td class="beneficial"><a href="#mineral-springs">Mineral Springs</a></td></tr>
-            <tr><th scope="row"><span class="mana earth">Earth</span></th><td class="muted">none</td><td class="mixed"><a href="#magma-vents">Magma Vents</a></td><td class="beneficial"><a href="#fertile-growth">Fertile Growth</a></td><td class="self">&middot;</td><td class="beneficial"><a href="#mineral-deposits">Mineral Deposits</a></td></tr>
-            <tr><th scope="row"><span class="mana gas">Gas</span></th><td class="muted">none</td><td class="hazard"><a href="#explosion-risk">Explosion Risk</a></td><td class="beneficial"><a href="#mineral-springs">Mineral Springs</a></td><td class="beneficial"><a href="#mineral-deposits">Mineral Deposits</a></td><td class="self">&middot;</td></tr>
+            <tr><th scope="row"><span class="mana arcana">Аркана</span></th><td class="self">&middot;</td><td class="beneficial"><a href="#enchanted-flames">Зачароване полум’я</a></td><td class="beneficial"><a href="#purification">Очищення</a></td><td class="muted">немає</td><td class="muted">немає</td></tr>
+            <tr><th scope="row"><span class="mana fire">Вогонь</span></th><td class="beneficial"><a href="#enchanted-flames">Зачароване полум’я</a></td><td class="self">&middot;</td><td class="hazard"><a href="#steam-clouds">Хмари пари</a></td><td class="mixed"><a href="#magma-vents">Магмові жерла</a></td><td class="hazard"><a href="#explosion-risk">Ризик вибуху</a></td></tr>
+            <tr><th scope="row"><span class="mana water">Вода</span></th><td class="beneficial"><a href="#purification">Очищення</a></td><td class="hazard"><a href="#steam-clouds">Хмари пари</a></td><td class="self">&middot;</td><td class="beneficial"><a href="#fertile-growth">Родючий ріст</a></td><td class="beneficial"><a href="#mineral-springs">Мінеральні джерела</a></td></tr>
+            <tr><th scope="row"><span class="mana earth">Земля</span></th><td class="muted">немає</td><td class="mixed"><a href="#magma-vents">Магмові жерла</a></td><td class="beneficial"><a href="#fertile-growth">Родючий ріст</a></td><td class="self">&middot;</td><td class="beneficial"><a href="#mineral-deposits">Мінеральні родовища</a></td></tr>
+            <tr><th scope="row"><span class="mana gas">Газ</span></th><td class="muted">немає</td><td class="hazard"><a href="#explosion-risk">Ризик вибуху</a></td><td class="beneficial"><a href="#mineral-springs">Мінеральні джерела</a></td><td class="beneficial"><a href="#mineral-deposits">Мінеральні родовища</a></td><td class="self">&middot;</td></tr>
           </tbody>
         </table>
       </div>
-      <p><span class="badge beneficial">Beneficial</span> helps you. <span class="badge mixed">Mixed</span> helps and hurts. <span class="badge hazard">Hazard</span> costs you mana or revenue.</p>
+      <p><span class="badge beneficial">Корисна</span> взаємодія допомагає вам. <span class="badge mixed">Змішана</span> і допомагає, і шкодить. <span class="badge hazard">Небезпечна</span> коштує вам мани або доходу.</p>
 
-      <h2 id="entries">The eight interactions</h2>
+      <h2 id="entries">Вісім взаємодій</h2>
       <div class="fm-entries">
 
         <article class="fm-entry" id="fertile-growth" data-keywords="earth water farm farming village revenue bonus turnips">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#fertile-growth">Fertile Growth</a></h3><span class="badge beneficial">Beneficial</span></div>
-          <div class="fm-pair"><span class="mana earth">Earth</span><span class="plus">+</span><span class="mana water">Water</span></div>
-          <p class="fm-entry-sub">Earth and water mixing enriches the land. Farms within 3 hexes of where the lines meet earn more revenue: +25% when the conduits share a hex, +12.5% when they run side by side.</p>
-          <dl class="fm-stats"><div><dt>Stacked</dt><dd>+25%</dd></div><div><dt>Adjacent</dt><dd>+12.5%</dd></div><div><dt>Range</dt><dd>3 hexes</dd></div></dl>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#fertile-growth">Родючий ріст</a></h3><span class="badge beneficial">Корисна</span></div>
+          <div class="fm-pair"><span class="mana earth">Земля</span><span class="plus">+</span><span class="mana water">Вода</span></div>
+          <p class="fm-entry-sub">Змішування землі й води збагачує ґрунт. Ферми в радіусі 3 гексів від місця зустрічі ліній отримують більший дохід: +25%, коли канали ділять гекс, +12,5%, коли вони йдуть поруч.</p>
+          <dl class="fm-stats"><div><dt>Спільний гекс</dt><dd>+25%</dd></div><div><dt>Поруч</dt><dd>+12,5%</dd></div><div><dt>Радіус</dt><dd>3 гекси</dd></div></dl>
           <ul>
-            <li>Applies to <a href="buildings.html#farming-village">Farming Villages</a> within 3 hexes of the zone's center. Several zones don't add up; a village gets the best one.</li>
-            <li>A Farming Village needs earth and water anyway. Run its two supply lines together for a few hexes before they arrive and they set this up right beside it.</li>
+            <li>Діє на <a href="buildings.html#farming-village">Хліборобські села</a> в радіусі 3 гексів від центру зони. Кілька зон не додаються; село отримує найкращу.</li>
+            <li>Хліборобському селу й так потрібні земля й вода. Проведіть дві його лінії подачі разом кілька гексів перед прибуттям — і ця взаємодія виникне просто поруч із ним.</li>
           </ul>
-          <p class="fm-lore">Farmers near the Greendale junction noticed their turnips growing to the size of wheelbarrows after a nearby earth conduit sprang a leak into the irrigation canal. The farmers don't care. They're rich.</p>
+          <p class="fm-lore">Фермери біля розв’язки Зеленодол помітили, що їхня ріпа виросла до розмірів тачки, після того як сусідній земляний канал дав протікання в зрошувальний рів. Фермерам байдуже. Вони розбагатіли.</p>
         </article>
 
         <article class="fm-entry" id="enchanted-flames" data-keywords="arcana fire dissipation distance loss travel farther purple fireballs">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#enchanted-flames">Enchanted Flames</a></h3><span class="badge beneficial">Beneficial</span></div>
-          <div class="fm-pair"><span class="mana arcana">Arcana</span><span class="plus">+</span><span class="mana fire">Fire</span></div>
-          <p class="fm-entry-sub">Enchanted Flames keep every fire conduit on the grid burning hot, so fire travels farther: fire loses 0.1 mana per hex instead of 0.2 when an arcana and a fire conduit share a hex, 0.15 per hex when they run side by side.</p>
-          <dl class="fm-stats"><div><dt>Stacked</dt><dd>0.1 mana/hex</dd></div><div><dt>Adjacent</dt><dd>0.15 mana/hex</dd></div><div><dt>Normal</dt><dd>0.2 mana/hex</dd></div></dl>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#enchanted-flames">Зачароване полум’я</a></h3><span class="badge beneficial">Корисна</span></div>
+          <div class="fm-pair"><span class="mana arcana">Аркана</span><span class="plus">+</span><span class="mana fire">Вогонь</span></div>
+          <p class="fm-entry-sub">Зачароване полум’я підтримує жар у кожному вогняному каналі мережі, тож вогонь доходить далі: вогонь втрачає 0,1 мани на гекс замість 0,2, коли канал аркани й канал вогню ділять гекс, і 0,15 на гекс, коли вони йдуть поруч.</p>
+          <dl class="fm-stats"><div><dt>Спільний гекс</dt><dd>0,1 мани/гекс</dd></div><div><dt>Поруч</dt><dd>0,15 мани/гекс</dd></div><div><dt>Зазвичай</dt><dd>0,2 мани/гекс</dd></div></dl>
           <ul>
-            <li>Cuts the distance loss of <strong>every fire conduit on the map</strong>, not only those near the zone. Several zones don't add up; the strongest counts.</li>
-            <li>It works after the conduit's capacity, so the saving reaches your customers: a full 15 mana of fire sent down a 10-hex conduit arrives as 14 instead of 13.</li>
-            <li>A fire conduit's tooltip shows the cut as <code>Interaction: -50% dissipation</code> (or -25% side by side), and the route preview while you draw accounts for it.</li>
+            <li>Зменшує втрати через відстань у <strong>кожному вогняному каналі на мапі</strong>, а не лише поблизу зони. Кілька зон не додаються; враховується найсильніша.</li>
+            <li>Ефект діє після обмеження пропускної здатності каналу, тож економія доходить до клієнтів: повні 15 мани вогню, надіслані каналом завдовжки 10 гексів, доходять як 14 замість 13.</li>
+            <li>Підказка вогняного каналу показує скорочення як <code>Взаємодія: -50% втрат</code> (або -25%, коли канали йдуть поруч), а попередній перегляд маршруту під час прокладання це враховує.</li>
           </ul>
-          <p class="fm-lore">The first recorded instance occurred when a junior technician routed an arcana conduit past the Anvilgate district. The resulting purple-tinged fireballs were spectacular. The singed eyebrows of three blacksmiths were less so. AG&amp;W now considers it a 'feature.'</p>
+          <p class="fm-lore">Уперше це явище зафіксували, коли молодший технік проклав канал аркани повз район Ковадлогород. Фіолетові вогняні кулі, що з’явилися внаслідок цього, були видовищними. Обпалені брови трьох ковалів — значно менше. Відтепер AG&amp;W вважає це «функцією».</p>
         </article>
 
         <article class="fm-entry" id="mineral-deposits" data-keywords="earth gas passive income money crystals">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#mineral-deposits">Mineral Deposits</a></h3><span class="badge beneficial">Beneficial</span></div>
-          <div class="fm-pair"><span class="mana earth">Earth</span><span class="plus">+</span><span class="mana gas">Gas</span></div>
-          <p class="fm-entry-sub">Gas seeping through earth veins crystallizes valuable minerals. Each contiguous zone pays income however long it runs: 5 GC/day when the conduits share a hex, 2.5 GC/day when they run side by side.</p>
-          <dl class="fm-stats"><div><dt>Stacked</dt><dd>+5gc/day</dd></div><div><dt>Adjacent</dt><dd>+2.5gc/day</dd></div></dl>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#mineral-deposits">Мінеральні родовища</a></h3><span class="badge beneficial">Корисна</span></div>
+          <div class="fm-pair"><span class="mana earth">Земля</span><span class="plus">+</span><span class="mana gas">Газ</span></div>
+          <p class="fm-entry-sub">Газ, що просочується крізь земляні жили, кристалізує цінні мінерали. Кожна суцільна зона приносить дохід незалежно від довжини: 5 ЗК/день, коли канали ділять гекс, 2,5 ЗК/день, коли вони йдуть поруч.</p>
+          <dl class="fm-stats"><div><dt>Спільний гекс</dt><dd>+5 ЗК/день</dd></div><div><dt>Поруч</dt><dd>+2,5 ЗК/день</dd></div></dl>
           <ul>
-            <li>See <a href="#passive-income">Passive income</a> for how zones are counted. In short: one payment per separate crossing, however long the crossing is.</li>
+            <li>Як рахуються зони, див. у розділі <a href="#passive-income">Пасивний дохід</a>. Коротко: одна виплата за кожен окремий перетин, хоч би яким довгим він був.</li>
           </ul>
-          <p class="fm-lore">The Deepdelve Mining Company discovered this effect by accident when a gas line ruptured underground. Instead of the expected explosion, they found the tunnel walls crusted with valuable crystals. They now send AG&amp;W a thank-you basket every quarter.</p>
+          <p class="fm-lore">Гірнича компанія «Глибокоріз» відкрила цей ефект випадково, коли під землею прорвало газову лінію. Замість очікуваного вибуху вони знайшли стіни тунелю, вкриті цінними кристалами. Тепер щокварталу вони надсилають AG&amp;W кошик з подякою.</p>
         </article>
 
         <article class="fm-entry" id="purification" data-keywords="arcana water filter upkeep discount cheaper">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#purification">Purification</a></h3><span class="badge beneficial">Beneficial</span></div>
-          <div class="fm-pair"><span class="mana arcana">Arcana</span><span class="plus">+</span><span class="mana water">Water</span></div>
-          <p class="fm-entry-sub">Arcana-infused water cleans out every Filter on the grid: upkeep is halved when the conduits share a hex, and cut by a quarter when they run side by side.</p>
-          <dl class="fm-stats"><div><dt>Stacked</dt><dd>−50% upkeep</dd></div><div><dt>Adjacent</dt><dd>−25% upkeep</dd></div></dl>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#purification">Очищення</a></h3><span class="badge beneficial">Корисна</span></div>
+          <div class="fm-pair"><span class="mana arcana">Аркана</span><span class="plus">+</span><span class="mana water">Вода</span></div>
+          <p class="fm-entry-sub">Насичена арканою вода прочищає кожен Фільтр у мережі: утримання зменшується вдвічі, коли канали ділять гекс, і на чверть, коли вони йдуть поруч.</p>
+          <dl class="fm-stats"><div><dt>Спільний гекс</dt><dd>−50% утримання</dd></div><div><dt>Поруч</dt><dd>−25% утримання</dd></div></dl>
           <ul>
-            <li>Discounts the upkeep of every <a href="components.html#filter">Filter</a> you own, wherever it is. The strongest zone counts. Filter tooltips show the discount as <code>(Purification -N%)</code>.</li>
-            <li>A Wizard Academy needs both arcana and water. Run those two lines together on the way in to set this up.</li>
+            <li>Знижує утримання кожного вашого <a href="components.html#filter">Фільтра</a>, хоч би де він стояв. Враховується найсильніша зона. Підказки Фільтрів показують знижку як <code>(Очищення -N%)</code>.</li>
+            <li>Академії чарівників потрібні і аркана, і вода. Проведіть ці дві лінії разом на підході, щоб отримати цю взаємодію.</li>
           </ul>
-          <p class="fm-lore">Wizard Academy researchers discovered that arcana-charged water spontaneously purifies itself, which they called 'a breakthrough in thaumaturgical sanitation.' The Sanitation Department called it 'finally, something useful from the wizard nerds.' Relations between the departments remain frosty.</p>
+          <p class="fm-lore">Дослідники Академії чарівників з’ясували, що заряджена арканою вода спонтанно очищується, і назвали це «проривом у тауматургійній санітарії». Санітарний департамент назвав це «нарешті щось корисне від цих ботанів-чарівників». Стосунки між відділами досі прохолодні.</p>
         </article>
 
         <article class="fm-entry" id="explosion-risk" data-keywords="fire gas explode explosion eruption hazard loss danger">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#explosion-risk">Explosion Risk</a></h3><span class="badge hazard">Hazard</span></div>
-          <div class="fm-pair"><span class="mana fire">Fire</span><span class="plus">+</span><span class="mana gas">Gas</span></div>
-          <p class="fm-entry-sub">Fire near gas conduits is dangerously volatile. Each reacting hex has a 3% chance per day to erupt and drain the lines through it: 30% energy loss when the conduits share a hex, 15% when they run side by side. Upgraded conduits take half. Long shared runs erupt often.</p>
-          <dl class="fm-stats"><div><dt>Chance</dt><dd>3%/day</dd></div><div><dt>Stacked loss</dt><dd>30%</dd></div><div><dt>Adjacent loss</dt><dd>15%</dd></div><div><dt>Upgraded</dt><dd>half</dd></div></dl>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#explosion-risk">Ризик вибуху</a></h3><span class="badge hazard">Небезпечна</span></div>
+          <div class="fm-pair"><span class="mana fire">Вогонь</span><span class="plus">+</span><span class="mana gas">Газ</span></div>
+          <p class="fm-entry-sub">Вогонь поруч із газовими каналами вкрай вибухонебезпечний. Кожен гекс реакції має 3% шансу на день вивергнутися й виснажити лінії, що крізь нього проходять: 30% втрат енергії, коли канали ділять гекс, 15%, коли вони йдуть поруч. Посилені канали зазнають половини. Довгі спільні ділянки вивергаються часто.</p>
+          <dl class="fm-stats"><div><dt>Шанс</dt><dd>3%/день</dd></div><div><dt>Втрати на спільному гексі</dt><dd>30%</dd></div><div><dt>Втрати поруч</dt><dd>15%</dd></div><div><dt>Посилені</dt><dd>половина</dd></div></dl>
           <ul>
-            <li>See <a href="#eruptions">Eruptions</a> below for exactly what gets hit.</li>
-            <li>A raw <a href="buildings.html#flare-pit">Flare Pit</a> line, or a merged fire + gas line, is a separate 3% roll on <em>every hex</em>. A 15-hex line erupts on roughly 37% of days.</li>
-            <li>Avoid it by keeping fire and gas at least two hexes apart, or by <a href="components.html#filter">filtering</a> one of them so it's insulated.</li>
-            <li>A <a href="buildings.html#goblin-bazaar">Goblin Bazaar</a> needs both fire and gas. Bring the two lines in from different directions so they never share or neighbor a hex on the way.</li>
+            <li>Що саме зачіпає виверження, див. нижче в розділі <a href="#eruptions">Виверження</a>.</li>
+            <li>Сира лінія від <a href="buildings.html#flare-pit">Факельної ями</a> або об’єднана лінія вогню + газу — це окремий шанс 3% на <em>кожному гексі</em>. Лінія завдовжки 15 гексів вивергається приблизно в 37% днів.</li>
+            <li>Щоб цього уникнути, тримайте вогонь і газ щонайменше за два гекси один від одного або <a href="components.html#filter">відфільтруйте</a> один із них, щоб він був ізольований.</li>
+            <li><a href="buildings.html#goblin-bazaar">Гоблінському базару</a> потрібні і вогонь, і газ. Заведіть дві лінії з різних боків, щоб дорогою вони ніколи не ділили гекс і не йшли поруч.</li>
           </ul>
-          <p class="fm-lore">AG&amp;W Safety Regulation 7.4.1 states: 'Under no circumstances shall fire and gas conduits be routed alongside (and NEVER atop) one another.' AG&amp;W Safety Incident Report 7.4.1a through 7.4.1z document every time someone ignored this regulation. The filing cabinet is fireproof.</p>
+          <p class="fm-lore">Правило безпеки AG&amp;W 7.4.1 проголошує: «За жодних обставин канали вогню й газу не прокладаються поруч — і НІКОЛИ один поверх одного». Звіти про інциденти з безпеки AG&amp;W 7.4.1a–7.4.1z документують кожен випадок, коли хтось знехтував цим правилом. Шафа для документів вогнетривка.</p>
         </article>
 
         <article class="fm-entry" id="steam-clouds" data-keywords="fire water steam fog revenue penalty meter readers">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#steam-clouds">Steam Clouds</a></h3><span class="badge hazard">Hazard</span></div>
-          <div class="fm-pair"><span class="mana fire">Fire</span><span class="plus">+</span><span class="mana water">Water</span></div>
-          <p class="fm-entry-sub">Fire and water make a fog that rolls down the line. AG&amp;W's meter readers can't find the customers' mana meters, so some are skipped: −20% revenue when the conduits share a hex, −10% when they run side by side.</p>
-          <dl class="fm-stats"><div><dt>Stacked</dt><dd>−20% revenue</dd></div><div><dt>Adjacent</dt><dd>−10% revenue</dd></div></dl>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#steam-clouds">Хмари пари</a></h3><span class="badge hazard">Небезпечна</span></div>
+          <div class="fm-pair"><span class="mana fire">Вогонь</span><span class="plus">+</span><span class="mana water">Вода</span></div>
+          <p class="fm-entry-sub">Вогонь і вода утворюють туман, що котиться вздовж лінії. Контролери AG&amp;W не можуть знайти в клієнтів лічильник мани, тож деяких пропускають: −20% доходу, коли канали ділять гекс, −10%, коли вони йдуть поруч.</p>
+          <dl class="fm-stats"><div><dt>Спільний гекс</dt><dd>−20% доходу</dd></div><div><dt>Поруч</dt><dd>−10% доходу</dd></div></dl>
           <ul>
-            <li><strong>Every customer fed through the fog pays less.</strong> That's any customer at the end of either conduit in the zone, including customers further down the line through a Relay, Splitter, Battery or Transformer. It hits whatever type the customer receives, not just fire and water.</li>
-            <li>A customer in several fog zones takes the worst one; they don't add up. The penalty applies on top of any revenue bonus.</li>
-            <li><a href="components.html#insulated-conduits">Filtered conduits</a> are immune, as with every reaction.</li>
-            <li>The customer's tooltip shows it as <code>Interaction: -20% revenue (Steam Clouds)</code>. Wizard Academies need both fire and water, so bring those two lines in from different directions.</li>
+            <li><strong>Кожен клієнт, якого живлять крізь туман, платить менше.</strong> Це будь-який клієнт на кінці будь-якого з двох каналів у зоні, зокрема й клієнти далі по лінії за Ретранслятором, Гілкувачем, Акумулятором чи Трансформатором. Штраф стосується будь-якого типу, який отримує клієнт, а не лише вогню й води.</li>
+            <li>Клієнт у кількох зонах туману зазнає штрафу лише найгіршої з них: вони не додаються. Штраф застосовується поверх будь-якого бонусу до доходу.</li>
+            <li><a href="components.html#insulated-conduits">Відфільтровані канали</a> від цього захищені, як і від будь-якої реакції.</li>
+            <li>Підказка клієнта показує це як <code>Взаємодія: -20% доходу (Хмари пари)</code>. Академіям чарівників потрібні і вогонь, і вода, тож заводьте ці дві лінії з різних боків.</li>
           </ul>
-          <p class="fm-lore">The steam is mostly harmless. Residents near affected junctions have complained about perpetual fog, damp laundry, and an inability to see their own front doors. The tourism board, however, markets the area as 'Mystical Mist Valley' and charges admission.</p>
+          <p class="fm-lore">Пара здебільшого нешкідлива. Мешканці біля уражених розв’язок скаржаться на вічний туман, вологу білизну й неможливість побачити власні вхідні двері. Утім, туристичне бюро рекламує місцевість як «Містичну долину туманів» і бере плату за вхід.</p>
         </article>
 
         <article class="fm-entry" id="magma-vents" data-keywords="earth fire magma dwarven forge revenue eruption mixed">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#magma-vents">Magma Vents</a></h3><span class="badge mixed">Mixed</span></div>
-          <div class="fm-pair"><span class="mana earth">Earth</span><span class="plus">+</span><span class="mana fire">Fire</span></div>
-          <p class="fm-entry-sub">Fire superheating earth creates volatile magma vents. Dwarven Forges within 3 hexes of where the lines meet earn more revenue, and each reacting hex has a 2% chance per day to erupt: +30% revenue and 15% eruption loss when the conduits share a hex, +15% and 7.5% when they run side by side. Upgraded conduits take half the loss.</p>
-          <dl class="fm-stats"><div><dt>Forge bonus</dt><dd>+30% / +15%</dd></div><div><dt>Chance</dt><dd>2%/day</dd></div><div><dt>Stacked loss</dt><dd>15%</dd></div><div><dt>Adjacent loss</dt><dd>7.5%</dd></div></dl>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#magma-vents">Магмові жерла</a></h3><span class="badge mixed">Змішана</span></div>
+          <div class="fm-pair"><span class="mana earth">Земля</span><span class="plus">+</span><span class="mana fire">Вогонь</span></div>
+          <p class="fm-entry-sub">Вогонь, що розпікає землю, утворює нестабільні магмові жерла. Гномські кузні в радіусі 3 гексів від місця зустрічі ліній отримують більший дохід, а кожен гекс реакції має 2% шансу на день вивергнутися: +30% доходу і 15% втрат від виверження, коли канали ділять гекс, +15% і 7,5%, коли вони йдуть поруч. Посилені канали зазнають половини втрат.</p>
+          <dl class="fm-stats"><div><dt>Бонус кузні</dt><dd>+30% / +15%</dd></div><div><dt>Шанс</dt><dd>2%/день</dd></div><div><dt>Втрати на спільному гексі</dt><dd>15%</dd></div><div><dt>Втрати поруч</dt><dd>7,5%</dd></div></dl>
           <ul>
-            <li>The revenue bonus applies to <a href="buildings.html#dwarven-forge">Dwarven Forges</a> within 3 hexes of the zone's center (+30% stacked, +15% adjacent).</li>
-            <li>A Dwarven Forge needs fire and earth. Run those two lines together on the way in to earn the bonus, and accept that they can erupt; bring them in from different directions to avoid it.</li>
-            <li>A raw <a href="buildings.html#caldera">Caldera</a> line, or a merged fire + earth line, is Magma Vents along its whole length.</li>
+            <li>Бонус до доходу діє на <a href="buildings.html#dwarven-forge">Гномські кузні</a> в радіусі 3 гексів від центру зони (+30% на спільному гексі, +15% поруч).</li>
+            <li>Гномській кузні потрібні вогонь і земля. Проведіть ці дві лінії разом на підході, щоб отримати бонус, і змиріться з тим, що вони можуть вивергатися; щоб цього уникнути, заведіть їх із різних боків.</li>
+            <li>Сира лінія від <a href="buildings.html#caldera">Кальдери</a> або об’єднана лінія вогню + землі — це Магмові жерла по всій довжині.</li>
           </ul>
-          <p class="fm-lore">The first magma vent eruption was mistaken for a dragon attack. After the town guard spent three hours shooting arrows at a crack in the ground, AG&amp;W dispatched an engineer who explained the situation. The guard captain still insists it was 'a very flat dragon.'</p>
+          <p class="fm-lore">Перше виверження магмового жерла сплутали з нападом дракона. Після того як міська варта три години стріляла з луків у тріщину в землі, AG&amp;W надіслала інженера, який пояснив ситуацію. Капітан варти досі наполягає, що то був «дуже плаский дракон».</p>
         </article>
 
         <article class="fm-entry" id="mineral-springs" data-keywords="gas water passive income money healing bathhouse">
-          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#mineral-springs">Mineral Springs</a></h3><span class="badge beneficial">Beneficial</span></div>
-          <div class="fm-pair"><span class="mana gas">Gas</span><span class="plus">+</span><span class="mana water">Water</span></div>
-          <p class="fm-entry-sub">Gas bubbling up through water leaves mineral-laden springs. Each contiguous zone pays income however long it runs: 3 GC/day when the conduits share a hex, 1.5 GC/day when they run side by side.</p>
-          <dl class="fm-stats"><div><dt>Stacked</dt><dd>+3gc/day</dd></div><div><dt>Adjacent</dt><dd>+1.5gc/day</dd></div></dl>
+          <div class="fm-entry-head"><h3><a class="fm-anchor" href="#mineral-springs">Мінеральні джерела</a></h3><span class="badge beneficial">Корисна</span></div>
+          <div class="fm-pair"><span class="mana gas">Газ</span><span class="plus">+</span><span class="mana water">Вода</span></div>
+          <p class="fm-entry-sub">Газ, що бурлить крізь воду, лишає по собі мінеральні джерела. Кожна суцільна зона приносить дохід незалежно від довжини: 3 ЗК/день, коли канали ділять гекс, 1,5 ЗК/день, коли вони йдуть поруч.</p>
+          <dl class="fm-stats"><div><dt>Спільний гекс</dt><dd>+3 ЗК/день</dd></div><div><dt>Поруч</dt><dd>+1,5 ЗК/день</dd></div></dl>
           <ul>
-            <li>Paid once per separate crossing. See <a href="#passive-income">Passive income</a>.</li>
+            <li>Платиться раз за кожен окремий перетин. Див. <a href="#passive-income">Пасивний дохід</a>.</li>
           </ul>
-          <p class="fm-lore">When a gas conduit leaked into the Clearwater Reservoir, locals braced for disaster. Instead, the water developed remarkable healing properties. The local bathhouse now charges fifty gold per soak, and AG&amp;W receives a modest licensing fee for what they officially classify as 'controlled infrastructure synergy.'</p>
+          <p class="fm-lore">Коли газовий канал дав протікання в Ясноводне Водосховище, місцеві приготувалися до катастрофи. Натомість вода набула дивовижних цілющих властивостей. Місцева купальня тепер бере п’ятдесят золотих за занурення, а AG&amp;W отримує скромний ліцензійний збір за те, що офіційно класифікує як «контрольовану інфраструктурну синергію».</p>
         </article>
       </div>
 
-      <h2 id="eruptions">Eruptions</h2>
-      <p><a href="#explosion-risk">Explosion Risk</a> and <a href="#magma-vents">Magma Vents</a> can erupt. Here's exactly how:</p>
+      <h2 id="eruptions">Виверження</h2>
+      <p><a href="#explosion-risk">Ризик вибуху</a> і <a href="#magma-vents">Магмові жерла</a> можуть вивергатися. Ось як саме:</p>
       <ul>
-        <li>Each hazard zone rolls <strong>once per day</strong>. The chance (3% or 2%) is the same at full and half strength; only the size of the loss is halved for adjacent conduits.</li>
-        <li>When a zone erupts, <strong>every conduit passing through it</strong> loses that share of its flow, whatever type it carries. A water line that happens to cross a fire + gas zone gets hit too.</li>
-        <li>The loss lasts until the next day's check. Affected lines flash red, the screen shakes, and a <code>[HAZARD] Eruption!</code> notice tells you how many conduits lost energy and how much. A hit conduit's tooltip shows <code>Eruption: -N% this cycle</code>, separate from its distance loss.</li>
-        <li><a href="components.html#upgraded-conduits">Upgraded conduits</a> are hardened and take half the loss: 15% instead of 30% in an Explosion Risk zone, 7.5% instead of 15% in Magma Vents. <a href="components.html#insulated-conduits">Insulated conduits</a> take none.</li>
-        <li>A <a href="components.html#battery">Battery</a> downstream of a conduit that erupted covers the dip from its charge.</li>
-        <li>Every hex of a long line is its own zone with its own roll. The chance that <em>something</em> erupts on a given day climbs quickly with length: about 37% per day for a 15-hex raw fire + gas line.</li>
+        <li>Кожна небезпечна зона перевіряється на виверження <strong>раз на день</strong>. Шанс (3% або 2%) однаковий за повної й половинної сили; для каналів поруч удвічі менший лише розмір втрат.</li>
+        <li>Коли зона вивергається, <strong>кожен канал, що крізь неї проходить</strong>, втрачає цю частку свого потоку, хоч би який тип він ніс. Водяна лінія, що випадково перетинає зону вогню + газу, теж зазнає удару.</li>
+        <li>Втрати тривають до перевірки наступного дня. Уражені лінії блимають червоним, екран трясеться, а повідомлення <code>[НЕБЕЗПЕКА] Виверження!</code> показує, скільки каналів утратили енергію і скільки саме. Підказка ураженого каналу показує <code>Виверження: -N% цього циклу</code> окремо від втрат через відстань.</li>
+        <li><a href="components.html#upgraded-conduits">Посилені канали</a> загартовані й зазнають половини втрат: 15% замість 30% у зоні Ризику вибуху, 7,5% замість 15% у Магмових жерлах. <a href="components.html#insulated-conduits">Ізольовані канали</a> не втрачають нічого.</li>
+        <li><a href="components.html#battery">Акумулятор</a>, що стоїть далі по лінії за каналом із виверженням, покриває спад зі свого заряду.</li>
+        <li>Кожен гекс довгої лінії — окрема зона з окремою перевіркою. Шанс, що в певний день <em>щось</em> вивергнеться, швидко зростає з довжиною: близько 37% на день для сирої лінії вогню + газу завдовжки 15 гексів.</li>
       </ul>
       <!-- fig:eruption -->
       <!-- /fig:eruption -->
       <!-- fig:eruption-tip -->
-      <figure class="fm-figure" id="fig-eruption-tip"><div class="fm-shot" style="max-width:421px"><img src="../../assets/images/field-manual/fm-eruption-tip.webp" width="421" height="252" alt="Fire conduit tooltip showing minus 30 percent from the eruption." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 421 252" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="96" y="131" width="177" height="28" rx="4"/><rect class="fm-co-box" x="96" y="131" width="177" height="28" rx="4"/><rect class="fm-co-halo" x="96" y="156" width="312" height="28" rx="4"/><rect class="fm-co-box" x="96" y="156" width="312" height="28" rx="4"/><rect class="fm-co-halo" x="96" y="206" width="150" height="28" rx="4"/><rect class="fm-co-box" x="96" y="206" width="150" height="28" rx="4"/><g class="fm-co-badge"><circle cx="83" cy="145" r="11"/><text x="83" y="145" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="83" cy="170" r="11"/><text x="83" y="170" font-size="16">2</text></g><g class="fm-co-badge"><circle cx="83" cy="220" r="11"/><text x="83" y="220" font-size="16">3</text></g></svg></div><figcaption><p>An eruption shows on the conduit's tooltip, separate from its distance loss.</p><ol class="fm-callouts" role="list"><li><span>Distance loss</span></li><li><span>Eruption loss, shown separately</span></li><li><span>The zone it's in</span></li></ol></figcaption></figure>
+      <figure class="fm-figure" id="fig-eruption-tip"><div class="fm-shot" style="max-width:421px"><img src="../../assets/images/field-manual/fm-eruption-tip.webp" width="421" height="252" alt="Підказка вогняного каналу показує мінус 30 відсотків через виверження." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 421 252" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="96" y="131" width="177" height="28" rx="4"/><rect class="fm-co-box" x="96" y="131" width="177" height="28" rx="4"/><rect class="fm-co-halo" x="96" y="156" width="312" height="28" rx="4"/><rect class="fm-co-box" x="96" y="156" width="312" height="28" rx="4"/><rect class="fm-co-halo" x="96" y="206" width="150" height="28" rx="4"/><rect class="fm-co-box" x="96" y="206" width="150" height="28" rx="4"/><g class="fm-co-badge"><circle cx="83" cy="145" r="11"/><text x="83" y="145" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="83" cy="170" r="11"/><text x="83" y="170" font-size="16">2</text></g><g class="fm-co-badge"><circle cx="83" cy="220" r="11"/><text x="83" y="220" font-size="16">3</text></g></svg></div><figcaption><p>Виверження видно в підказці каналу, окремо від втрат через відстань.</p><ol class="fm-callouts" role="list"><li><span>Втрати на відстані</span></li><li><span>Втрати від виверження, показані окремо</span></li><li><span>Зона, у якій він перебуває</span></li></ol></figcaption></figure>
       <!-- /fig:eruption-tip -->
-      <div class="fm-note warn"><span class="fm-note-label">Why it matters</span><p>A one-day 30% loss can drop a customer below its need, which costs revenue and breaks a Contentment streak. If an operation's goal is a long streak, a fire + gas crossing is a lottery ticket you don't want.</p></div>
+      <div class="fm-note warn"><span class="fm-note-label">Чому це важливо</span><p>Одноденна втрата 30% може опустити клієнта нижче його потреби, а це коштує доходу й обриває серію задоволеності. Якщо мета операції — довга серія, перетин вогню й газу — це лотерейний квиток, який вам не потрібен.</p></div>
 
-      <h2 id="passive-income">Passive income</h2>
-      <p><a href="#mineral-deposits">Mineral Deposits</a> and <a href="#mineral-springs">Mineral Springs</a> pay a flat daily amount per <strong>contiguous zone</strong>:</p>
+      <h2 id="passive-income">Пасивний дохід</h2>
+      <p><a href="#mineral-deposits">Мінеральні родовища</a> і <a href="#mineral-springs">Мінеральні джерела</a> платять фіксовану суму на день за кожну <strong>суцільну зону</strong>:</p>
       <ul>
-        <li>Zones that touch each other count as one, paid once at the strongest strength among them. Two lines sharing a 20-hex stretch get paid once, the same as a single crossing. So does a 20-hex merged earth + gas trunk.</li>
-        <li>Separate crossings that don't touch are paid separately. To earn more, make more distinct crossings.</li>
-        <li>A <code>[TREASURY]</code> notice reminds you of your passive income every 5 days.</li>
+        <li>Зони, що торкаються одна одної, рахуються як одна й оплачуються раз — за найсильнішою реакцією серед них. Дві лінії зі спільною ділянкою в 20 гексів отримують одну виплату, як і за один перетин. Так само й об’єднана магістраль землі + газу завдовжки 20 гексів.</li>
+        <li>Окремі перетини, що не торкаються, оплачуються окремо. Щоб заробити більше, створюйте більше окремих перетинів.</li>
+        <li>Повідомлення <code>[СКАРБНИЦЯ]</code> кожні 5 днів нагадує про ваш пасивний дохід.</li>
       </ul>
 
-      <h2 id="discovery">Unlocking entries in the in-game manual</h2>
-      <p>The in-game Field Manual (<kbd>C</kbd>) starts with every interaction <strong>[WARDED]</strong>. An entry unseals when:</p>
+      <h2 id="discovery">Відкриття розділів у Польовому посібнику гри</h2>
+      <p>Польовий посібник у грі (<kbd>C</kbd>) спочатку показує кожну взаємодію як <strong>[ПІД ЗАХИСТОМ]</strong>. Розділ відкривається, коли:</p>
       <ul>
-        <li>you start an operation where both of its mana types are present, or</li>
-        <li>the reaction happens on your grid for the first time, which also posts a <code>[FIELD.SCAN]</code> or <code>[HAZARD]</code> notice.</li>
+        <li>ви починаєте операцію, де є обидва її типи мани, або</li>
+        <li>реакція вперше виникає у вашій мережі — тоді ж з’являється повідомлення <code>[ПОЛЕ.СКАН]</code> або <code>[НЕБЕЗПЕКА]</code>.</li>
       </ul>
-      <p>Since all five types appear together by the fifth operation, the full set is usually unsealed by then. Unsealed entries stay unsealed.</p>
-      <nav class="fm-pager" aria-label="Previous and next page">
-        <a class="prev" href="components.html"><span>← Previous</span>Components &amp; Conduits</a>
-        <a class="next" href="controls.html"><span>Next →</span>Controls</a>
+      <p>Оскільки всі п’ять типів трапляються разом уже до п’ятої операції, повний набір зазвичай відкрито саме тоді. Відкриті розділи так і лишаються відкритими.</p>
+      <nav class="fm-pager" aria-label="Попередня й наступна сторінки">
+        <a class="prev" href="components.html"><span>← Назад</span>Компоненти й канали</a>
+        <a class="next" href="controls.html"><span>Далі →</span>Керування</a>
       </nav>
     </main>
   </div>
 
   <footer class="site-footer">
-    <p>Field Manual written for <em>Arcana, Gas &amp; Waterworks Inc.</em> version 1.1.0 · <a href="../">agw-game.com</a></p>
-    <p>© 2026 Shawn Rider <em>"Games for people who play."</em></p>
+    <p>Польовий посібник написано для <em>ТОВ «Аркана, Газ і Водоканал»</em>, версія 1.1.0 · <a href="../">agw-game.com</a></p>
+    <p>© 2026 Shawn Rider <em>«Ігри для тих, хто грає».</em></p>
   </footer>
 
   <!-- Text for the scripts (../lang.js); tools/l10n_site.py translates it -->
   <template id="l10n-js">
-    <p data-k="fm.table">Table</p>
-    <p data-k="fm.table_scrolls">{table} (scrolls sideways)</p>
-    <p data-k="fm.scroll_hint">Scroll sideways for more columns</p>
-    <p data-k="fm.no_results">No entries found. Try another word.</p>
-    <p data-k="fm.no_results_announce">No entries found.</p>
-    <p data-k="fm.results.one">{n} result. Press the down arrow to browse it.</p>
-    <p data-k="fm.results.other">{n} results. Press the down arrow to browse them.</p>
+    <p data-k="fm.table">Таблиця</p>
+    <p data-k="fm.table_scrolls">{table} (прокручується вбік)</p>
+    <p data-k="fm.scroll_hint">Прокрутіть убік, щоб побачити інші стовпці</p>
+    <p data-k="fm.no_results">Нічого не знайдено. Спробуйте інше слово.</p>
+    <p data-k="fm.no_results_announce">Нічого не знайдено.</p>
+    <p data-k="fm.results.one">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
+    <p data-k="fm.results.other">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.few">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.many">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
   </template>
 
   <script src="../../lang.js"></script>

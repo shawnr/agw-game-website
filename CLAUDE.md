@@ -24,3 +24,11 @@ or to a script's strings, run `build`, then `check`, and commit
 - Paths in scripts must work from `/uk/` too (see `wynnamp.js`'s `BASE`).
 - The Field Manual screenshots are captured by the game's `fm_shots` test
   (`fm-shots/README.md`).
+- Text only a translation shows: put it in the English page with
+  `data-l10n-only="uk" hidden` (the build drops `hidden` for that language).
+  `"@page.review_note"` in `l10n/uk.json` adds a note at the top of every
+  Ukrainian page; delete the key to remove it.
+- Numbers alone in a text node ("1.5" in a table cell) get the language's
+  decimal mark at build time (`LANGS[...]["decimal"]`).
+- `l10n/uk.from_game.json`: pieces copied from the game's reviewed text
+  (not counted toward the reviewer's bounty).

@@ -53,7 +53,7 @@ SITE = "https://agw-game.com"
 
 LANGS = {
     # code: (og:locale, link text shown on the OTHER language's pages)
-    "uk": {"locale": "uk_UA", "name": "Українська"},
+    "uk": {"locale": "uk_UA", "name": "Українська", "decimal": ","},
 }
 EN = {"locale": "en_US", "name": "English"}
 
@@ -87,6 +87,21 @@ MANAGED_RE = re.compile(r"<!-- l10n:(\w+) -->.*?<!-- /l10n:\1 -->", re.S)
 
 
 # ---------------------------------------------------------------- helpers
+
+PAGE_EXTRA = "@page."   # uk.json keys placed in the page, not in the script template
+
+
+NUMBER_ONLY_RE = re.compile(r"^(\s*[+\-\u2212]?\d+)\.(\d+%?\s*)$")
+
+
+def local_number(text, lang):
+    """A text node that is only a decimal number (table cells: "1.5", "+12.5%")
+    gets the language's decimal mark. Text with words goes through uk.json."""
+    mark = LANGS.get(lang, {}).get("decimal")
+    if mark:
+        return NUMBER_ONLY_RE.sub(lambda m: m.group(1) + mark + m.group(2), text)
+    return text
+
 
 def has_letter(s):
     return bool(LETTER_RE.search(s))
@@ -465,7 +480,12 @@ class Page:
                         return SITE + "/" + posixpath.normpath(
                             posixpath.join(posixpath.dirname(self.rel), value))
                 return None
-            return rewrite_tag(t, fn)
+            src = rewrite_tag(t, fn)
+            # Text only some languages show: the English source carries it
+            # `hidden` with data-l10n-only="uk"; that language drops the flag.
+            if (t.attrs or {}).get("data-l10n-only") == lang:
+                src = re.sub(r'\s+hidden(?:="[^"]*")?(?=[\s/>])', "", src, count=1)
+            return src
 
         seg_at = {s[0]: s for s in self.segments}
         out = []
@@ -481,7 +501,7 @@ class Page:
             if t.kind == "managed":
                 out.append(managed(t.mname))
             elif t.kind == "text":
-                out.append(t.src)
+                out.append(local_number(t.src, lang))
             elif t.kind == "raw" and t.src[:7].lower() == "<script":
                 out.append(re.sub(r'^(<script\b[^>]*?\bsrc=")([^"]*)(")',
                                   lambda m: m.group(1) + rebase_url(m.group(2), self.rel, lang) + m.group(3),
@@ -491,7 +511,15 @@ class Page:
             i += 1
         text = "".join(out)
         extras = "".join('<p data-k="%s">%s</p>' % (k[1:], esc_text(v))
-                         for k, v in sorted(tr.items()) if k.startswith("@") and v)
+                         for k, v in sorted(tr.items())
+                         if k.startswith("@") and v and not k.startswith(PAGE_EXTRA))
+        # "@page.review_note": a one-line note at the top of every page in
+        # this language (the draft is published before the reviewer's pass).
+        note = tr.get(PAGE_EXTRA + "review_note")
+        if note:
+            text = re.sub(r'(<body\b[^>]*>)',
+                          lambda m: m.group(1) + '\n  <p class="l10n-review-note" role="note">%s</p>' % esc_text(note),
+                          text, count=1, flags=re.I)
         if extras:
             text = re.sub(r'(<template id="l10n-js">.*?)(\s*</template>)',
                           lambda m: m.group(1) + extras + m.group(2), text, count=1, flags=re.S)

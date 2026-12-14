@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Play — AG&amp;W Field Manual</title>
-  <meta name="description" content="How to play Arcana, Gas &amp; Waterworks Inc.: operations, building conduits, capacity and distance, money, customer satisfaction, and winning.">
-  <meta property="og:title" content="How to Play — AG&amp;W Field Manual">
-  <meta property="og:description" content="How to play Arcana, Gas &amp; Waterworks Inc.: operations, building conduits, capacity and distance, money, customer satisfaction, and winning.">
+  <title>Як грати — Польовий посібник AG&amp;W</title>
+  <meta name="description" content="Як грати в «Аркана, Газ і Водоканал» (AG&amp;W Inc.): операції, будівництво каналів, пропускна здатність і відстань, гроші, задоволеність клієнтів і перемога.">
+  <meta property="og:title" content="Як грати — Польовий посібник AG&amp;W">
+  <meta property="og:description" content="Як грати в «Аркана, Газ і Водоканал» (AG&amp;W Inc.): операції, будівництво каналів, пропускна здатність і відстань, гроші, задоволеність клієнтів і перемога.">
   <meta property="og:image" content="https://agw-game.com/assets/images/capsule-header.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://agw-game.com/uk/field-manual/how-to-play.html">
@@ -26,225 +26,226 @@
   <!-- /l10n:head -->
 </head>
 <body class="fm">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="l10n-review-note" role="note">Український переклад сайту ще проходить вичитку.</p>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
   <div class="scanlines" aria-hidden="true"></div>
 
   <header class="fm-topbar">
     <a class="fm-home" href="../"><img src="../../assets/images/icon.png" alt="" width="28" height="28">AG&amp;W Inc.</a>
-    <a class="fm-topbar-title" href="./">Field Manual</a>
-    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Play on Steam]</a>
+    <a class="fm-topbar-title" href="./">Польовий посібник</a>
+    <a class="fm-steam" href="https://store.steampowered.com/app/4476220/Arcana_Gas__Waterworks_Inc/" target="_blank" rel="noopener">[Грати в Steam]</a>
     <!-- l10n:switch --><a class="lang-switch" href="../../field-manual/how-to-play.html" hreflang="en" lang="en">English</a><!-- /l10n:switch -->
-    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Contents</button>
+    <button class="fm-menu-btn" type="button" aria-expanded="false" aria-controls="fm-sidebar">Зміст</button>
   </header>
 
   <div class="fm-layout">
     <aside class="fm-sidebar" id="fm-sidebar">
       <div class="fm-search" role="search">
-        <label for="fm-search-input">Search the manual</label>
-        <input id="fm-search-input" type="search" placeholder="relay, upkeep, eruption…" autocomplete="off" spellcheck="false">
-        <ul class="fm-results" id="fm-search-results" aria-label="Search results" hidden></ul>
+        <label for="fm-search-input">Пошук у посібнику</label>
+        <input id="fm-search-input" type="search" placeholder="ретранслятор, утримання, виверження…" autocomplete="off" spellcheck="false">
+        <ul class="fm-results" id="fm-search-results" aria-label="Результати пошуку" hidden></ul>
         <p class="sr-only" id="fm-search-status" aria-live="polite"></p>
       </div>
-      <nav class="fm-nav" aria-label="Field Manual">
-        <p class="fm-nav-heading">Contents</p>
+      <nav class="fm-nav" aria-label="Польовий посібник">
+        <p class="fm-nav-heading">Зміст</p>
         <ol>
-          <li><a href="index.html">Overview</a></li>
-          <li><a href="how-to-play.html" aria-current="page">How to Play</a></li>
-          <li><a href="mana.html">Energy Types</a></li>
-          <li><a href="buildings.html">Sources &amp; Customers</a></li>
-          <li><a href="components.html">Components &amp; Conduits</a></li>
-          <li><a href="interactions.html">Interactions</a></li>
-          <li><a href="controls.html">Controls</a></li>
-          <li><a href="tips.html">Tips &amp; Troubleshooting</a></li>
+          <li><a href="index.html">Огляд</a></li>
+          <li><a href="how-to-play.html" aria-current="page">Як грати</a></li>
+          <li><a href="mana.html">Типи енергії</a></li>
+          <li><a href="buildings.html">Джерела й клієнти</a></li>
+          <li><a href="components.html">Компоненти й канали</a></li>
+          <li><a href="interactions.html">Взаємодії</a></li>
+          <li><a href="controls.html">Керування</a></li>
+          <li><a href="tips.html">Поради й розв’язання проблем</a></li>
         </ol>
       </nav>
     </aside>
 
     <main class="fm-content" id="main" tabindex="-1">
-      <p class="fm-crumb">Field Manual</p>
-      <h1>How to Play</h1>
-      <p class="fm-lede">You work for AG&amp;W Inc., the realm's mana utility. Each operation drops you onto a hex map with mana sources on one side and customers who need that mana on the other. Connect them, stay on budget, and keep everyone happy long enough for Dispatch to call it a success.</p>
+      <p class="fm-crumb">Польовий посібник</p>
+      <h1>Як грати</h1>
+      <p class="fm-lede">Ви працюєте в AG&amp;W Inc., що постачає ману всьому королівству. Кожна операція закидає вас на гексову карту: з одного боку джерела мани, з другого — клієнти, яким ця мана потрібна. З’єднайте їх, тримайтеся в межах бюджету і тримайте всіх задоволеними достатньо довго, щоб Диспетчерська визнала справу успішною.</p>
 
-      <h2 id="operations">Operations</h2>
-      <p>The campaign is made of <strong>19 operations</strong> across six career tiers, from Probationary Line Technician to Chief of Reclamation. Each one is a hand-built region with its own map, starting budget, credit limit and goal. You start each operation from your desk in the AG&amp;W terminal, and each one opens with a briefing memo from Dispatch that tells you what's expected.</p>
-      <p>Early operations teach one idea at a time. New components unlock as you go: Relay Stations and Splitters, then Transformers and Batteries, then Filters and conduit upgrades. The <a href="components.html#unlocks">unlock table</a> lists when each one arrives. An operation that introduces a component is built so that you need it to win.</p>
-      <p id="hints">The campaign also shows <strong>field hints</strong>: short popups that explain a mechanic the first time it matters, and nudges when you seem stuck. From The Resistance Begins on, the stuck nudges arrive as notifications only, and Freelance, Contract of the Day and Form 27-B jobs show none. Turn them off in Settings with <strong>Field Hints</strong>.</p>
-      <p>You can replay any completed operation from the Archives to improve your best day. Replays don't change your career progress.</p>
+      <h2 id="operations">Операції</h2>
+      <p>Кампанія складається з <strong>19 операцій</strong> на шести кар’єрних щаблях — від техніка лінії на випробувальному терміні до начальника повернення. Кожна — це створений вручну регіон із власною картою, початковим бюджетом, кредитним лімітом і метою. Кожну операцію ви починаєте зі свого робочого місця в терміналі AG&amp;W, і кожна відкривається службовою запискою від Диспетчерської з поясненням, чого від вас чекають.</p>
+      <p>Перші операції вчать однієї ідеї за раз. Нові компоненти відкриваються поступово: Ретрансляційні станції й Гілкувачі, потім Трансформатори й Акумулятори, потім Фільтри та посилення каналів. Коли з’являється кожен, показує <a href="components.html#unlocks">таблиця відкриття</a>. Операцію, що знайомить із компонентом, побудовано так, що без нього не перемогти.</p>
+      <p id="hints">Кампанія також показує <strong>польові підказки</strong>: короткі вікна, що пояснюють механіку, коли вона вперше стає важливою, і підштовхують, коли здається, що ви застрягли. Починаючи з операції «Рух починається», такі підштовхування приходять лише сповіщеннями, а в позаштатних операціях, Контракті дня та завданнях із Форми 27-Б їх немає зовсім. Вимкнути їх можна в Налаштуваннях: <strong>Польові підказки</strong>.</p>
+      <p>Будь-яку завершену операцію можна переграти з Архіву, щоб покращити рекорд. Повторні проходження не змінюють кар’єрного прогресу.</p>
 
-      <h2 id="the-map">The map</h2>
-      <p>Operations take place on a hex grid. Terrain is decoration; you can build across any of it. You'll find three kinds of buildings:</p>
+      <h2 id="the-map">Карта</h2>
+      <p>Операції відбуваються на гексовій сітці. Рельєф — лише декорація: будувати можна будь-де. На карті є три види будівель:</p>
       <ul>
-        <li><strong>Sources</strong> produce mana. A standard source makes <span class="num">30</span> mana of one type per day.</li>
-        <li><strong>Customers</strong> need one or more mana types and pay for what they receive.</li>
-        <li><strong>Hybrids</strong> need some mana and produce another kind, but only while all of their own needs are met.</li>
+        <li><strong>Джерела</strong> виробляють ману. Стандартне джерело дає <span class="num">30</span> мани одного типу на день.</li>
+        <li><strong>Клієнти</strong> потребують одного або кількох типів мани й платять за те, що отримують.</li>
+        <li><strong>Гібриди</strong> потребують певної мани й виробляють ману іншого типу, але лише поки задоволено всі їхні власні потреби.</li>
       </ul>
-      <p id="mana-unit">Every type of magical energy is measured in <strong>mana</strong>. Arcana, fire, water, earth and gas all use the same unit, so 15 mana of fire and 15 mana of water are the same amount. Production, needs and conduit capacity are all counted in mana per day.</p>
+      <p id="mana-unit">Кожен тип магічної енергії вимірюють у <strong>мані</strong>. Аркана, вогонь, вода, земля і газ мають одну одиницю, тож 15 мани вогню і 15 мани води — однакова кількість. Виробіток, потреби й пропускну здатність каналів рахують у мані на день.</p>
       <!-- fig:map -->
-      <figure class="fm-figure" id="fig-map"><div class="fm-shot" style="max-width:1280px"><img src="../../assets/images/field-manual/fm-map.webp" width="1280" height="720" alt="Hex map of an operation with labelled sources, customers, hybrids, conduits, a splitter and transformer, and the goal bar, budget readout, speed button, Info tab and minimap." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 1280 720" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="145" y="133" width="47" height="47" rx="4"/><rect class="fm-co-box" x="145" y="133" width="47" height="47" rx="4"/><rect class="fm-co-halo" x="352" y="184" width="47" height="47" rx="4"/><rect class="fm-co-box" x="352" y="184" width="47" height="47" rx="4"/><rect class="fm-co-halo" x="559" y="236" width="43" height="43" rx="4"/><rect class="fm-co-box" x="559" y="236" width="43" height="43" rx="4"/><rect class="fm-co-halo" x="568" y="268" width="26" height="19" rx="4"/><rect class="fm-co-box" x="568" y="268" width="26" height="19" rx="4"/><rect class="fm-co-halo" x="649" y="289" width="40" height="40" rx="4"/><rect class="fm-co-box" x="649" y="289" width="40" height="40" rx="4"/><rect class="fm-co-halo" x="797" y="238" width="40" height="40" rx="4"/><rect class="fm-co-box" x="797" y="238" width="40" height="40" rx="4"/><rect class="fm-co-halo" x="764" y="388" width="47" height="47" rx="4"/><rect class="fm-co-box" x="764" y="388" width="47" height="47" rx="4"/><rect class="fm-co-halo" x="7" y="31" width="690" height="40" rx="4"/><rect class="fm-co-box" x="7" y="31" width="690" height="40" rx="4"/><rect class="fm-co-halo" x="996" y="0" width="100" height="24" rx="4"/><rect class="fm-co-box" x="996" y="0" width="100" height="24" rx="4"/><rect class="fm-co-halo" x="1101" y="0" width="76" height="24" rx="4"/><rect class="fm-co-box" x="1101" y="0" width="76" height="24" rx="4"/><rect class="fm-co-halo" x="1185" y="0" width="76" height="24" rx="4"/><rect class="fm-co-box" x="1185" y="0" width="76" height="24" rx="4"/><rect class="fm-co-halo" x="-3" y="315" width="48" height="86" rx="4"/><rect class="fm-co-box" x="-3" y="315" width="48" height="86" rx="4"/><rect class="fm-co-halo" x="580" y="641" width="119" height="54" rx="4"/><rect class="fm-co-box" x="580" y="641" width="119" height="54" rx="4"/><g class="fm-co-badge"><circle cx="125" cy="156" r="18"/><text x="125" y="156" font-size="27">1</text></g><g class="fm-co-badge"><circle cx="262" cy="196" r="18"/><text x="262" y="196" font-size="27">2</text></g><g class="fm-co-badge"><circle cx="376" cy="251" r="18"/><text x="376" y="251" font-size="27">3</text></g><g class="fm-co-badge"><circle cx="580" cy="216" r="18"/><text x="580" y="216" font-size="27">4</text></g><g class="fm-co-badge"><circle cx="548" cy="278" r="18"/><text x="548" y="278" font-size="27">5</text></g><g class="fm-co-badge"><circle cx="629" cy="309" r="18"/><text x="629" y="309" font-size="27">6</text></g><g class="fm-co-badge"><circle cx="857" cy="258" r="18"/><text x="857" y="258" font-size="27">7</text></g><g class="fm-co-badge"><circle cx="831" cy="412" r="18"/><text x="831" y="412" font-size="27">8</text></g><g class="fm-co-badge"><circle cx="717" cy="51" r="18"/><text x="717" y="51" font-size="27">9</text></g><g class="fm-co-badge"><circle cx="1046" cy="44" r="18"/><text x="1046" y="44" font-size="27">10</text></g><g class="fm-co-badge"><circle cx="1139" cy="44" r="18"/><text x="1139" y="44" font-size="27">11</text></g><g class="fm-co-badge"><circle cx="1223" cy="44" r="18"/><text x="1223" y="44" font-size="27">12</text></g><g class="fm-co-badge"><circle cx="65" cy="358" r="18"/><text x="65" y="358" font-size="27">13</text></g><g class="fm-co-badge"><circle cx="211" cy="614" r="18"/><text x="211" y="614" font-size="27">14</text></g><g class="fm-co-badge"><circle cx="560" cy="668" r="18"/><text x="560" y="668" font-size="27">15</text></g><g class="fm-co-badge"><circle cx="300" cy="701" r="18"/><text x="300" y="701" font-size="27">16</text></g></svg></div><figcaption><p>A typical operation. Sources on one side, customers on the other, and the conduits you build between them. <a class="fm-shot-full" href="../../assets/images/field-manual/fm-map.webp">View full size</a></p><ol class="fm-callouts" role="list"><li><span>Source (a <a href="buildings.html#ley-line-nexus">Ley Line Nexus</a>)</span></li><li><span>Conduit, with mana pulses</span></li><li><span>Customer (a Wizard Academy)</span></li><li><span>Mood ring (<a href="#satisfaction">satisfaction</a>)</span></li><li><span>Need dots: bright means that type is supplied</span></li><li><span><a href="components.html#transformer">Transformer</a></span></li><li><span><a href="components.html#splitter">Splitter</a></span></li><li><span><a href="buildings.html#hybrids">Hybrid</a> (a Dwarven Forge)</span></li><li><span>Goal and <a href="#winning">Contentment streak</a> bar</span></li><li><span>Budget and <a href="#debt">credit limit</a></span></li><li><span>Daily income</span></li><li><span>Day and speed</span></li><li><span>[Info] tab: press <kbd>N</kbd></span></li><li><span>Minimap: press <kbd>M</kbd></span></li><li><span>Speed control (<a href="#time">time</a>)</span></li><li><span>Taskbar: back to the terminal</span></li></ol></figcaption></figure>
+      <figure class="fm-figure" id="fig-map"><div class="fm-shot" style="max-width:1280px"><img src="../../assets/images/field-manual/fm-map.webp" width="1280" height="720" alt="Гексова карта операції з підписаними джерелами, клієнтами, гібридами, каналами, гілкувачем і трансформатором, а також смугою мети, показником бюджету, кнопкою швидкості, вкладкою «Інфо» та мінікартою." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 1280 720" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="145" y="133" width="47" height="47" rx="4"/><rect class="fm-co-box" x="145" y="133" width="47" height="47" rx="4"/><rect class="fm-co-halo" x="352" y="184" width="47" height="47" rx="4"/><rect class="fm-co-box" x="352" y="184" width="47" height="47" rx="4"/><rect class="fm-co-halo" x="559" y="236" width="43" height="43" rx="4"/><rect class="fm-co-box" x="559" y="236" width="43" height="43" rx="4"/><rect class="fm-co-halo" x="568" y="268" width="26" height="19" rx="4"/><rect class="fm-co-box" x="568" y="268" width="26" height="19" rx="4"/><rect class="fm-co-halo" x="649" y="289" width="40" height="40" rx="4"/><rect class="fm-co-box" x="649" y="289" width="40" height="40" rx="4"/><rect class="fm-co-halo" x="797" y="238" width="40" height="40" rx="4"/><rect class="fm-co-box" x="797" y="238" width="40" height="40" rx="4"/><rect class="fm-co-halo" x="764" y="388" width="47" height="47" rx="4"/><rect class="fm-co-box" x="764" y="388" width="47" height="47" rx="4"/><rect class="fm-co-halo" x="7" y="31" width="690" height="40" rx="4"/><rect class="fm-co-box" x="7" y="31" width="690" height="40" rx="4"/><rect class="fm-co-halo" x="996" y="0" width="100" height="24" rx="4"/><rect class="fm-co-box" x="996" y="0" width="100" height="24" rx="4"/><rect class="fm-co-halo" x="1101" y="0" width="76" height="24" rx="4"/><rect class="fm-co-box" x="1101" y="0" width="76" height="24" rx="4"/><rect class="fm-co-halo" x="1185" y="0" width="76" height="24" rx="4"/><rect class="fm-co-box" x="1185" y="0" width="76" height="24" rx="4"/><rect class="fm-co-halo" x="-3" y="315" width="48" height="86" rx="4"/><rect class="fm-co-box" x="-3" y="315" width="48" height="86" rx="4"/><rect class="fm-co-halo" x="580" y="641" width="119" height="54" rx="4"/><rect class="fm-co-box" x="580" y="641" width="119" height="54" rx="4"/><g class="fm-co-badge"><circle cx="125" cy="156" r="18"/><text x="125" y="156" font-size="27">1</text></g><g class="fm-co-badge"><circle cx="262" cy="196" r="18"/><text x="262" y="196" font-size="27">2</text></g><g class="fm-co-badge"><circle cx="376" cy="251" r="18"/><text x="376" y="251" font-size="27">3</text></g><g class="fm-co-badge"><circle cx="580" cy="216" r="18"/><text x="580" y="216" font-size="27">4</text></g><g class="fm-co-badge"><circle cx="548" cy="278" r="18"/><text x="548" y="278" font-size="27">5</text></g><g class="fm-co-badge"><circle cx="629" cy="309" r="18"/><text x="629" y="309" font-size="27">6</text></g><g class="fm-co-badge"><circle cx="857" cy="258" r="18"/><text x="857" y="258" font-size="27">7</text></g><g class="fm-co-badge"><circle cx="831" cy="412" r="18"/><text x="831" y="412" font-size="27">8</text></g><g class="fm-co-badge"><circle cx="717" cy="51" r="18"/><text x="717" y="51" font-size="27">9</text></g><g class="fm-co-badge"><circle cx="1046" cy="44" r="18"/><text x="1046" y="44" font-size="27">10</text></g><g class="fm-co-badge"><circle cx="1139" cy="44" r="18"/><text x="1139" y="44" font-size="27">11</text></g><g class="fm-co-badge"><circle cx="1223" cy="44" r="18"/><text x="1223" y="44" font-size="27">12</text></g><g class="fm-co-badge"><circle cx="65" cy="358" r="18"/><text x="65" y="358" font-size="27">13</text></g><g class="fm-co-badge"><circle cx="211" cy="614" r="18"/><text x="211" y="614" font-size="27">14</text></g><g class="fm-co-badge"><circle cx="560" cy="668" r="18"/><text x="560" y="668" font-size="27">15</text></g><g class="fm-co-badge"><circle cx="300" cy="701" r="18"/><text x="300" y="701" font-size="27">16</text></g></svg></div><figcaption><p>Типова операція. Джерела з одного боку, клієнти з іншого, а між ними — канали, які будуєте ви. <a class="fm-shot-full" href="../../assets/images/field-manual/fm-map.webp">Повний розмір</a></p><ol class="fm-callouts" role="list"><li><span>Джерело (<a href="buildings.html#ley-line-nexus">Вузол лей-ліній</a>)</span></li><li><span>Канал з імпульсами мани</span></li><li><span>Клієнт (Академія чарівників)</span></li><li><span>Кільце настрою (<a href="#satisfaction">задоволеність</a>)</span></li><li><span>Точки потреб: яскрава означає, що цей тип забезпечено</span></li><li><span><a href="components.html#transformer">Трансформатор</a></span></li><li><span><a href="components.html#splitter">Гілкувач</a></span></li><li><span><a href="buildings.html#hybrids">Гібрид</a> (Гномська кузня)</span></li><li><span>Мета і смуга <a href="#winning">серії задоволеності</a></span></li><li><span>Бюджет і <a href="#debt">кредитний ліміт</a></span></li><li><span>Щоденний дохід</span></li><li><span>День і швидкість</span></li><li><span>Вкладка [Інфо]: натисніть <kbd>N</kbd></span></li><li><span>Мінікарта: натисніть <kbd>M</kbd></span></li><li><span>Керування швидкістю (<a href="#time">час</a>)</span></li><li><span>Панель завдань: назад до термінала</span></li></ol></figcaption></figure>
       <!-- /fig:map -->
-      <p>All sources are visible from the start, along with the first <span class="num">3</span> customers. Any remaining customers come online one at a time, every <span class="num">5</span> days, with an <code>[OPS.STATUS]</code> notice. You can't complete an operation while customers are still waiting to appear, so leave yourself some budget for the latecomers.</p>
-      <p>Hover over any building to see what it produces or needs and how much it's currently receiving. Press <kbd>N</kbd> (or click the <strong>[Info]</strong> tab on the left edge) to open the Info drawer. Its <strong>Customers</strong> and <strong>Resources</strong> tabs list every building on the map, and clicking a row pans the camera there. Full details for each building are on <a href="buildings.html">Sources &amp; Customers</a>.</p>
+      <p>Усі джерела видно від початку разом із першими <span class="num">3</span> клієнтами. Решта клієнтів з’являються по одному кожні <span class="num">5</span> днів зі сповіщенням <code>[ОПЕРАЦІЇ.СТАТУС]</code>. Операцію не можна завершити, поки хтось із клієнтів ще чекає своєї черги, тож залиште трохи бюджету для запізнілих.</p>
+      <p>Наведіть курсор на будь-яку будівлю, щоб побачити, що вона виробляє чи потребує і скільки зараз отримує. Натисніть <kbd>N</kbd> (або клацніть вкладку <strong>[Інфо]</strong> біля лівого краю), щоб відкрити панель «Інфо». Її вкладки <strong>Клієнти</strong> і <strong>Ресурси</strong> показують усі будівлі на карті, а клік по рядку переносить туди камеру. Докладно про кожну будівлю — на сторінці <a href="buildings.html">Джерела й клієнти</a>.</p>
 
-      <h2 id="conduits">Building conduits</h2>
-      <p>Conduits are the ley lines that carry mana. To build one:</p>
+      <h2 id="conduits">Будівництво каналів</h2>
+      <p>Канали — це лей-лінії, якими тече мана. Щоб збудувати канал:</p>
       <ol>
-        <li>Left-click a source (or a component that's already receiving mana).</li>
-        <li>Left-click the destination. The conduit finds its own route.</li>
-        <li>To steer it, click open ground while drawing to pin a waypoint. Right-click removes the last pin; with no pins left it cancels the line. <kbd>Esc</kbd> cancels outright.</li>
+        <li>Клацніть лівою кнопкою по джерелу (або по компоненту, що вже отримує ману).</li>
+        <li>Клацніть лівою кнопкою по пункту призначення. Канал сам знайде маршрут.</li>
+        <li>Щоб скерувати канал, під час прокладання клацніть по вільній землі й закріпіть опорну точку. Правий клік прибирає останню точку; якщо точок немає, він скасовує лінію. <kbd>Esc</kbd> скасовує одразу.</li>
       </ol>
       <!-- fig:conduit-drawing -->
-      <figure class="fm-figure" id="fig-conduit-drawing"><div class="fm-shot" style="max-width:972px"><img src="../../assets/images/field-manual/fm-conduit-drawing.webp" width="972" height="341" alt="A conduit being drawn from a ley line nexus through a pinned waypoint to an academy, with a prediction panel showing arcana arriving just under the need of 14, marked short." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 972 341" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="197" y="159" width="54" height="54" rx="4"/><rect class="fm-co-box" x="197" y="159" width="54" height="54" rx="4"/><rect class="fm-co-halo" x="375" y="103" width="46" height="46" rx="4"/><rect class="fm-co-box" x="375" y="103" width="46" height="46" rx="4"/><rect class="fm-co-halo" x="7" y="5" width="492" height="52" rx="4"/><rect class="fm-co-box" x="7" y="5" width="492" height="52" rx="4"/><g class="fm-co-badge"><circle cx="181" cy="186" r="14"/><text x="181" y="186" font-size="21">1</text></g><g class="fm-co-badge"><circle cx="375" cy="103" r="14"/><text x="375" y="103" font-size="21">2</text></g><g class="fm-co-badge"><circle cx="520" cy="112" r="14"/><text x="520" y="112" font-size="21">3</text></g><g class="fm-co-badge"><circle cx="515" cy="31" r="14"/><text x="515" y="31" font-size="21">4</text></g><g class="fm-co-badge"><circle cx="637" cy="256" r="14"/><text x="637" y="256" font-size="21">5</text></g></svg></div><figcaption><p>Drawing a conduit. Click open ground to pin the route; the prediction shows what will arrive before you commit.</p><ol class="fm-callouts" role="list"><li><span>Start: the source you clicked</span></li><li><span>Pinned waypoint</span></li><li><span>Route preview</span></li><li><span>Cost, and the pin hint</span></li><li><span>Prediction: what will arrive, and whether it's short</span></li></ol></figcaption></figure>
+      <figure class="fm-figure" id="fig-conduit-drawing"><div class="fm-shot" style="max-width:972px"><img src="../../assets/images/field-manual/fm-conduit-drawing.webp" width="972" height="341" alt="Канал прокладають від вузла лей-ліній через закріплену опорну точку до академії; панель прогнозу показує, що аркани надійде трохи менше за потребу 14, і позначає це як нестачу." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 972 341" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="197" y="159" width="54" height="54" rx="4"/><rect class="fm-co-box" x="197" y="159" width="54" height="54" rx="4"/><rect class="fm-co-halo" x="375" y="103" width="46" height="46" rx="4"/><rect class="fm-co-box" x="375" y="103" width="46" height="46" rx="4"/><rect class="fm-co-halo" x="7" y="5" width="492" height="52" rx="4"/><rect class="fm-co-box" x="7" y="5" width="492" height="52" rx="4"/><g class="fm-co-badge"><circle cx="181" cy="186" r="14"/><text x="181" y="186" font-size="21">1</text></g><g class="fm-co-badge"><circle cx="375" cy="103" r="14"/><text x="375" y="103" font-size="21">2</text></g><g class="fm-co-badge"><circle cx="520" cy="112" r="14"/><text x="520" y="112" font-size="21">3</text></g><g class="fm-co-badge"><circle cx="515" cy="31" r="14"/><text x="515" y="31" font-size="21">4</text></g><g class="fm-co-badge"><circle cx="637" cy="256" r="14"/><text x="637" y="256" font-size="21">5</text></g></svg></div><figcaption><p>Прокладання каналу. Клацніть по вільній землі, щоб закріпити маршрут; прогноз показує, що надійде, ще до того, як ви збудуєте канал.</p><ol class="fm-callouts" role="list"><li><span>Початок: джерело, по якому ви клацнули</span></li><li><span>Закріплена опорна точка</span></li><li><span>Попередній вигляд маршруту</span></li><li><span>Вартість і підказка про опорні точки</span></li><li><span>Прогноз: що надійде і чи цього вистачить</span></li></ol></figcaption></figure>
       <!-- /fig:conduit-drawing -->
-      <p>A basic conduit costs <strong><span class="num">10</span>gc per hex step</strong>. The rules of the road:</p>
+      <p>Базовий канал коштує <strong><span class="num">10</span> ЗК за кожен гекс</strong>. Правила дорожнього руху:</p>
       <ul>
-        <li><strong>Two conduits per source.</strong> A source can feed at most two conduits. To serve more buildings, run a conduit to a <a href="components.html#splitter">Splitter</a>.</li>
-        <li><strong>Customers have no limit.</strong> Run several conduits into one customer to top it up, or to bring it several types.</li>
-        <li><strong>Two conduits per hex.</strong> At most two conduits can share an open-ground hex. The router goes around full hexes and around buildings and components that aren't part of the line.</li>
-        <li><strong>Every conduit needs a use.</strong> A conduit must end at a component, or at a customer that uses what it carries. Try to send a customer a type it doesn't need and Dispatch refuses: <code>[GRID.TYPE] … doesn't use … energy.</code></li>
-        <li><strong>No duplicates.</strong> You can't build a second identical conduit between the same two points.</li>
+        <li><strong>Два канали на джерело.</strong> Джерело може живити щонайбільше два канали. Щоб обслужити більше будівель, проведіть канал до <a href="components.html#splitter">Гілкувача</a>.</li>
+        <li><strong>Для клієнтів обмежень немає.</strong> Проведіть до одного клієнта кілька каналів, щоб доповнити подачу або привести йому кілька типів.</li>
+        <li><strong>Два канали на гекс.</strong> Один гекс вільної землі можуть ділити щонайбільше два канали. Маршрут обходить заповнені гекси, а також будівлі й компоненти, які не є частиною лінії.</li>
+        <li><strong>Кожен канал має мати призначення.</strong> Канал мусить закінчуватися на компоненті або на клієнті, який використовує те, що канал несе. Спробуйте надіслати клієнтові тип, який йому не потрібен, — і Диспетчерська відмовить: <code>[МЕРЕЖА.ТИП] … не використовує енергію типу «…».</code></li>
+        <li><strong>Без дублікатів.</strong> Другий такий самий канал між тими самими двома точками збудувати не можна.</li>
       </ul>
-      <p>You can build while the game is paused, and <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Z</kbd> undoes your last action.</p>
+      <p>Будувати можна й на паузі, а <kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>Z</kbd> скасовує останню дію.</p>
 
-      <h3 id="refunds">Tearing down and refunds</h3>
-      <p>Right-click a conduit and choose <strong>Tear Down</strong>, or a component and choose <strong>Remove</strong>. Anything you built yourself refunds <strong>in full</strong>, including the upgrade cost of an upgraded conduit. Infrastructure that was already on the map when you arrived refunds nothing. In demolish mode (<strong>Demolish</strong> on the radial menu), the HUD shows what the conduit or component under the cursor refunds before you click.</p>
+      <h3 id="refunds">Демонтаж і повернення коштів</h3>
+      <p>Клацніть правою кнопкою по каналу й виберіть <strong>Демонтувати</strong> або по компоненту й виберіть <strong>Прибрати</strong>. Усе, що ви збудували самі, повертає кошти <strong>повністю</strong>, разом із вартістю посилення посиленого каналу. Інфраструктура, яка вже стояла на карті до вашого прибуття, не повертає нічого. У режимі зносу (<strong>Знести</strong> в круговому меню) HUD ще до кліку показує, скільки поверне канал чи компонент під курсором.</p>
       <blockquote class="fm-memo">
-        <p>If you make a mistake, tear it up. Full refund. We're not monsters.</p>
-        <cite>Orientation memo, your first day</cite>
+        <p>Помилилися — розберіть. Повне відшкодування. Ми ж не чудовиська.</p>
+        <cite>Орієнтаційна записка, ваш перший день</cite>
       </blockquote>
 
-      <h2 id="capacity">Capacity</h2>
-      <p>A basic conduit carries up to <strong><span class="num">15</span> mana per day</strong>. An <a href="components.html#upgraded-conduits">upgraded conduit</a> carries <span class="num">30</span> mana per day.</p>
-      <p>Every source, hybrid and component divides its output <strong>evenly</strong> across its outgoing conduits of that type, whatever the buildings downstream actually need. A 30-mana source with two conduits sends 15 mana down each. A 30-mana source with only <em>one</em> basic conduit sends 15, and the other 15 goes nowhere.</p>
+      <h2 id="capacity">Пропускна здатність</h2>
+      <p>Базовий канал пропускає до <strong><span class="num">15</span> мани на день</strong>. <a href="components.html#upgraded-conduits">Посилений канал</a> пропускає <span class="num">30</span> мани на день.</p>
+      <p>Кожне джерело, гібрид і компонент ділить свій виробіток <strong>порівну</strong> між вихідними каналами цього типу, хоч би що насправді потрібно будівлям далі. Джерело на 30 мани з двома каналами надсилає по 15 мани кожним. Джерело на 30 мани лише з <em>одним</em> базовим каналом надсилає 15, а інші 15 нікуди не йдуть.</p>
       <div class="fm-note tip">
-        <span class="fm-note-label">Tip</span>
-        <p>Because splits are even, a customer that needs 3 gets the same share as one that needs 10. Plan your branches so the big consumers get their own conduits.</p>
+        <span class="fm-note-label">Порада</span>
+        <p>Оскільки розподіл рівний, клієнт, якому потрібно 3, отримує стільки ж, як той, якому потрібно 10. Плануйте гілки так, щоб великі споживачі мали власні канали.</p>
       </div>
-      <p>When a conduit runs above 80% of its capacity, its pulses speed up and its glow brightens. That's a visual warning only; nothing is lost.</p>
+      <p>Коли канал завантажений понад 80% пропускної здатності, його імпульси пришвидшуються, а сяйво яскравішає. Це лише візуальне попередження: нічого не втрачається.</p>
 
-      <h2 id="distance">Distance and dissipation</h2>
-      <p>Mana dissipates over distance: every conduit loses <strong><span class="num">0.2</span> mana per hex</strong>, which is <span class="num">1</span> mana for every <span class="num">5</span> hexes. The loss is charged once per conduit, on its total flow.</p>
+      <h2 id="distance">Відстань і втрати</h2>
+      <p>Мана розсіюється з відстанню: кожен канал втрачає <strong><span class="num">0,2</span> мани на гекс</strong>, тобто <span class="num">1</span> ману на кожні <span class="num">5</span> гексів. Втрати стягуються один раз на канал, з його загального потоку.</p>
       <blockquote class="fm-memo">
-        <p>Energy depletes by 1 for every 5 hexes it travels.</p>
-        <cite>Field prompt</cite>
+        <p>Енергія зменшується на 1 за кожні 5 гексів шляху.</p>
+        <cite>Польова підказка</cite>
       </blockquote>
       <!-- fig:dissipation -->
-      <figure class="fm-figure" id="fig-dissipation"><div class="fm-shot" style="max-width:437px"><img src="../../assets/images/field-manual/fm-tip-conduit-dissipation.webp" width="437" height="284" alt="Tooltip on an arcana conduit: delivering 13.8 of 15, dissipation minus 1.2." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 437 284" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="193" y="170" width="213" height="28" rx="4"/><rect class="fm-co-box" x="193" y="170" width="213" height="28" rx="4"/><rect class="fm-co-halo" x="193" y="195" width="177" height="28" rx="4"/><rect class="fm-co-box" x="193" y="195" width="177" height="28" rx="4"/><g class="fm-co-badge"><circle cx="419" cy="184" r="11"/><text x="419" y="184" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="383" cy="209" r="11"/><text x="383" y="209" font-size="16">2</text></g></svg></div><figcaption><p>A conduit's tooltip shows how much it delivers and how much it loses to distance.</p><ol class="fm-callouts" role="list"><li><span>Delivered against capacity</span></li><li><span>Lost to distance</span></li></ol></figcaption></figure>
+      <figure class="fm-figure" id="fig-dissipation"><div class="fm-shot" style="max-width:437px"><img src="../../assets/images/field-manual/fm-tip-conduit-dissipation.webp" width="437" height="284" alt="Підказка на каналі аркани: доставляє 13,8 із 15, втрати мінус 1,2." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 437 284" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="193" y="170" width="213" height="28" rx="4"/><rect class="fm-co-box" x="193" y="170" width="213" height="28" rx="4"/><rect class="fm-co-halo" x="193" y="195" width="177" height="28" rx="4"/><rect class="fm-co-box" x="193" y="195" width="177" height="28" rx="4"/><g class="fm-co-badge"><circle cx="419" cy="184" r="11"/><text x="419" y="184" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="383" cy="209" r="11"/><text x="383" y="209" font-size="16">2</text></g></svg></div><figcaption><p>Підказка каналу показує, скільки він доставляє і скільки втрачає через відстань.</p><ol class="fm-callouts" role="list"><li><span>Доставлено / пропускна здатність</span></li><li><span>Втрати через відстань</span></li></ol></figcaption></figure>
       <!-- /fig:dissipation -->
-      <p>So a full 15 mana sent down a 10-hex conduit arrives as 13 mana. If the customer at the end needs 15, it's short, and a short customer gets frustrated. Three ways out:</p>
+      <p>Тож повні 15 мани, надіслані каналом завдовжки 10 гексів, доходять як 13. Якщо клієнтові на кінці потрібно 15, йому бракує, а клієнт, якому бракує, стає невдоволеним. Виходів є три:</p>
       <ul>
-        <li><strong>Send surplus.</strong> Feed more than the exact demand so there's room for the loss.</li>
-        <li><strong>Use a Relay Station.</strong> A conduit that ends at a <a href="components.html#relay-station">Relay Station</a> loses nothing, however long it is. Only the leg after the last relay pays dissipation.</li>
-        <li><strong>For fire, set up Enchanted Flames.</strong> An arcana conduit sharing or neighboring a hex with a fire conduit cuts the loss on every fire conduit on the map, to as little as 0.1 mana per hex. See <a href="interactions.html#enchanted-flames">Enchanted Flames</a>.</li>
+        <li><strong>Надсилайте із запасом.</strong> Подавайте більше за точну потребу, щоб лишалося місце для втрат.</li>
+        <li><strong>Поставте Ретрансляційну станцію.</strong> Канал, що закінчується на <a href="components.html#relay-station">Ретрансляційній станції</a>, нічого не втрачає, хоч яким завдовжки він був би. Втрати платить лише відрізок після останнього ретранслятора.</li>
+        <li><strong>Для вогню влаштуйте Зачароване полум’я.</strong> Канал аркани на спільному або сусідньому гексі з вогняним каналом зменшує втрати на всіх вогняних каналах карти — аж до 0,1 мани на гекс. Див. <a href="interactions.html#enchanted-flames">Зачароване полум’я</a>.</li>
       </ul>
 
-      <h2 id="money">Money</h2>
-      <p id="gc-unit">AG&amp;W pays in <strong>Gold Crowns</strong>, written <strong>gc</strong> in this manual. Prices, budgets, upkeep and revenue are all in gc, so a 50gc Relay Station costs 50 Gold Crowns. Each operation sets its own starting budget.</p>
-      <h3 id="revenue">Revenue</h3>
-      <p>Customers pay continuously. A customer's daily revenue is:</p>
-      <p class="fm-note"><span class="fm-note-label">Formula</span>total demand in mana × <span class="num">2</span>gc × share of demand supplied × mood multiplier</p>
-      <p>A Farming Village that needs 5 mana of water and 3 of earth earns <span class="num">16</span>gc per day when fully supplied and Content. If it only gets half its mana, it pays half. Angry and Furious customers pay nothing at all. Some <a href="interactions.html">interactions</a> add revenue bonuses or passive income on top.</p>
-      <h3 id="costs">Costs</h3>
+      <h2 id="money">Гроші</h2>
+      <p id="gc-unit">AG&amp;W платить <strong>золотими коронами</strong>, у цьому посібнику — <strong>ЗК</strong>. Ціни, бюджети, утримання й дохід — усе в ЗК, тож Ретрансляційна станція за 50 ЗК коштує 50 золотих корон. Кожна операція задає власний початковий бюджет.</p>
+      <h3 id="revenue">Дохід</h3>
+      <p>Клієнти платять безперервно. Щоденний дохід клієнта:</p>
+      <p class="fm-note"><span class="fm-note-label">Формула</span>загальна потреба в мані × <span class="num">2</span> ЗК × частка забезпеченої потреби × множник настрою</p>
+      <p>Хліборобське село, якому потрібно 5 мани води і 3 мани землі, заробляє <span class="num">16</span> ЗК на день, коли повністю забезпечене й задоволене. Якщо воно отримує лише половину мани, то й платить половину. Сердиті й розлючені клієнти не платять зовсім нічого. Деякі <a href="interactions.html">взаємодії</a> додають до цього бонуси до доходу або пасивний дохід.</p>
+      <h3 id="costs">Витрати</h3>
       <ul>
-        <li><strong>Construction:</strong> conduits at 10gc per hex (25gc when upgraded), components at their listed price.</li>
-        <li><strong>Upkeep:</strong> every component charges a small amount per day. Conduits have no upkeep.</li>
-        <li><strong>Furious customers:</strong> each one costs you <span class="num">50</span>gc per day on top of paying nothing.</li>
+        <li><strong>Будівництво:</strong> канали — 10 ЗК за гекс (25 ЗК, якщо посилені), компоненти — за вказаною ціною.</li>
+        <li><strong>Утримання:</strong> кожен компонент щодня бере невелику плату. Канали утримання не потребують.</li>
+        <li><strong>Розлючені клієнти:</strong> кожен не платить нічого, ще й коштує вам <span class="num">50</span> ЗК на день.</li>
       </ul>
-      <h3 id="debt">Credit limit</h3>
-      <p>Your budget can go below zero. You can keep building on credit as long as each purchase leaves you above your credit limit, which the briefing shows as <code>Credit limit: -N GC</code>. If your balance ever reaches the limit, the operation fails immediately with an audit. The limit grows over the campaign, from <span class="num">100</span>gc in the first operations to <span class="num">800</span>gc at the end.</p>
-      <p>Budget warnings appear once you drop under 200gc.</p>
+      <h3 id="debt">Кредитний ліміт</h3>
+      <p>Бюджет може піти в мінус. Будувати в кредит можна доти, доки після кожної покупки ви лишаєтеся вище кредитного ліміту, який інструктаж показує як <code>Кредитний ліміт: -N ЗК</code>. Щойно баланс сягне ліміту, операція одразу провалюється, і приходить ревізія. Ліміт зростає впродовж кампанії: від <span class="num">100</span> ЗК у перших операціях до <span class="num">800</span> ЗК наприкінці.</p>
+      <p>Попередження про бюджет з’являються, коли він падає нижче 200 ЗК.</p>
 
-      <h2 id="satisfaction">Customer satisfaction</h2>
-      <p>Every customer tracks <strong>frustration</strong> for each mana type it needs. Its mood, shown by the colored ring around it, is set by its worst type.</p>
+      <h2 id="satisfaction">Задоволеність клієнтів</h2>
+      <p>Кожен клієнт окремо відстежує <strong>невдоволення</strong> за кожним потрібним йому типом мани. Його настрій, показаний кольоровим кільцем навколо, визначає найгірший тип.</p>
       <ul>
-        <li>While a type is under-supplied, frustration rises each day by the shortfall in mana times the customer's <strong>sensitivity</strong>. Sensitivity is measured in <strong id="feels-unit">feels</strong>: a customer with 1.5 feels that is 2 mana short gains 3 frustration a day. Touchy customers like the Wizard Academy (1.5 feels) sour quickly; a Farming Village (0.5 feels) is patient.</li>
-        <li>While a type is fully supplied, its frustration falls by <span class="num">3</span> per day.</li>
+        <li>Поки тип забезпечено не повністю, невдоволення щодня зростає на нестачу в мані, помножену на <strong>чутливість</strong> клієнта. Чутливість вимірюють у <strong id="feels-unit">почуттях</strong>: клієнт із чутливістю 1,5 почуття, якому бракує 2 мани, набирає 3 одиниці невдоволення на день. Вразливі клієнти, як-от Академія чарівників (1,5 почуття), швидко скисають; Хліборобське село (0,5 почуття) терпляче.</li>
+        <li>Поки тип повністю забезпечено, невдоволення за ним падає на <span class="num">3</span> на день.</li>
       </ul>
       <div class="fm-table-wrap">
         <table class="fm-table">
-          <caption>Moods</caption>
-          <thead><tr><th>Mood</th><th>Frustration</th><th>Ring</th><th class="n">Revenue</th></tr></thead>
+          <caption>Настрої</caption>
+          <thead><tr><th>Настрій</th><th>Невдоволення</th><th>Кільце</th><th class="n">Дохід</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Content</th><td>0&ndash;20</td><td>green (blue in colorblind mode)</td><td class="n">100%</td></tr>
-            <tr><th scope="row">Annoyed</th><td>21&ndash;45</td><td>yellow</td><td class="n">90%</td></tr>
-            <tr><th scope="row">Frustrated</th><td>46&ndash;65</td><td>orange</td><td class="n">75%</td></tr>
-            <tr><th scope="row">Angry</th><td>66&ndash;85</td><td>red</td><td class="n">0%</td></tr>
-            <tr><th scope="row">Furious</th><td>86&ndash;100</td><td>pulsing bright red</td><td class="n">0% and −50gc/day</td></tr>
+            <tr><th scope="row">Задоволений</th><td>0&ndash;20</td><td>зелене (синє в режимі для дальтоніків)</td><td class="n">100%</td></tr>
+            <tr><th scope="row">Роздратований</th><td>21&ndash;45</td><td>жовте</td><td class="n">90%</td></tr>
+            <tr><th scope="row">Невдоволений</th><td>46&ndash;65</td><td>помаранчеве</td><td class="n">75%</td></tr>
+            <tr><th scope="row">Сердитий</th><td>66&ndash;85</td><td>червоне</td><td class="n">0%</td></tr>
+            <tr><th scope="row">Розлючений</th><td>86&ndash;100</td><td>пульсуюче яскраво-червоне</td><td class="n">0% і −50 ЗК/день</td></tr>
           </tbody>
         </table>
       </div>
       <!-- fig:moods -->
-      <figure class="fm-figure" id="fig-moods"><div class="fm-shot-row moods"><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-content.webp" width="220" height="180" alt="Customer with a green Content ring." loading="lazy" decoding="async"></div><p class="fm-shot-label">Content</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-annoyed.webp" width="220" height="180" alt="Customer with a yellow Annoyed ring." loading="lazy" decoding="async"></div><p class="fm-shot-label">Annoyed</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-frustrated.webp" width="220" height="180" alt="Customer with an orange Frustrated ring." loading="lazy" decoding="async"></div><p class="fm-shot-label">Frustrated</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-angry.webp" width="220" height="180" alt="Customer with a red Angry ring." loading="lazy" decoding="async"></div><p class="fm-shot-label">Angry</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-furious.webp" width="220" height="180" alt="Customer with a bright red Furious ring." loading="lazy" decoding="async"></div><p class="fm-shot-label">Furious</p></div></div><figcaption><p>Customer moods, from Content to Furious. Angry and Furious customers pay nothing.</p></figcaption></figure>
+      <figure class="fm-figure" id="fig-moods"><div class="fm-shot-row moods"><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-content.webp" width="220" height="180" alt="Клієнт із зеленим кільцем: стан «задоволений»." loading="lazy" decoding="async"></div><p class="fm-shot-label">Задоволений</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-annoyed.webp" width="220" height="180" alt="Клієнт із жовтим кільцем: стан «роздратований»." loading="lazy" decoding="async"></div><p class="fm-shot-label">Роздратований</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-frustrated.webp" width="220" height="180" alt="Клієнт з помаранчевим кільцем: стан «невдоволений»." loading="lazy" decoding="async"></div><p class="fm-shot-label">Невдоволений</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-angry.webp" width="220" height="180" alt="Клієнт із червоним кільцем: стан «сердитий»." loading="lazy" decoding="async"></div><p class="fm-shot-label">Сердитий</p></div><div class="fm-shot-item"><div class="fm-shot" style="max-width:220px"><img src="../../assets/images/field-manual/fm-mood-furious.webp" width="220" height="180" alt="Клієнт з яскраво-червоним кільцем: стан «розлючений»." loading="lazy" decoding="async"></div><p class="fm-shot-label">Розлючений</p></div></div><figcaption><p>Настрої клієнтів, від «задоволений» до «розлючений». Сердиті й розлючені клієнти нічого не платять.</p></figcaption></figure>
       <!-- /fig:moods -->
-      <p>Hover over a customer to see each type's <code>got / need</code> and whether its mood is improving or declining. Recovery is slow: a Furious customer needs weeks of full supply to calm down, so it's far cheaper to fix shortages early.</p>
+      <p>Наведіть курсор на клієнта, щоб побачити для кожного типу <code>отримано / потрібно</code> і чи покращується його настрій, чи погіршується. Відновлення повільне: розлюченому клієнтові потрібні тижні повного забезпечення, щоб заспокоїтися, тож дефіцит набагато дешевше усунути рано.</p>
       <!-- fig:customer-short -->
-      <figure class="fm-figure" id="fig-customer-short"><div class="fm-shot" style="max-width:400px"><img src="../../assets/images/field-manual/fm-tip-customer-short.webp" width="400" height="366" alt="Tooltip for a wizard academy: status annoyed, declining, arcana 13.8 of 14 marked short, fire and water OK, and three interaction tags." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 400 366" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="109" y="143" width="123" height="28" rx="4"/><rect class="fm-co-box" x="109" y="143" width="123" height="28" rx="4"/><rect class="fm-co-halo" x="109" y="168" width="204" height="28" rx="4"/><rect class="fm-co-box" x="109" y="168" width="204" height="28" rx="4"/><rect class="fm-co-halo" x="316" y="243" width="69" height="28" rx="4"/><rect class="fm-co-box" x="316" y="243" width="69" height="28" rx="4"/><g class="fm-co-badge"><circle cx="245" cy="157" r="11"/><text x="245" y="157" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="96" cy="182" r="11"/><text x="96" y="182" font-size="16">2</text></g><g class="fm-co-badge"><circle cx="326" cy="182" r="11"/><text x="326" y="182" font-size="16">3</text></g><g class="fm-co-badge"><circle cx="350" cy="284" r="11"/><text x="350" y="284" font-size="16">4</text></g></svg></div><figcaption><p>Hovering over a customer shows what each mana type receives against what it needs. The !! marks a type that's short.</p><ol class="fm-callouts" role="list"><li><span>Mood trend</span></li><li><span>Received against need, per type</span></li><li><span><code>!!</code>marks a type that's short</span></li><li><span>Revenue, scaled by mood</span></li></ol></figcaption></figure>
+      <figure class="fm-figure" id="fig-customer-short"><div class="fm-shot" style="max-width:400px"><img src="../../assets/images/field-manual/fm-tip-customer-short.webp" width="400" height="366" alt="Підказка Академії чарівників: стан «роздратований», погіршується, аркана 13,8 із 14 з позначкою нестачі, вогонь і вода в нормі, а також три мітки взаємодій." loading="lazy" decoding="async"><svg class="fm-shot-callouts" viewBox="0 0 400 366" preserveAspectRatio="xMinYMin meet" aria-hidden="true" focusable="false"><rect class="fm-co-halo" x="109" y="143" width="123" height="28" rx="4"/><rect class="fm-co-box" x="109" y="143" width="123" height="28" rx="4"/><rect class="fm-co-halo" x="109" y="168" width="204" height="28" rx="4"/><rect class="fm-co-box" x="109" y="168" width="204" height="28" rx="4"/><rect class="fm-co-halo" x="316" y="243" width="69" height="28" rx="4"/><rect class="fm-co-box" x="316" y="243" width="69" height="28" rx="4"/><g class="fm-co-badge"><circle cx="245" cy="157" r="11"/><text x="245" y="157" font-size="16">1</text></g><g class="fm-co-badge"><circle cx="96" cy="182" r="11"/><text x="96" y="182" font-size="16">2</text></g><g class="fm-co-badge"><circle cx="326" cy="182" r="11"/><text x="326" y="182" font-size="16">3</text></g><g class="fm-co-badge"><circle cx="350" cy="284" r="11"/><text x="350" y="284" font-size="16">4</text></g></svg></div><figcaption><p>Підказка клієнта показує, скільки мани кожного типу він отримує відносно потреби. Позначка !! вказує на тип, якого бракує.</p><ol class="fm-callouts" role="list"><li><span>Тенденція настрою</span></li><li><span>Отримано / потрібно, для кожного типу</span></li><li><span><code>!!</code>позначає тип, якого бракує</span></li><li><span>Дохід з урахуванням настрою</span></li></ol></figcaption></figure>
       <!-- /fig:customer-short -->
-      <h3 id="complaints">Complaints</h3>
-      <p>The first time a customer reaches Frustrated, Angry or Furious, it files a <strong>complaint ticket</strong>. Complaints are a warning; the money effects come from the mood itself.</p>
+      <h3 id="complaints">Скарги</h3>
+      <p>Коли клієнт уперше доходить до стану «невдоволений», «сердитий» або «розлючений», він подає <strong>скаргу</strong>. Скарга — лише попередження; гроші ви втрачаєте через сам настрій.</p>
 
-      <h2 id="time">Time</h2>
-      <p>The game runs in <strong>days</strong>, starting at Day 1. Operations start at the slowest speed, and you can change it with the speed button at the bottom of the screen or the keyboard:</p>
+      <h2 id="time">Час</h2>
+      <p>Гра йде <strong>днями</strong>, починаючи з дня 1. Операції стартують на найповільнішій швидкості; змінити її можна кнопкою швидкості внизу екрана або з клавіатури:</p>
       <div class="fm-table-wrap">
         <table class="fm-table">
-          <thead><tr><th>Speed</th><th>Real time per game day</th></tr></thead>
+          <thead><tr><th>Швидкість</th><th>Реальний час на ігровий день</th></tr></thead>
           <tbody>
-            <tr><th scope="row">1x</th><td>about 10 seconds</td></tr>
-            <tr><th scope="row">2x</th><td>about 5 seconds</td></tr>
-            <tr><th scope="row">3x</th><td>about 3.3 seconds</td></tr>
+            <tr><th scope="row">1x</th><td>близько 10 секунд</td></tr>
+            <tr><th scope="row">2x</th><td>близько 5 секунд</td></tr>
+            <tr><th scope="row">3x</th><td>близько 3,3 секунди</td></tr>
           </tbody>
         </table>
       </div>
-      <p><kbd>Space</kbd> pauses and resumes; <kbd>+</kbd> and <kbd>-</kbd> step the speed. While paused the world freezes, but you can still pan, inspect and build. The game does not pause itself when you switch to another window, so you can leave an operation running in the background. Going back to the terminal with <kbd>F1</kbd> does pause it.</p>
-      <p>The game autosaves every 5 days by default (adjustable in Settings).</p>
+      <p><kbd>Space</kbd> ставить гру на паузу і знімає з неї; <kbd>+</kbd> і <kbd>-</kbd> перемикають швидкість. На паузі світ завмирає, але рухати камеру, оглядати й будувати можна й далі. Гра не ставить себе на паузу, коли ви перемикаєтеся на інше вікно, тож операцію можна лишити працювати у фоні. А от повернення до термінала клавішею <kbd>F1</kbd> ставить її на паузу.</p>
+      <p>Гра автоматично зберігається кожні 5 днів (це можна змінити в Налаштуваннях).</p>
 
-      <h2 id="winning">Winning and losing</h2>
-      <p>The goal is shown at the top of the screen and in the briefing.</p>
+      <h2 id="winning">Перемога і провал</h2>
+      <p>Мету показано вгорі екрана та в інструктажі.</p>
       <ul>
-        <li><strong>Connect all consumers.</strong> The first operations end as soon as every customer is receiving everything it needs.</li>
-        <li><strong>Keep everyone Content.</strong> Most operations ask for every customer to be fully supplied <em>and</em> Content at the same time for a number of consecutive days. A progress bar counts the streak. If anyone slips, the streak resets to zero.</li>
-        <li><strong>Special objectives.</strong> Some later operations add their own twist, such as a deadline, a minimum budget at the end, or a different target entirely. The briefing spells it out.</li>
+        <li><strong>Під’єднайте всіх споживачів.</strong> Перші операції завершуються, щойно кожен клієнт отримує все, що йому потрібно.</li>
+        <li><strong>Тримайте всіх задоволеними.</strong> Більшість операцій вимагає, щоб кожен клієнт був повністю забезпечений <em>і</em> перебував у стані «задоволений» одночасно, кілька днів поспіль. Серію відлічує смуга прогресу. Якщо хтось похитнеться, серія обнуляється.</li>
+        <li><strong>Особливі цілі.</strong> Деякі пізніші операції додають свою родзинку: термін, мінімальний бюджет на фініші або зовсім іншу ціль. Інструктаж усе пояснить.</li>
       </ul>
-      <p>An operation fails if your budget hits the credit limit, or if it has a deadline and time runs out. You can retry straight away or return to the terminal.</p>
-      <p>When you win, you're promoted and the day you finished on is recorded as your <strong>best day</strong> for that operation (lower is better). Each operation has its own leaderboard on Steam.</p>
+      <p>Операція провалюється, якщо бюджет сягає кредитного ліміту або якщо в неї є термін і час вийшов. Можна одразу спробувати ще раз або повернутися до термінала.</p>
+      <p>Після перемоги вас підвищують, а день завершення записується як ваш <strong>рекорд</strong> для цієї операції (що менше, то краще). Кожна операція має власну таблицю лідерів у Steam.</p>
 
-      <h2 id="after-the-campaign">After the campaign</h2>
-      <p>Finish the campaign and two more ways to play open up on your terminal:</p>
+      <h2 id="after-the-campaign">Після кампанії</h2>
+      <p>Пройдіть кампанію — і на вашому терміналі відкриються ще два способи гри:</p>
       <ul>
-        <li><strong>Freelance Operations</strong> generates a fresh contract every time: a random map with 3 to 5 sources of at least three types, 4 to 10 customers and 3 to 5 mana types. Customers are dealt so the same kind rarely shows up twice. Every component and upgrade is available, and you work within the credit limit your career has earned. Keep every customer Content for the required streak, which is longer on maps with more customers. A finished job closes with <strong>Contract Complete</strong>; Freelance work doesn't change your title. It also brings customers you won't meet in the campaign. See <a href="buildings.html#freelance-customers">Freelance customers</a>.</li>
-        <li><strong>Custom Requisitions</strong> (Form 27-B) lets you design your own job. You pick the map size, 1 to 8 sources, 2 to 12 customers, the starting budget, which mana types appear, the goal and how long it must hold, your credit limit, and an optional deadline. The form checks your plan as you fill it in: a field turns red when the job can't be built, and Generate waits until it's fixed. A finished job closes with <strong>Requisition Complete</strong>.</li>
+        <li><strong>Позаштатні операції</strong> щоразу створюють новий контракт: випадкову карту з 3–5 джерелами щонайменше трьох типів, 4–10 клієнтами і 3–5 типами мани. Клієнтів роздають так, щоб той самий вид рідко траплявся двічі. Доступні всі компоненти й посилення, а працюєте ви в межах кредитного ліміту, заробленого за кар’єру. Тримайте кожного клієнта в стані «задоволений» упродовж потрібної серії днів — що більше клієнтів на карті, то вона довша. Виконане завдання закривається вікном <strong>Контракт виконано</strong>; позаштатна робота посади не змінює. А ще тут трапляються клієнти, яких у кампанії не зустріти. Див. <a href="buildings.html#freelance-customers">Позаштатні клієнти</a>.</li>
+        <li><strong>Індивідуальні заявки</strong> (Форма 27-Б) дають змогу скласти власне завдання. Ви обираєте розмір карти, від 1 до 8 джерел, від 2 до 12 клієнтів, початковий бюджет, типи мани на карті, мету і скільки днів її утримувати, кредитний ліміт і, за бажанням, термін. Форма перевіряє план ще під час заповнення: поле стає червоним, коли таке завдання неможливо побудувати, і кнопка «Створити операцію» чекає, доки це не виправлять. Виконане завдання закривається вікном <strong>Заявку виконано</strong>.</li>
       </ul>
-      <p>Two more things work with both:</p>
+      <p>Ще дві речі працюють для обох:</p>
       <ul>
-        <li><strong>Contract of the Day</strong> arrives earlier, once every component is unlocked (after The Filtering Problem). The Grimoire offers one contract a day, seeded by the date, so everyone plays the same map that day, with its own leaderboard.</li>
-        <li><strong>Contract codes.</strong> Every Freelance contract, Custom Requisition and daily contract has a 16-character code, shown in its briefing, the pause menu and the completion screen. Type or paste one into Form 27-B's Contract Code row to play the same map, or share it with a friend.</li>
+        <li><strong>Контракт дня</strong> з’являється раніше — щойно відкриються всі компоненти (після операції «Проблема фільтрації»). Гримуар пропонує один контракт на день, згенерований за датою, тож того дня всі грають на одній і тій самій карті, з окремою таблицею лідерів.</li>
+        <li><strong>Коди контрактів.</strong> Кожен позаштатний контракт, індивідуальна заявка й контракт дня має 16-символьний код: його видно в інструктажі, у меню паузи та на екрані завершення. Введіть або вставте код у рядок «Код контракту» Форми 27-Б, щоб зіграти ту саму карту, або поділіться ним із другом.</li>
       </ul>
-      <p>Form 27-B offers three goals:</p>
+      <p>Форма 27-Б пропонує три цілі:</p>
       <ul>
-        <li><strong>Satisfaction Threshold:</strong> keep every customer fully supplied and Content for the set number of days.</li>
-        <li><strong>Connect All Consumers:</strong> supply every customer with everything it needs.</li>
-        <li><strong>Overload a Citadel:</strong> the map always includes a <a href="buildings.html#dark-citadel">Dark Citadel</a>. Deliver at least 150% of its total need for the set number of days. It needs at least four sources and all four of the Citadel's mana types approved.</li>
+        <li><strong>Поріг задоволеності:</strong> тримайте кожного клієнта повністю забезпеченим і в стані «задоволений» задану кількість днів.</li>
+        <li><strong>Під’єднати всіх споживачів:</strong> забезпечте кожного клієнта всім, що йому потрібно.</li>
+        <li><strong>Перевантажити цитадель:</strong> на карті завжди є <a href="buildings.html#dark-citadel">Темна цитадель</a>. Подавайте їй щонайменше 150% її загальної потреби задану кількість днів. Для цього потрібні щонайменше чотири джерела, а всі чотири типи мани Цитаделі мають бути серед затверджених.</li>
       </ul>
-      <nav class="fm-pager" aria-label="Previous and next page">
-        <a class="prev" href="index.html"><span>← Previous</span>Overview</a>
-        <a class="next" href="mana.html"><span>Next →</span>Energy Types</a>
+      <nav class="fm-pager" aria-label="Попередня й наступна сторінки">
+        <a class="prev" href="index.html"><span>← Назад</span>Огляд</a>
+        <a class="next" href="mana.html"><span>Далі →</span>Типи енергії</a>
       </nav>
     </main>
   </div>
 
   <footer class="site-footer">
-    <p>Field Manual written for <em>Arcana, Gas &amp; Waterworks Inc.</em> version 1.1.0 · <a href="../">agw-game.com</a></p>
-    <p>© 2026 Shawn Rider <em>"Games for people who play."</em></p>
+    <p>Польовий посібник написано для <em>ТОВ «Аркана, Газ і Водоканал»</em>, версія 1.1.0 · <a href="../">agw-game.com</a></p>
+    <p>© 2026 Shawn Rider <em>«Ігри для тих, хто грає».</em></p>
   </footer>
 
   <!-- Text for the scripts (../lang.js); tools/l10n_site.py translates it -->
   <template id="l10n-js">
-    <p data-k="fm.table">Table</p>
-    <p data-k="fm.table_scrolls">{table} (scrolls sideways)</p>
-    <p data-k="fm.scroll_hint">Scroll sideways for more columns</p>
-    <p data-k="fm.no_results">No entries found. Try another word.</p>
-    <p data-k="fm.no_results_announce">No entries found.</p>
-    <p data-k="fm.results.one">{n} result. Press the down arrow to browse it.</p>
-    <p data-k="fm.results.other">{n} results. Press the down arrow to browse them.</p>
+    <p data-k="fm.table">Таблиця</p>
+    <p data-k="fm.table_scrolls">{table} (прокручується вбік)</p>
+    <p data-k="fm.scroll_hint">Прокрутіть убік, щоб побачити інші стовпці</p>
+    <p data-k="fm.no_results">Нічого не знайдено. Спробуйте інше слово.</p>
+    <p data-k="fm.no_results_announce">Нічого не знайдено.</p>
+    <p data-k="fm.results.one">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
+    <p data-k="fm.results.other">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.few">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p><p data-k="fm.results.many">Знайдено: {n}. Натисніть стрілку вниз, щоб переглянути.</p>
   </template>
 
   <script src="../../lang.js"></script>
