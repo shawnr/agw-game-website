@@ -1,0 +1,711 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field Manual Shots</title>
+<style>
+:root { --bg:#14151a; --card:#1d1f26; --fg:#e8e4d8; --dim:#9a968a; --amber:#e6b33a; --bad:#ff6b5a; --ok:#6fd38a; --box:#39c6ff; }
+* { box-sizing: border-box; }
+body { margin:0; padding:16px; background:var(--bg); color:var(--fg); font:14px/1.45 -apple-system, system-ui, sans-serif; }
+h1 { font-size:20px; margin:0 0 4px; } .sub { color:var(--dim); margin:0 0 16px; }
+.bar { display:flex; gap:16px; align-items:center; margin-bottom:16px; flex-wrap:wrap; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 520px), 1fr)); gap:16px; }
+.card { background:var(--card); border-radius:8px; padding:12px; min-width:0; }
+.card h2 { font-size:15px; margin:0 0 6px; display:flex; gap:8px; align-items:baseline; flex-wrap:wrap; }
+.id { color:var(--amber); font-family:ui-monospace, monospace; }
+.size { color:var(--dim); font-weight:normal; font-size:12px; }
+.shot { position:relative; display:inline-block; max-width:100%; line-height:0; background:#000; }
+.shot img { max-width:100%; height:auto; display:block; image-rendering:pixelated; }
+.co { position:absolute; border:2px solid var(--box); border-radius:3px; pointer-events:none; }
+.co span { position:absolute; left:-2px; top:-18px; background:var(--box); color:#000; font:600 11px/16px system-ui; padding:0 4px; white-space:nowrap; border-radius:2px; }
+body.nocall .co { display:none; }
+.ok { color:var(--ok); } .bad { color:var(--bad); }
+.meta { color:var(--dim); font-size:12px; margin-top:6px; overflow-wrap:anywhere; }
+details { margin-top:6px; font-size:12px; color:var(--dim); } pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+</style></head><body class="nocall">
+<h1>Field Manual shots</h1>
+<p class="sub">Captured by <code>love . --test fm_shots</code>. Callout boxes come from each JSON sidecar; they are not in the PNGs.</p>
+<div class="bar"><label><input type="checkbox" onchange="document.body.classList.toggle('nocall', !this.checked)"> Show callout boxes (preview only, not in the PNGs)</label></div>
+<div class="grid">
+
+<div class="card">
+<h2><span class="id">M1</span> fm-map <span class="size">1280x720</span></h2>
+<div class="shot"><img src="fm-map.png" width="1280" height="720" alt="Hex map of an operation with labelled sources, customers, hybrids, conduits, a splitter and transformer, and the goal bar, budget readout, speed button, Info tab and minimap." loading="lazy">
+<div class="co" style="left:11.563%;top:18.889%;width:3.203%;height:5.694%"><span>source</span></div>
+<div class="co" style="left:27.734%;top:25.972%;width:3.203%;height:5.694%"><span>customer</span></div>
+<div class="co" style="left:43.906%;top:33.194%;width:2.891%;height:5.139%"><span>mood ring</span></div>
+<div class="co" style="left:44.766%;top:37.917%;width:1.250%;height:1.250%"><span>need dots (bright = supplied)</span></div>
+<div class="co" style="left:59.922%;top:54.306%;width:3.203%;height:5.694%"><span>hybrid</span></div>
+<div class="co" style="left:11.563%;top:18.889%;width:19.297%;height:12.778%"><span>conduit with pulses</span></div>
+<div class="co" style="left:62.500%;top:33.472%;width:2.656%;height:4.722%"><span>splitter</span></div>
+<div class="co" style="left:50.938%;top:40.556%;width:2.656%;height:4.722%"><span>transformer</span></div>
+<div class="co" style="left:0.781%;top:4.722%;width:60.156%;height:4.444%"><span>goal and streak bar</span></div>
+<div class="co" style="left:73.750%;top:0.556%;width:3.750%;height:2.083%"><span>budget and credit limit</span></div>
+<div class="co" style="left:83.125%;top:0.556%;width:6.875%;height:2.083%"><span>daily income</span></div>
+<div class="co" style="left:91.250%;top:0.556%;width:6.875%;height:2.083%"><span>day</span></div>
+<div class="co" style="left:45.625%;top:89.722%;width:8.750%;height:6.389%"><span>speed control</span></div>
+<div class="co" style="left:0.000%;top:43.889%;width:3.125%;height:11.667%"><span>[Info] tab</span></div>
+<div class="co" style="left:0.625%;top:75.556%;width:14.063%;height:19.444%"><span>minimap</span></div>
+<div class="co" style="left:0.000%;top:96.111%;width:100.000%;height:3.889%"><span>taskbar</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> A typical operation. Sources on one side, customers on the other, and the conduits you build between them.</div>
+<div class="meta"><b>Alt:</b> Hex map of an operation with labelled sources, customers, hybrids, conduits, a splitter and transformer, and the goal bar, budget readout, speed button, Info tab and minimap.</div>
+<div class="meta">op scenario_3 &middot; seed 3 &middot; zoom 0.85</div>
+</div>
+<div class="card">
+<h2><span class="id">M2</span> fm-tip-customer-short <span class="size">500x300</span></h2>
+<div class="shot"><img src="fm-tip-customer-short.png" width="500" height="300" alt="Tooltip for a wizard academy: status annoyed, declining, arcana 13.8 of 14 marked short, fire and water OK." loading="lazy">
+<div class="co" style="left:22.400%;top:55.000%;width:44.000%;height:6.667%"><span>got / need</span></div>
+<div class="co" style="left:62.400%;top:55.000%;width:4.000%;height:6.667%"><span>!! means short</span></div>
+<div class="co" style="left:22.400%;top:47.333%;width:32.000%;height:6.667%"><span>declining trend</span></div>
+<div class="co" style="left:66.400%;top:78.000%;width:14.000%;height:6.667%"><span>mood multiplier</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> Hovering a customer shows what each mana type receives against what it needs. The !! marks a type that's short.</div>
+<div class="meta"><b>Alt:</b> Tooltip for a wizard academy: status annoyed, declining, arcana 13.8 of 14 marked short, fire and water OK.</div>
+<div class="meta">op scenario_2 &middot; seed 2 &middot; zoom 1.5</div>
+<details><summary>Text drawn in the frame</summary><pre>Злиття Ханум
+Полум’я Маліні
+Джерело Іхлас
+Пласт Підзем’я
+Болото Вічного
+Смороду
+Академія Тульси
+Дума
+Ліліпутські
+стайні
+Відьмачі ферми
+Пост на
+перехресті
+Ринок Оркоз
+МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 5 дн.
+Академія Тульси Дума
+Стан: роздратований
+  v погіршується
+  Аркана: 13,8 / 14 !!
+  Вогонь: 13,6 / 3 ОК
+  Вода: 14,0 / 2 ОК
+  Дохід: 33,8 ЗК/день (x0,90)
+  Взаємодія: -20% доходу (Хмари пари)
+&gt; 1x
+[/] КЛАВІШІ
+СКАСУВАТИ x3  (CTRL+Z)
+Інфо
+ТЕРМІНАЛ ЯСНОВИДІННЯ AG&amp;W v8.0.8
+День 2 [1x]
++27,1/день
+239 ЗК
+ / -200
+Nobody and the NeckRomancers - If It Don't Bite
+Nobody and the NeckRomancers - If It Don't Bite
+Робочий стіл
+Польові оп.
+Гримуар</pre></details>
+</div>
+<div class="card">
+<h2><span class="id">M3</span> fm-mood-content <span class="size">220x180</span></h2>
+<div class="shot"><img src="fm-mood-content.png" width="220" height="180" alt="Customer icon with its Content ring." loading="lazy">
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> Customer moods, from Content to Furious. Angry and Furious customers pay nothing.</div>
+<div class="meta"><b>Alt:</b> Customer icon with its Content ring.</div>
+<div class="meta">op scenario_2 &middot; seed 2 &middot; zoom 1.5</div>
+</div>
+<div class="card">
+<h2><span class="id">M3</span> fm-mood-annoyed <span class="size">220x180</span></h2>
+<div class="shot"><img src="fm-mood-annoyed.png" width="220" height="180" alt="Customer icon with its Annoyed ring." loading="lazy">
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> Customer moods, from Content to Furious. Angry and Furious customers pay nothing.</div>
+<div class="meta"><b>Alt:</b> Customer icon with its Annoyed ring.</div>
+<div class="meta">op scenario_2 &middot; seed 2 &middot; zoom 1.5</div>
+</div>
+<div class="card">
+<h2><span class="id">M3</span> fm-mood-frustrated <span class="size">220x180</span></h2>
+<div class="shot"><img src="fm-mood-frustrated.png" width="220" height="180" alt="Customer icon with its Frustrated ring." loading="lazy">
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> Customer moods, from Content to Furious. Angry and Furious customers pay nothing.</div>
+<div class="meta"><b>Alt:</b> Customer icon with its Frustrated ring.</div>
+<div class="meta">op scenario_2 &middot; seed 2 &middot; zoom 1.5</div>
+</div>
+<div class="card">
+<h2><span class="id">M3</span> fm-mood-angry <span class="size">220x180</span></h2>
+<div class="shot"><img src="fm-mood-angry.png" width="220" height="180" alt="Customer icon with its Angry ring." loading="lazy">
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> Customer moods, from Content to Furious. Angry and Furious customers pay nothing.</div>
+<div class="meta"><b>Alt:</b> Customer icon with its Angry ring.</div>
+<div class="meta">op scenario_2 &middot; seed 2 &middot; zoom 1.5</div>
+</div>
+<div class="card">
+<h2><span class="id">M3</span> fm-mood-furious <span class="size">220x180</span></h2>
+<div class="shot"><img src="fm-mood-furious.png" width="220" height="180" alt="Customer icon with its Furious ring." loading="lazy">
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> Customer moods, from Content to Furious. Angry and Furious customers pay nothing.</div>
+<div class="meta"><b>Alt:</b> Customer icon with its Furious ring.</div>
+<div class="meta">op scenario_2 &middot; seed 2 &middot; zoom 1.5</div>
+</div>
+<div class="card">
+<h2><span class="id">M4</span> fm-conduit-drawing <span class="size">974x333</span></h2>
+<div class="shot"><img src="fm-conduit-drawing.png" width="974" height="333" alt="A conduit being drawn from a ley line nexus through a pinned waypoint to an academy, with a prediction panel showing arcana arriving just under the need of 14, marked short." loading="lazy">
+<div class="co" style="left:20.534%;top:49.249%;width:4.928%;height:14.414%"><span>source</span></div>
+<div class="co" style="left:38.809%;top:32.432%;width:4.107%;height:12.012%"><span>pinned waypoint</span></div>
+<div class="co" style="left:20.534%;top:31.231%;width:47.639%;height:32.432%"><span>route preview</span></div>
+<div class="co" style="left:1.027%;top:2.402%;width:71.869%;height:12.613%"><span>cost line</span></div>
+<div class="co" style="left:67.351%;top:56.456%;width:31.006%;height:38.739%"><span>prediction panel</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> Drawing a conduit. Click open ground to pin the route; the prediction shows what will arrive before you commit.</div>
+<div class="meta"><b>Alt:</b> A conduit being drawn from a ley line nexus through a pinned waypoint to an academy, with a prediction panel showing arcana arriving just under the need of 14, marked short.</div>
+<div class="meta">op scenario_2 &middot; seed 2 &middot; zoom 1</div>
+<details><summary>Text drawn in the frame</summary><pre>13,6/14
+Злиття Ханум
+Полум’я Маліні
+Джерело Іхлас
+Пласт Підзем’я
+Болото Вічного
+Смороду
+Академія Тульси
+Дума
+Ліліпутські
+стайні
+Відьмачі ферми
+Пост на
+перехресті
+Ринок Оркоз
+МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 5 дн.
+Вартість: 70 ЗК
+Клік по вільній землі: закріпити маршрут  •  Права кнопка: зняти точку
+ПРОГНОЗ
+  Аркана надходить: 13,6
+  Потреба: 14  МАЛО
+  Ретранслятор обнуляє втрати
+  Втрати: -1,4 на 7 гексів
+&gt; 1x
+[/] КЛАВІШІ
+Інфо
+ТЕРМІНАЛ ЯСНОВИДІННЯ AG&amp;W v8.0.8
+День 1 [1x]
++0,0/день
+500 ЗК
+ / -200
+Nobody and the NeckRomancers - If It Don't Bite
+Nobody and the NeckRomancers - If It Don't Bite
+Робочий стіл
+Польові оп.
+Гримуар</pre></details>
+</div>
+<div class="card">
+<h2><span class="id">M5</span> fm-tip-conduit-dissipation <span class="size">472x284</span></h2>
+<div class="shot"><img src="fm-tip-conduit-dissipation.png" width="472" height="284" alt="Tooltip on an arcana conduit: delivering 13.8 of 15, dissipation minus 1.2." loading="lazy">
+<div class="co" style="left:41.525%;top:60.211%;width:46.610%;height:7.042%"><span>delivered / capacity</span></div>
+<div class="co" style="left:41.525%;top:68.310%;width:29.661%;height:7.042%"><span>distance loss</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> A conduit's tooltip shows how much it delivers and how much it loses to distance.</div>
+<div class="meta"><b>Alt:</b> Tooltip on an arcana conduit: delivering 13.8 of 15, dissipation minus 1.2.</div>
+<div class="meta">op scenario_2 &middot; seed 2 &middot; zoom 1.5</div>
+<details><summary>Text drawn in the frame</summary><pre>Злиття Ханум
+Полум’я Маліні
+Джерело Іхлас
+Пласт Підзем’я
+Болото Вічного
+Смороду
+Академія Тульси
+Дума
+Ліліпутські
+стайні
+Відьмачі ферми
+Пост на
+перехресті
+Ринок Оркоз
+МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 5 дн.
+Канал (Аркана)
+  Доставляє: 13,8 / 15
+  Втрати: -1,2
+  Права кнопка — параметри
+&gt; 1x
+[/] КЛАВІШІ
+СКАСУВАТИ x3  (CTRL+Z)
+Інфо
+ТЕРМІНАЛ ЯСНОВИДІННЯ AG&amp;W v8.0.8
+День 2 [1x]
++30,1/день
+239 ЗК
+ / -200
+Nobody and the NeckRomancers - If It Don't Bite
+Nobody and the NeckRomancers - If It Don't Bite
+Робочий стіл
+Польові оп.
+Гримуар</pre></details>
+</div>
+<div class="card">
+<h2><span class="id">M6</span> fm-radial-build-root <span class="size">420x420</span></h2>
+<div class="shot"><img src="fm-radial-build-root.png" width="420" height="420" alt="Radial menu with Field Manual, Build and Demolish." loading="lazy">
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> Right-click to open the radial menu. Build lists every component you've unlocked, with its price.</div>
+<div class="meta"><b>Alt:</b> Radial menu with Field Manual, Build and Demolish.</div>
+<div class="meta">op scenario_4 &middot; seed 4</div>
+<details><summary>Text drawn in the frame</summary><pre>Вузол Нічника
+Попелястий
+розлом
+Сочило Порожніх
+Місць
+Болота
+Калюжохмура
+Сертифікація
+магічних
+ліцензій
+Кажани з уцінки
+Гардхоум Депо
+Грибні поля
+Взуттєва ферма
+Роуг
+Маєтки Міміків
+Розпродаж
+Шипоноса
+Лігво Палія
+Лавка Всеє по
+Гривні
+Коледж
+гомеопатичної
+магії
+МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 10 дн.
+|| ПАУЗА
+[/] КЛАВІШІ
+Будувати
+Інфо
+ТЕРМІНАЛ ЯСНОВИДІННЯ AG&amp;W v8.0.8
+День 1 [1x] [П]
++0,0/день
+1000 ЗК
+ / -500
+Nobody and the NeckRomancers - If It Don't Bite
+Nobody and the NeckRomancers - If It Don't Bite
+Робочий стіл
+Польові оп.
+Гримуар</pre></details>
+</div>
+<div class="card">
+<h2><span class="id">M6</span> fm-radial-build-submenu <span class="size">420x420</span></h2>
+<div class="shot"><img src="fm-radial-build-submenu.png" width="420" height="420" alt="The Build submenu showing Relay Station, Splitter, Transformer, Battery and Filter with prices, Splitter hovered." loading="lazy">
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> Right-click to open the radial menu. Build lists every component you've unlocked, with its price.</div>
+<div class="meta"><b>Alt:</b> The Build submenu showing Relay Station, Splitter, Transformer, Battery and Filter with prices, Splitter hovered.</div>
+<div class="meta">op scenario_4 &middot; seed 4</div>
+<details><summary>Text drawn in the frame</summary><pre>Вузол Нічника
+Попелястий
+розлом
+Сочило Порожніх
+Місць
+Болота
+Калюжохмура
+Сертифікація
+магічних
+ліцензій
+Кажани з уцінки
+Гардхоум Депо
+Грибні поля
+Взуттєва ферма
+Роуг
+Маєтки Міміків
+Розпродаж
+Шипоноса
+Лігво Палія
+Лавка Всеє по
+Гривні
+Коледж
+гомеопатичної
+магії
+МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 10 дн.
+|| ПАУЗА
+[/] КЛАВІШІ
+[ ПАУЗА — натисніть SPACE або клацніть &gt;&gt; ]
+50ЗК
+30ЗК
+100ЗК
+75ЗК
+60ЗК
+Гілкувач
+Інфо
+ТЕРМІНАЛ ЯСНОВИДІННЯ AG&amp;W v8.0.8
+День 1 [1x] [П]
++0,0/день
+1000 ЗК
+ / -500
+Nobody and the NeckRomancers - If It Don't Bite
+Nobody and the NeckRomancers - If It Don't Bite
+Робочий стіл
+Польові оп.
+Гримуар</pre></details>
+</div>
+<div class="card">
+<h2><span class="id">M7</span> fm-mixed-raw-vs-filtered <span class="size">961x412</span></h2>
+<div class="shot"><img src="fm-mixed-raw-vs-filtered.png" width="961" height="412" alt="A two-type spring feeding a farm with a two-colored raw line inside a Fertile Growth zone, and a filter next to it sending an insulated water line with a grey sheath." loading="lazy">
+<div class="co" style="left:44.329%;top:10.680%;width:4.995%;height:11.650%"><span>mixed source</span></div>
+<div class="co" style="left:4.683%;top:10.680%;width:44.641%;height:84.466%"><span>raw two-tone line</span></div>
+<div class="co" style="left:32.258%;top:22.330%;width:14.672%;height:17.476%"><span>Fertile Growth zone</span></div>
+<div class="co" style="left:51.925%;top:11.650%;width:4.162%;height:9.709%"><span>filter</span></div>
+<div class="co" style="left:51.509%;top:10.680%;width:44.641%;height:26.214%"><span>insulated line</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> Left: a raw mixed line carries both types and reacts with itself. Right: a Filter sends one type on an insulated line.</div>
+<div class="meta"><b>Alt:</b> A two-type spring feeding a farm with a two-colored raw line inside a Fertile Growth zone, and a filter next to it sending an insulated water line with a grey sheath.</div>
+<div class="meta">op scenario_4 &middot; seed 4 &middot; zoom 1</div>
+</div>
+<div class="card">
+<h2><span class="id">M7</span> fm-mixed-tip-raw <span class="size">524x274</span></h2>
+<div class="shot"><img src="fm-mixed-tip-raw.png" width="524" height="274" alt="Tooltip on a raw earth and water conduit: 7.5 of each type, raw mixed energy reacts with itself." loading="lazy">
+<div class="co" style="left:16.794%;top:43.066%;width:38.168%;height:15.693%"><span>per-type share</span></div>
+<div class="co" style="left:16.794%;top:68.248%;width:80.153%;height:7.299%"><span>reacts with itself</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> A raw mixed conduit carries both types, half its capacity each, and reacts with itself.</div>
+<div class="meta"><b>Alt:</b> Tooltip on a raw earth and water conduit: 7.5 of each type, raw mixed energy reacts with itself.</div>
+<div class="meta">op scenario_4</div>
+<details><summary>Text drawn in the frame</summary><pre>Ф
+Г
+Вузол Нічника
+Попелястий
+розлом
+Сочило Порожніх
+Місць
+Болота
+Калюжохмура
+Сертифікація
+магічних
+ліцензій
+Кажани з уцінки
+Гардхоум Депо
+Грибні поля
+Взуттєва ферма
+Роуг
+Маєтки Міміків
+Розпродаж
+Шипоноса
+Лігво Палія
+Лавка Всеє по
+Гривні
+Коледж
+гомеопатичної
+магії
+МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 10 дн.
+Канал (Земля + Вода)
+  Доставляє: 13,4 / 15
+    Земля: 6,7 / 7,5
+    Вода: 6,7 / 7,5
+  Втрати: -1,6
+  Сира змішана енергія реагує сама з собою
+  Права кнопка — параметри
+[Родючий ріст]
+&gt; 1x
+[/] КЛАВІШІ
+СКАСУВАТИ x9  (CTRL+Z)
+Інфо
+ТЕРМІНАЛ ЯСНОВИДІННЯ AG&amp;W v8.0.8
+День 3 [1x]
++50,0/день
+1092 ЗК
+ / -500
+Nobody and the NeckRomancers - If It Don't Bite
+Nobody and the NeckRomancers - If It Don't Bite
+Робочий стіл
+Польові оп.
+Гримуар</pre></details>
+</div>
+<div class="card">
+<h2><span class="id">M7</span> fm-mixed-tip-filter <span class="size">604x251</span></h2>
+<div class="shot"><img src="fm-mixed-tip-filter.png" width="604" height="251" alt="Filter tooltip: allows water, insulated output at half capacity." loading="lazy">
+<div class="co" style="left:14.570%;top:47.012%;width:28.146%;height:7.968%"><span>allowed type</span></div>
+<div class="co" style="left:14.570%;top:56.175%;width:82.781%;height:7.968%"><span>half capacity</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> A Filter lets one type through on an insulated line at half capacity.</div>
+<div class="meta"><b>Alt:</b> Filter tooltip: allows water, insulated output at half capacity.</div>
+<div class="meta">op scenario_4</div>
+<details><summary>Text drawn in the frame</summary><pre>Ф
+Г
+Вузол Нічника
+Попелястий
+розлом
+Сочило Порожніх
+Місць
+Болота
+Калюжохмура
+Сертифікація
+магічних
+ліцензій
+Кажани з уцінки
+Гардхоум Депо
+Грибні поля
+Взуттєва ферма
+Роуг
+Маєтки Міміків
+Розпродаж
+Шипоноса
+Лігво Палія
+Лавка Всеє по
+Гривні
+Коледж
+гомеопатичної
+магії
+МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 10 дн.
+Фільтр
+  Утримання: 3 ЗК/день
+  Пропускає: Вода
+  Ізольований вихід: половина пропускної здатності
+  Вх.: 7,3  -&gt;  Вих.: 7,3
+  Shift+клік змінює дозволений тип
+  Права кнопка — параметри
+&gt; 1x
+[/] КЛАВІШІ
+СКАСУВАТИ x9  (CTRL+Z)
+Інфо
+ТЕРМІНАЛ ЯСНОВИДІННЯ AG&amp;W v8.0.8
+День 3 [1x]
++50,0/день
+1095 ЗК
+ / -500
+Nobody and the NeckRomancers - If It Don't Bite
+Nobody and the NeckRomancers - If It Don't Bite
+Робочий стіл
+Польові оп.
+Гримуар</pre></details>
+</div>
+<div class="card">
+<h2><span class="id">M7</span> fm-mixed-tip-source <span class="size">706x205</span></h2>
+<div class="shot"><img src="fm-mixed-tip-source.png" width="706" height="205" alt="Mud spring tooltip: produces 15 earth and 15 water, with a hint to place a filter next to it." loading="lazy">
+<div class="co" style="left:2.266%;top:46.341%;width:31.161%;height:20.976%"><span>two types</span></div>
+<div class="co" style="left:2.266%;top:68.780%;width:96.317%;height:9.756%"><span>filter hint</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> A mixed source produces two types at once.</div>
+<div class="meta"><b>Alt:</b> Mud spring tooltip: produces 15 earth and 15 water, with a hint to place a filter next to it.</div>
+<div class="meta">op scenario_4</div>
+<details><summary>Text drawn in the frame</summary><pre>Ф
+Г
+Вузол Нічника
+Попелястий
+розлом
+Сочило Порожніх
+Місць
+Болота
+Калюжохмура
+Сертифікація
+магічних
+ліцензій
+Кажани з уцінки
+Гардхоум Депо
+Грибні поля
+Взуттєва ферма
+Роуг
+Маєтки Міміків
+Розпродаж
+Шипоноса
+Лігво Палія
+Лавка Всеє по
+Гривні
+Коледж
+гомеопатичної
+магії
+МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 10 дн.
+Болота Калюжохмура
+  Виробляє: Земля (15)
+  Виробляє: Вода (15)
+  Змішане джерело: поставте поруч фільтр, щоб розділити типи енергії
+  Виходить: 22,5 через 2 канали (по 11,3)
+&gt; 1x
+[/] КЛАВІШІ
+СКАСУВАТИ x9  (CTRL+Z)
+Інфо
+ТЕРМІНАЛ ЯСНОВИДІННЯ AG&amp;W v8.0.8
+День 3 [1x]
++50,0/день
+1097 ЗК
+ / -500
+Nobody and the NeckRomancers - If It Don't Bite
+Nobody and the NeckRomancers - If It Don't Bite
+Робочий стіл
+Польові оп.
+Гримуар</pre></details>
+</div>
+<div class="card">
+<h2><span class="id">M8</span> fm-inspector <span class="size">562x312</span></h2>
+<div class="shot"><img src="fm-inspector.png" width="562" height="312" alt="Interaction inspector over the hex before a Wizard Academy where an arcana and a fire conduit share it: Enchanted Flames, arcana plus fire, beneficial, 100 percent because the conduits share a hex." loading="lazy">
+<div class="co" style="left:9.964%;top:32.692%;width:19.217%;height:34.615%"><span>reacting hex</span></div>
+<div class="co" style="left:23.488%;top:4.487%;width:74.021%;height:91.026%"><span>inspector panel</span></div>
+<div class="co" style="left:24.911%;top:36.538%;width:67.616%;height:6.410%"><span>strength</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> Click a reacting hex to see which interaction it is and whether it's at full strength (stacked) or half (adjacent). A building's own hex never reacts; the zone is on the hex before the academy, where the two conduits share it.</div>
+<div class="meta"><b>Alt:</b> Interaction inspector over the hex before a Wizard Academy where an arcana and a fire conduit share it: Enchanted Flames, arcana plus fire, beneficial, 100 percent because the conduits share a hex.</div>
+<div class="meta">op scenario_2 &middot; seed 2 &middot; zoom 1.5</div>
+<details><summary>Text drawn in the frame</summary><pre>Злиття Ханум
+Полум’я Маліні
+Джерело Іхлас
+Пласт Підзем’я
+Болото Вічного
+Смороду
+Академія Тульси
+Дума
+Ліліпутські
+стайні
+Відьмачі ферми
+Пост на
+перехресті
+Ринок Оркоз
+МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 5 дн.
+&gt; 1x
+[/] КЛАВІШІ
+СКАСУВАТИ x3  (CTRL+Z)
+Інфо
+ВЗАЄМОДІЯ
+Зачароване полум’я
+Поєднує: 
+Аркана
+ + 
+Вогонь
+Тип: Корисна
+Сила: 100% (канали на спільному гексі)
+  Зачароване полум’я підтримує жар у
+  кожному вогняному каналі мережі, тож
+  вогонь доходить далі, але сила
+  взаємодії різна: вогонь втрачає 0,1 на
+  гекс замість 0,2, коли канал аркани й
+  канал вогню ділять гекс, і 0,15 на
+  гекс, коли канали йдуть поруч.
+ТЕРМІНАЛ ЯСНОВИДІННЯ AG&amp;W v8.0.8
+День 2 [1x]
++33,8/день
+238 ЗК
+ / -200
+Nobody and the NeckRomancers - If It Don't Bite
+Nobody and the NeckRomancers - If It Don't Bite
+Робочий стіл
+Польові оп.
+Гримуар</pre></details>
+</div>
+<div class="card">
+<h2><span class="id">M9</span> fm-eruption-before <span class="size">496x426</span></h2>
+<div class="shot"><img src="fm-eruption-before.png" width="496" height="426" alt="Fire and gas conduits sharing the hex before a goblin bazaar, in their normal colors." loading="lazy">
+<div class="co" style="left:31.653%;top:54.930%;width:23.185%;height:26.995%"><span>hazard zone</span></div>
+<div class="co" style="left:3.024%;top:26.761%;width:55.444%;height:66.432%"><span>flashing conduits</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> The bazaar's fire and gas lines on an ordinary day, sharing the hex before it.</div>
+<div class="meta"><b>Alt:</b> Fire and gas conduits sharing the hex before a goblin bazaar, in their normal colors.</div>
+<div class="meta">op scenario_2 &middot; seed 2 &middot; zoom 1.2</div>
+</div>
+<div class="card">
+<h2><span class="id">M9</span> fm-eruption <span class="size">496x426</span></h2>
+<div class="shot"><img src="fm-eruption.png" width="496" height="426" alt="Fire and gas conduits flashing red where they share the hex before a goblin bazaar, with a hazard notice." loading="lazy">
+<div class="co" style="left:31.653%;top:54.930%;width:23.185%;height:26.995%"><span>hazard zone</span></div>
+<div class="co" style="left:3.024%;top:26.761%;width:55.444%;height:66.432%"><span>flashing conduits</span></div>
+<div class="co" style="left:46.371%;top:1.878%;width:50.403%;height:24.883%"><span>HAZARD notice</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> An eruption. Every conduit in the zone loses part of its flow until the next day's check.</div>
+<div class="meta"><b>Alt:</b> Fire and gas conduits flashing red where they share the hex before a goblin bazaar, with a hazard notice.</div>
+<div class="meta">op scenario_2 &middot; seed 2 &middot; zoom 1.2 &middot; forced true</div>
+<details><summary>Text drawn in the frame</summary><pre>Р
+Г
+Г
+Г
+Г
+Злиття Ханум
+Полум’я Маліні
+Джерело Іхлас
+Пласт Підзем’я
+Болото Вічного
+Смороду
+Академія Тульси
+Дума
+Ліліпутські
+стайні
+Відьмачі ферми
+Пост на
+перехресті
+Ринок Оркоз
+МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 5 дн.
+Відьмачі ферми
+Стан: задоволений
+  Земля: 6,2 / 3 ОК
+  Вода: 6,8 / 5 ОК
+  Дохід: 16,0 ЗК/день (x1,00)
+  Взаємодія: +13% доходу
+  Взаємодія: -20% доходу (Хмари пари)
+&gt; 1x
+[/] КЛАВІШІ
+СКАСУВАТИ x10  (CTRL+Z)
+[НЕБЕЗПЕКА] Виверження!
+2 канали сьогодні
+втратили до 30%
+енергії.
+Інфо
+ТЕРМІНАЛ ЯСНОВИДІННЯ AG&amp;W v8.0.8
+День 4 [1x]
++99,4/день
+700 ЗК
+ / -200
+Nobody and the NeckRomancers - If It Don't Bite
+Nobody and the NeckRomancers - If It Don't Bite
+Робочий стіл
+Польові оп.
+Гримуар</pre></details>
+</div>
+<div class="card">
+<h2><span class="id">M9</span> fm-eruption-tip <span class="size">485x240</span></h2>
+<div class="shot"><img src="fm-eruption-tip.png" width="485" height="240" alt="Fire conduit tooltip showing minus 30 percent from the eruption." loading="lazy">
+<div class="co" style="left:20.412%;top:63.750%;width:76.289%;height:8.333%"><span>eruption loss</span></div>
+<div class="co" style="left:20.412%;top:54.167%;width:28.866%;height:8.333%"><span>distance loss</span></div>
+<div class="co" style="left:20.412%;top:82.917%;width:28.866%;height:8.333%"><span>zone tag</span></div>
+</div>
+<div class="meta ok">Expected text: all present</div>
+<div class="meta"><b>Caption:</b> An eruption shows on the conduit's tooltip, separate from its distance loss.</div>
+<div class="meta"><b>Alt:</b> Fire conduit tooltip showing minus 30 percent from the eruption.</div>
+<div class="meta">op scenario_2 &middot; forced true</div>
+<details><summary>Text drawn in the frame</summary><pre>Р
+Г
+Г
+Г
+Г
+Злиття Ханум
+Полум’я Маліні
+Джерело Іхлас
+Пласт Підзем’я
+Болото Вічного
+Смороду
+Академія Тульси
+Дума
+Ліліпутські
+стайні
+Відьмачі ферми
+Пост на
+перехресті
+Ринок Оркоз
+МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 5 дн.
+Канал (Вогонь)
+  Доставляє: 3,8 / 15
+  Втрати: -1,6
+  Виверження: -30% цього циклу (-1,7)
+  Права кнопка — параметри
+[Ризик вибуху]
+&gt; 1x
+[/] КЛАВІШІ
+СКАСУВАТИ x10  (CTRL+Z)
+Інфо
+ТЕРМІНАЛ ЯСНОВИДІННЯ AG&amp;W v8.0.8
+День 4 [1x]
++99,4/день
+706 ЗК
+ / -200
+Nobody and the NeckRomancers - If It Don't Bite
+Nobody and the NeckRomancers - If It Don't Bite
+Робочий стіл
+Польові оп.
+Гримуар</pre></details>
+</div>
+</div></body></html>

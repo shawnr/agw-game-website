@@ -1,0 +1,67 @@
+{
+  "callouts": [
+    {
+      "h": 48,
+      "label": "mixed source",
+      "w": 48,
+      "x": 426,
+      "y": 44
+    },
+    {
+      "h": 348,
+      "label": "raw two-tone line",
+      "w": 429,
+      "x": 45,
+      "y": 44
+    },
+    {
+      "h": 72,
+      "label": "Fertile Growth zone",
+      "w": 141,
+      "x": 310,
+      "y": 92
+    },
+    {
+      "h": 40,
+      "label": "filter",
+      "w": 40,
+      "x": 499,
+      "y": 48
+    },
+    {
+      "h": 108,
+      "label": "insulated line",
+      "w": 429,
+      "x": 495,
+      "y": 44
+    }
+  ],
+  "crop": {
+    "h": 412,
+    "w": 961,
+    "x": 190,
+    "y": 172
+  },
+  "drawn": [],
+  "file": "fm-mixed-raw-vs-filtered.png",
+  "forbidden": [],
+  "meta": {
+    "alt": "A two-type spring feeding a farm with a two-colored raw line inside a Fertile Growth zone, and a filter next to it sending an insulated water line with a grey sheath.",
+    "caption": "Left: a raw mixed line carries both types and reacts with itself. Right: a Filter sends one type on an insulated line.",
+    "center": [
+      10,
+      5
+    ],
+    "op": "scenario_4",
+    "seed": 4,
+    "zoom": 1
+  },
+  "missing": [],
+  "name": "fm-mixed-raw-vs-filtered",
+  "seq": 1,
+  "shot": "M7",
+  "window": {
+    "h": 720,
+    "w": 1280
+  }
+}

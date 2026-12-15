@@ -19,8 +19,9 @@ Callout drawing:
   - "side": "left" | "right" | "corner" for where the marker sits on a box.
 
 Usage (from the website repo root):
-    python3 fm-shots/figures.py            # update every page
+    python3 fm-shots/figures.py            # update every page (+ l10n/figures.<lang>.json)
     cwebp -lossless -z 9 fm-shots/X.png -o src/assets/images/field-manual/X.webp
+    cwebp -lossless -z 9 fm-shots/uk/X.png -o src/assets/images/field-manual/uk/X.webp
 """
 import html
 import json
@@ -34,9 +35,18 @@ PAGES = os.path.join(ROOT, "src", "field-manual")
 IMG_URL = "../assets/images/field-manual/"
 
 
-def load(name):
-    with open(os.path.join(SHOTS, name + ".json"), encoding="utf-8") as f:
+def load(name, lang=None):
+    folder = os.path.join(SHOTS, lang) if lang else SHOTS
+    with open(os.path.join(folder, name + ".json"), encoding="utf-8") as f:
         return json.load(f)
+
+
+# Other languages: fm-shots/<lang>/ holds that language's masters (same
+# names), their WebP copies go to src/assets/images/field-manual/<lang>/, and
+# tools/l10n_site.py swaps each figure's size and callout overlay for the
+# ones in l10n/figures.<lang>.json, which main() writes.
+LANGS = sorted(d for d in os.listdir(SHOTS)
+               if os.path.isdir(os.path.join(SHOTS, d)) and re.fullmatch(r"[a-z]{2}", d))
 
 
 # --------------------------------------------------------------------------
@@ -301,7 +311,35 @@ def figure_html(entry):
             f"{body}<figcaption>{cap}</figcaption></figure>")
 
 
+def lang_figures(lang):
+    """Per-shot size and callout overlay for one language's masters."""
+    out = {}
+    for entry in SPEC:
+        labels = [c[0] for c in entry["callouts"]]
+        numbers = {lab: i + 1 for i, lab in enumerate(labels)}
+        for item in entry["shots"]:
+            try:
+                shot = load(item["name"], lang)
+            except FileNotFoundError:
+                continue
+            got = {c["label"] for c in shot["callouts"]}
+            want = {c["label"] for c in load(item["name"])["callouts"]}
+            lost = [lab for lab in labels if lab in want and lab not in got]
+            if lost:
+                sys.exit(f"{lang}/{item['name']}: no callout for {', '.join(lost)}")
+            out[item["name"]] = {"w": shot["crop"]["w"], "h": shot["crop"]["h"],
+                                 "svg": svg_for(shot, entry["callouts"], numbers)}
+    return out
+
+
 def main():
+    for lang in LANGS:
+        path = os.path.join(ROOT, "l10n", "figures.%s.json" % lang)
+        figs = lang_figures(lang)
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(figs, f, ensure_ascii=False, indent=1, sort_keys=True)
+            f.write("\n")
+        print("wrote", os.path.relpath(path, ROOT))
     changed = {}
     for entry in SPEC:
         page = os.path.join(PAGES, entry["page"])

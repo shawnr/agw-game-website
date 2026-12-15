@@ -1,0 +1,104 @@
+{
+  "callouts": [
+    {
+      "h": 48,
+      "label": "source",
+      "w": 48,
+      "x": 200,
+      "y": 164
+    },
+    {
+      "h": 40,
+      "label": "pinned waypoint",
+      "w": 40,
+      "x": 378,
+      "y": 108
+    },
+    {
+      "h": 108,
+      "label": "route preview",
+      "w": 464,
+      "x": 200,
+      "y": 104
+    },
+    {
+      "h": 42,
+      "label": "cost line",
+      "w": 700,
+      "x": 10,
+      "y": 8
+    },
+    {
+      "h": 129,
+      "label": "prediction panel",
+      "w": 302,
+      "x": 656,
+      "y": 188
+    }
+  ],
+  "crop": {
+    "h": 333,
+    "w": 974,
+    "x": 0,
+    "y": 52
+  },
+  "drawn": [
+    "13,6/14",
+    "Злиття Ханум",
+    "Полум’я Маліні",
+    "Джерело Іхлас",
+    "Пласт Підзем’я",
+    "Болото Вічного",
+    "Смороду",
+    "Академія Тульси",
+    "Дума",
+    "Ліліпутські",
+    "стайні",
+    "Відьмачі ферми",
+    "Пост на",
+    "перехресті",
+    "Ринок Оркоз",
+    "МЕТА: повністю забезпечити всіх клієнтів, стан «задоволений» 5 дн.",
+    "Вартість: 70 ЗК",
+    "Клік по вільній землі: закріпити маршрут  •  Права кнопка: зняти точку",
+    "ПРОГНОЗ",
+    "  Аркана надходить: 13,6",
+    "  Потреба: 14  МАЛО",
+    "  Ретранслятор обнуляє втрати",
+    "  Втрати: -1,4 на 7 гексів",
+    "> 1x",
+    "[/] КЛАВІШІ",
+    "Інфо",
+    "ТЕРМІНАЛ ЯСНОВИДІННЯ AG&W v8.0.8",
+    "День 1 [1x]",
+    "+0,0/день",
+    "500 ЗК",
+    " / -200",
+    "Nobody and the NeckRomancers - If It Don't Bite",
+    "Nobody and the NeckRomancers - If It Don't Bite",
+    "Робочий стіл",
+    "Польові оп.",
+    "Гримуар"
+  ],
+  "file": "fm-conduit-drawing.png",
+  "forbidden": [],
+  "meta": {
+    "alt": "A conduit being drawn from a ley line nexus through a pinned waypoint to an academy, with a prediction panel showing arcana arriving just under the need of 14, marked short.",
+    "caption": "Drawing a conduit. Click open ground to pin the route; the prediction shows what will arrive before you commit.",
+    "op": "scenario_2",
+    "seed": 2,
+    "waypoint": [
+      3,
+      1
+    ],
+    "zoom": 1
+  },
+  "missing": [],
+  "name": "fm-conduit-drawing",
+  "seq": 1,
+  "shot": "M4",
+  "window": {
+    "h": 720,
+    "w": 1280
+  }
+}

@@ -23,7 +23,11 @@ or to a script's strings, run `build`, then `check`, and commit
   `/* l10n keys: */` comment, read it with `agwT('key', {vars})`.
 - Paths in scripts must work from `/uk/` too (see `wynnamp.js`'s `BASE`).
 - The Field Manual screenshots are captured by the game's `fm_shots` test
-  (`fm-shots/README.md`).
+  (`fm-shots/README.md`). Ukrainian ones: `fm-shots/uk/` → WebP in
+  `assets/images/field-manual/uk/`; `figures.py` writes their callout
+  overlays to `l10n/figures.uk.json`, which the build swaps in. Any asset
+  with a copy in a `<lang>/` folder beside it is used on that language's
+  pages. After recapturing either language, re-run `figures.py` then `build`.
 - Text only a translation shows: put it in the English page with
   `data-l10n-only="uk" hidden` (the build drops `hidden` for that language).
   `"@page.review_note"` in `l10n/uk.json` adds a note at the top of every

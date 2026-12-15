@@ -175,7 +175,36 @@ def rebase_url(value, page_rel, lang):
     if not path or is_page_target(resolved):
         return value
     rest = v[len(path):]   # ?query / #fragment
+    # A language's own copy of an asset sits in a <lang>/ folder beside it
+    # (assets/images/field-manual/uk/fm-map.webp): use it when it exists.
+    own = posixpath.join(posixpath.dirname(resolved), lang, posixpath.basename(resolved))
+    if os.path.isfile(os.path.join(SRC, own)):
+        resolved = own
     return posixpath.relpath(resolved, posixpath.dirname(lang + "/" + page_rel)) + rest
+
+
+FIG_SHOT_RE = re.compile(
+    r'<div class="fm-shot" style="max-width:\d+px">(<img src="[^"]*/(?P<name>[^/"]+)\.webp") '
+    r'width="\d+" height="\d+"(?P<rest>[^>]*>)(?:<svg class="fm-shot-callouts".*?</svg>)?</div>', re.S)
+
+
+def localize_figures(text, lang):
+    """Field Manual screenshots: a language with its own captures
+    (l10n/figures.<lang>.json, written by fm-shots/figures.py) gets their size
+    and callout overlay; the image itself comes through rebase_url."""
+    path = os.path.join(L10N, "figures.%s.json" % lang)
+    if not os.path.isfile(path):
+        return text
+    with open(path, encoding="utf-8") as f:
+        figs = json.load(f)
+
+    def sub(m):
+        fig = figs.get(m.group("name"))
+        if not fig:
+            return m.group(0)
+        return ('<div class="fm-shot" style="max-width:%dpx">%s width="%d" height="%d"%s%s</div>'
+                % (fig["w"], m.group(1), fig["w"], fig["h"], m.group("rest"), fig["svg"]))
+    return FIG_SHOT_RE.sub(sub, text)
 
 
 # ---------------------------------------------------------------- tokens
@@ -509,7 +538,7 @@ class Page:
             else:
                 out.append(tag(t, i))
             i += 1
-        text = "".join(out)
+        text = localize_figures("".join(out), lang)
         extras = "".join('<p data-k="%s">%s</p>' % (k[1:], esc_text(v))
                          for k, v in sorted(tr.items())
                          if k.startswith("@") and v and not k.startswith(PAGE_EXTRA))

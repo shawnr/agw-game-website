@@ -27,3 +27,10 @@ The WebP copies live in `src/assets/images/field-manual/` (`cwebp -lossless -z 9
     python3 fm-shots/figures.py
 
 To regenerate the captures, from the `agw-game` repo: `love . --test fm_shots` (or `--op M7` for one shot). See its `test/README.md`.
+
+## Other languages
+
+`fm-shots/uk/` holds the Ukrainian masters (same names, captured from the game with `love . --test fm_shots --locale uk` on 2026-12-14; the game maps each English text match through `test/fm_shots/uk.lua`). Their WebP copies go to `src/assets/images/field-manual/uk/`. `figures.py` also writes `l10n/figures.uk.json` (each shot's size and callout overlay, built from the Ukrainian sidecars with the English legend numbering), and `tools/l10n_site.py build` puts those into the `/uk/` pages. A page in a language picks up any asset that has a copy in a `<lang>/` folder beside it. Legend text is translated like any other page text.
+
+    cwebp -lossless -z 9 fm-shots/uk/X.png -o src/assets/images/field-manual/uk/X.webp
+    python3 fm-shots/figures.py && python3 tools/l10n_site.py build
